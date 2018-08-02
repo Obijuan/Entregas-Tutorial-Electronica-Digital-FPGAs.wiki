@@ -1,5 +1,9 @@
 Notas
 
+## ToniHortal.edu (@ToniHortal_edu)
+* Tenía: 7 Bitpoints (Tutoriales 1 y 2)
+* Tutorial 3: [3.1-1](https://twitter.com/ToniHortal_edu/status/1024419574819815424) y [3.1-2](https://twitter.com/ToniHortal_edu/status/1024419811248537602)(2 bitpoints), 
+
 ## Julián (@cilleromartin)
 * [Tutorial 1](https://twitter.com/cilleromartin/status/1024261073573228544): Entrega sólo twitter: 3/4 Bitpoints
 * Total: 3 Bitpoints
