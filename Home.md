@@ -3,7 +3,7 @@ Notas
 ## ToniHortal.edu (@ToniHortal_edu)
 
 * Total 20 Bitpoints
-* Tutorial 5: [5.1-1](https://twitter.com/ToniHortal_edu/status/1024624293001547780) y [5.1-2](https://twitter.com/ToniHortal_edu/status/1024624381144846336) (2 Bitpoints), [5.2](https://twitter.com/ToniHortal_edu/status/1024625957309693952) (1 Bitpoint), [5.3](https://twitter.com/ToniHortal_edu/status/1024649392517726208) (1 Bitpoint). Total tutorial 5: 4/9 Bitpoints
+* **Tutorial 5**: [5.1-1](https://twitter.com/ToniHortal_edu/status/1024624293001547780) y [5.1-2](https://twitter.com/ToniHortal_edu/status/1024624381144846336) (2 Bitpoints), [5.2](https://twitter.com/ToniHortal_edu/status/1024625957309693952) (1 Bitpoint), [5.3](https://twitter.com/ToniHortal_edu/status/1024649392517726208) (1 Bitpoint). Total tutorial 5: 4/9 Bitpoints
 * Total: 16 Bitpoints
 * **Tutorial 4**: [4.1-1](https://twitter.com/ToniHortal_edu/status/1024424814856089607) y [4.1-2](https://twitter.com/ToniHortal_edu/status/1024424906438717440) (2 Bitpoints), [4.2-1](https://twitter.com/ToniHortal_edu/status/1024427211653300229) y [4.2-2](https://twitter.com/ToniHortal_edu/status/1024427307681890310) (2 Bitpoints), [4.3](https://twitter.com/ToniHortal_edu/status/1024430362313801730). Total tutorial 4: 5/10 Bitpoints
 * Total: 11 Bitpoints
