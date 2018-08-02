@@ -1,7 +1,7 @@
 Notas
 
 ## Julián (@cilleromartin)
-* Tutorial 1: Entrega sólo twitter: 3/4 Bitpoints
+* [Tutorial 1](https://twitter.com/cilleromartin/status/1024261073573228544): Entrega sólo twitter: 3/4 Bitpoints
 * Total: 3 Bitpoints
 
 ## Miquel Servera (@65_Miquel)
