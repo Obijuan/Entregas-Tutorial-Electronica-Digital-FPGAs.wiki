@@ -2,8 +2,8 @@ Notas
 
 ## ToniHortal.edu (@ToniHortal_edu)
 
-* Total: 41 Bitpoints
-* **Tutorial 9**: [9.1](https://twitter.com/ToniHortal_edu/status/1024773382053748736) (2 Bitpoints), [9.2](https://twitter.com/ToniHortal_edu/status/1024775465859465216) (2 Bitpoints). Total tutorial 9: 4/12
+* Total: 43 Bitpoints
+* **Tutorial 9**: [9.1](https://twitter.com/ToniHortal_edu/status/1024773382053748736) (2 Bitpoints), [9.2](https://twitter.com/ToniHortal_edu/status/1024775465859465216) (2 Bitpoints), [9.3](https://twitter.com/ToniHortal_edu/status/1025842684496412678) (2 Bitpoints). Total tutorial 9: 6/12
 * Total: 37 Bitpoints
 * **Tutorial 8**: [8.1](https://twitter.com/ToniHortal_edu/status/1024766649369550851) (2 Bitpoints), [8.2](https://twitter.com/ToniHortal_edu/status/1025840430154440705) (3 Bitpoints), Total Tutorial 8: 5/18 Bitpoints
 * Total: 32 Bitpoints
