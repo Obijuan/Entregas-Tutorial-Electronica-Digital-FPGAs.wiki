@@ -1,5 +1,11 @@
 Notas
 
+## Jose Ramon (@jr_nv)
+* Total: 2 Bitpoints
+* Tutorial 1: [1.1](https://twitter.com/jr_nv/status/1027283586381242368) (1 Bitpoint), [1.2-1](https://twitter.com/jr_nv/status/1027284026573447168), [1.2-2](https://twitter.com/jr_nv/status/1027284300675379201) (1 Bitpoint). Total Tutorial 1: 2/4 Bitpoints 
+* Tenía 0
+* Nuevo en la academia
+
 ## ToniHortal.edu (@ToniHortal_edu)
 
 * Total: 43 Bitpoints
