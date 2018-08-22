@@ -2,7 +2,8 @@ Notas
 
 ## Miquel Servera (@65_Miquel)
 
-
+* Total Bitpoints: 19
+* Tutorial 6: [6.1](https://twitter.com/65_Miquel/status/1031973538461347841), [6.2](https://twitter.com/65_Miquel/status/1031974045389074438), [6.3](https://twitter.com/65_Miquel/status/1031974715886391296), [6.4](https://twitter.com/65_Miquel/status/1031975338245611523). Total tutorial 6: 8/11 Bitpoints (Faltan entregas por github)
 * Total bitpoints: 11
 * Entrega: 5.1, 5.2, 5.3. [Twitter](https://twitter.com/65_Miquel/status/1022179002763669505) 
 * Tutorial 5:  4/9 Bitpoints (Falta libre (2) y Entrega github(3))
