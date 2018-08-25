@@ -1,5 +1,8 @@
 Notas
 
+## Richalencat
+
+* Intento de envío del pull-request para el tutorial 1. Fallido: https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/856
 
 ## Antonio S (@AvlixA)
 
