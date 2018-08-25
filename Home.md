@@ -1,5 +1,6 @@
 Notas
 
+
 ## Antonio S (@AvlixA)
 
 * Total Bitpoints: 6
@@ -9,6 +10,7 @@ Notas
 
 ## Eduardo Álvarez (@Eduardo42)
 
+* Intento de entrega por github: https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/854, pero fallido
 * Total Bitpoints: 2
 * Tutorial 1: [Entrega Twitter)(https://twitter.com/Eduardo42462446/status/1032331719456768000). Total tutorial 1: 2/4 Bitpoints (Falta entrega por github)
 * Nuevo ingreso
