@@ -1,5 +1,11 @@
 Notas
 
+## Jose Luis González (@gnjoseluis)
+
+
+* Total Bitpoint: 2
+* Tutorial 1: [Entrega Twitter](https://twitter.com/gnjoseluis/status/1033089168803594242). Bitpoints tutorial 1: 2/4 (Falta entrega por github)
+
 ## Richalencat
 
 * Intento de envío del pull-request para el tutorial 1. Fallido: https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/856
