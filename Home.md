@@ -1,5 +1,12 @@
 Notas
 
+## Antonio S (@AvlixA)
+
+* Total Bitpoints: 6
+* Tutorial 2: 2/6 Bitpoints. Entrega por github. Falta Ejercicio 2
+* Tutorial 1: 4/4 Bitpoints. Entregado por github
+* Nuevo ingreso
+
 ## Eduardo Álvarez (@Eduardo42)
 
 * Total Bitpoints: 2
