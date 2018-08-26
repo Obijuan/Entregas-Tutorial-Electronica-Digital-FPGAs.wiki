@@ -1,5 +1,11 @@
 Notas
 
+## David Alemany (@make_academy, daribes)
+
+
+* Total bitpoints: 4/4
+* Tutorial 1: [Entrega Twitter](https://twitter.com/make_academy/status/1033340702346895360). Bitpoints Tutorial 1: 4/4
+
 ## Jose Miguel Tirado (@Josemimolon)
 
 * Total Bitpoints: 2
