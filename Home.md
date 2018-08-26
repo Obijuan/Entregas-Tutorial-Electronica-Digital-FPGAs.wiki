@@ -1,5 +1,12 @@
 Notas
 
+## hlas
+
+* Total bitpoints: 6
+* Tutorial 2: [Ejercicio 1, github][https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/859] (Entrega github). Bitpoints tutorial 2: 2/6
+* Total bitpoints: 4/4
+* Tutorial 1: entrega todo en github. Bitpoints Tutorial 1: 4/4
+
 ## David Alemany (@make_academy, daribes)
 
 * Total bitpoints: 6
