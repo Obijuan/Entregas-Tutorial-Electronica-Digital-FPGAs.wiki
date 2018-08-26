@@ -2,7 +2,8 @@ Notas
 
 ## David Alemany (@make_academy, daribes)
 
-
+* Total bitpoints: 6
+* Tutorial 2: [Ejercicio 1][https://twitter.com/make_academy/status/1033345560009424896] (Entrega github). Bitpoints tutorial 2: 2/6
 * Total bitpoints: 4/4
 * Tutorial 1: [Entrega Twitter](https://twitter.com/make_academy/status/1033340702346895360). Bitpoints Tutorial 1: 4/4
 
