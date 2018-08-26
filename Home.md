@@ -1,5 +1,10 @@
 Notas
 
+## Héctor Fernández (@HctrFernandez)
+
+* Total Bitpoints: 2
+* Tutorial 1: [Entrega por twitter](https://twitter.com/HctrFernandez/status/1033384514834321408). Bitpoints tutorial 1: 2/4 (Falta entrega github)
+
 ## Ángela Bracho (@Profesoratecno)
 
 * Total Bitpoints: 27
