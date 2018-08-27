@@ -39,8 +39,8 @@ Notas
 
 ## Jose Miguel Tirado (@Josemimolon)
 
-* Total Bitpoints: 2
-* Tutorial 1: [Entrega twitter](https://twitter.com/Josemimolon/status/1033303320461537281). Bitpoints tutorial 1: 2/4 (Falta entrega por github)
+* Total Bitpoints: 4
+* Tutorial 1: [Entrega twitter](https://twitter.com/Josemimolon/status/1033303320461537281). Bitpoints tutorial 1: 4/4 
 
 ## Jose Luis González (@gnjoseluis)
 
