@@ -1,5 +1,10 @@
 Notas
 
+## Emilio Marttínez (@emtnez)
+
+* Total Bitpoints: 2
+* Tutorial 1: [Entrega twitter](https://twitter.com/emtnez/status/1033849522965934080). Bitpoints tutorial 1: 2/4. Falta entrega github
+
 ## Sergio GM (@sergonau)
 
 * Total Bitpoints: 2
