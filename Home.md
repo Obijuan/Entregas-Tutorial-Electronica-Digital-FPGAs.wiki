@@ -1,5 +1,10 @@
 Notas
 
+## Sergio GM (@sergonau)
+
+* Total Bitpoints: 2
+* Tutorial 1: [Entrega por twitter](https://twitter.com/sergonau/status/1033681182918144000). Bitpoints tutorial 1: 2/4. (primera entrega por github fallida)
+
 ## Héctor Fernández (@HctrFernandez)
 
 * Total Bitpoints: 2
