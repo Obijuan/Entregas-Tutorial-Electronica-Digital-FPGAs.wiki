@@ -2,8 +2,8 @@ Notas
 
 ## Emilio Marttínez (@emtnez)
 
-* Total Bitpoints: 2
-* Tutorial 1: [Entrega twitter](https://twitter.com/emtnez/status/1033849522965934080). Bitpoints tutorial 1: 2/4. Falta entrega github
+* Total Bitpoints: 4/4
+* Tutorial 1: [Entrega twitter](https://twitter.com/emtnez/status/1033849522965934080). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/871). Bitpoints tutorial 1: 4/4
 
 ## Nikitamartensita  (@nikitamartensit)
 * Total Bitpoints: 2/4
