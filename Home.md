@@ -1,5 +1,18 @@
 Notas
 
+## Ángela Bracho (@Profesoratecno)
+
+* Total Bitpoints: 36
+* Tutorial 5: 7/9. Entrega github. Falta ejercicio libre
+* Total Bitpoints: 29
+* Tutorial 4: 8/10: Entrega github. Falta ejercicio libre
+* Total Bitpoints: 21
+* Tutorial 3: 11/11. Entrega github
+* Total Bitpoints: 10
+* Tutorial 2: 6/6 Bitpoints [Entrega en github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/847)
+* Total: 4 Bitpoints
+* Tutorial 1: 4/4 Bitpoints (Entrega en github)
+
 ## Fernando Brea (@fernando_brea)
 
 * Total Bitpoints: 4
@@ -20,18 +33,7 @@ Notas
 * Total Bitpoints: 2
 * Tutorial 1: [Entrega por twitter](https://twitter.com/HctrFernandez/status/1033384514834321408). Bitpoints tutorial 1: 2/4 (Falta entrega github)
 
-## Ángela Bracho (@Profesoratecno)
 
-* Total Bitpoints: 34
-* Tutorial 5: 7/9. Entrega github. Falta ejercicio libre
-* Total Bitpoints: 27
-* Tutorial 4: 8/10: Entrega github. Falta ejercicio libre
-* Total Bitpoints: 19
-* Tutorial 3: 9/11. Entrega github. Falta ejercicio libre
-* Total Bitpoints: 10
-* Tutorial 2: 6/6 Bitpoints [Entrega en github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/847)
-* Total: 4 Bitpoints
-* Tutorial 1: 4/4 Bitpoints (Entrega en github)
 
 ## hlas
 
@@ -118,4 +120,31 @@ Notas
 * [Tutorial 1](https://twitter.com/cilleromartin/status/1024261073573228544): Entrega sólo twitter: 3/4 Bitpoints
 * Total: 3 Bitpoints
 
-
+| Tutorial |  Tope de Bitpoints acumulados |
+|----------|--------------------|
+| Tutorial 1 | 4                |
+| Tutorial 2 | 10               |
+| Tutorial 3 | 21               |
+| Tutorial 4 | 31               |
+| Tutorial 5 | 40               |
+| Tutorial 6 | 51               |
+| Tutorial 7 | 62               |
+| Tutorial 8 | 80               |
+| Tutorial 9 | 94               |
+| Tutorial 10 | 110             |
+| Tutorial 11 | 124             |
+| Tutorial 12 | 140             |
+| Tutorial 13 | 158             |
+| Tutorial 14 | 172             |
+| Tutorial 15 | 195             |
+| Tutorial 16 | 220             |
+| Tutorial 17 | 240             |
+| Tutorial 18 | 260             |
+| Tutorial 19 | 280             |
+| Tutorial 20 | 300             |
+| Tutorial 21 | 320             |
+| Tutorial 22 | 340             |
+| Tutorial 23 | 360             |
+| Tutorial 24 | 385             |
+| Tutorial 25 | 410             |
+| Tutorial 26 |      |
