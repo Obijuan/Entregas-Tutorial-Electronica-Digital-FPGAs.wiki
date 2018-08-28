@@ -1,5 +1,10 @@
 Notas
 
+## Nikita
+
+* Total Bitpoints: 2/4
+* Tutorial 1. [Entrega twitter, Ej1](https://twitter.com/nikitamartensit/status/1033998752615411712), [Entrega github fallida](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/870). Total bitpoints tutorial 1: 2/4
+
 ## Ángela Bracho (@Profesoratecno)
 
 * Total Bitpoints: 36/40
