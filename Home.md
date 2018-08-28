@@ -2,7 +2,7 @@ Notas
 
 ## Ángela Bracho (@Profesoratecno)
 
-* Total Bitpoints: 36
+* Total Bitpoints: 36/40
 * Tutorial 5: 7/9. Entrega github. Falta ejercicio libre
 * Total Bitpoints: 29
 * Tutorial 4: 8/10: Entrega github. Falta ejercicio libre
