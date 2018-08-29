@@ -1,5 +1,10 @@
 Notas
 
+## J. Pérez Bernal (@jperezbernal)
+
+* Total Bitpoints: 2/4
+* Tutorial 1: [Entrega twitter](https://twitter.com/jperezbernal/status/1034735149282467840). Bitpoints tutorial 1: 2/4 (Falta entrega github)
+
 ## llmll (@FACOMJ)
 
 * Total Bitpoints: 2/4
