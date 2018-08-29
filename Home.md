@@ -11,10 +11,11 @@ Notas
 * Tutorial 1: [Entrega twitter](https://twitter.com/FACOMJ/status/1034394349285638145). Bitpoints tutorial 1: 2/4 (Falta entrega github)
 
 
-## Héctor Fernández (HctrFernandez)
+## Héctor Fernández (@HctrFernandez)
 
 * Total Bitpoints: 4/4
-* Tutorial 1: [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/881). Bitpoints tutorial 1: 4/4
+* Tutorial 1: [Entrega por twitter](https://twitter.com/HctrFernandez/status/1033384514834321408), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/881). Bitpoints tutorial 1: 4/4
+
 
 ## Fernando Brea (@fernando_brea)
 
@@ -63,14 +64,6 @@ Notas
 * Tutorial 2: 6/6 Bitpoints [Entrega en github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/847)
 * Total: 4/4 Bitpoints
 * Tutorial 1: 4/4 Bitpoints (Entrega en github)
-
-
-## Héctor Fernández (@HctrFernandez)
-
-* Total Bitpoints: 2
-* Tutorial 1: [Entrega por twitter](https://twitter.com/HctrFernandez/status/1033384514834321408). Bitpoints tutorial 1: 2/4 (Falta entrega github)
-
-
 
 ## hlas
 
