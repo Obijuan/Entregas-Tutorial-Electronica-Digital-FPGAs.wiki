@@ -1,5 +1,10 @@
 Notas
 
+## Héctor Fernández (HctrFernandez)
+
+* Total Bitpoints: 4/4
+* Tutorial 1: [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/881). Bitpoints tutorial 1: 4/4
+
 ## Fernando Brea (@fernando_brea)
 
 * Total Bitpoints: 10/10
