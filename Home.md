@@ -7,6 +7,8 @@ Notas
 
 ## Sergio GM (@sergonau, sergomo)
 
+* Total Bitpoints: 10/10
+* Tutorial 2: [Entrega twitter](https://twitter.com/sergonau/status/1034479877892829184), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/877). Bitpoints tutorial 2: 6/6
 * Total Bitpoints: 4/4
 * Tutorial 1: [Entrega por twitter](https://twitter.com/sergonau/status/1033681182918144000).  ([primera entrega por github fallida](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/863)) ([Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/877)). Bitpoints tutorial 1: 4/4.
 
