@@ -1,5 +1,12 @@
 Notas
 
+## Francisco Jose Martinez Marcos (FJMM0)
+
+* Total Bitpoints: 5/10
+* Tutorial 2: [Ej1, G+](https://plus.google.com/photos/photo/103509289484260733143/6594102273992229602). 1 Bitpoint. Tutorial 2: 1/6
+* Total Bitpoints: 4/4
+* Tutoria 1: [Entrega G+](https://plus.google.com/103509289484260733143). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/850). Bitpoints tutorial 1: 4/4
+
 ## J. Pérez Bernal (@jperezbernal)
 
 * Total Bitpoints: 2/4
