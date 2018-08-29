@@ -1,5 +1,11 @@
 Notas
 
+## llmll (@FACOMJ)
+
+* Total Bitpoints: 2/4
+* Tutorial 1: [Entrega twitter](https://twitter.com/FACOMJ/status/1034394349285638145). Bitpoints tutorial 1: 2/4 (Falta entrega github)
+
+
 ## Héctor Fernández (HctrFernandez)
 
 * Total Bitpoints: 4/4
