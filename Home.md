@@ -2,8 +2,8 @@ Notas
 
 ## Nikitamartensita  (@nikitamartensit)
 
-* Total Bitpoints: 19/21
-* Tutorial 3. [Entrega twiter](https://twitter.com/nikitamartensit/status/1034760241383190529), [Ejercicio libre twiter](https://twitter.com/nikitamartensit/status/1034782394191110145) [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/883). Bitpoints: 9/11
+* Total Bitpoints: 21/21
+* Tutorial 3. [Entrega twiter](https://twitter.com/nikitamartensit/status/1034760241383190529), [Ejercicio libre twiter](https://twitter.com/nikitamartensit/status/1034782394191110145) [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/883). Bitpoints: 11/11
 * Total Bitpoints: 10/10
 * Tutorial 2. [Entrega twitter](https://twitter.com/nikitamartensit/status/1034393298583121920). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/876). Total bitpoints Tutorial 2: 6/6
 * Total Bitpoints: 4/4
