@@ -1,5 +1,12 @@
 Notas
 
+## Angel Millán (@angelmicelti)  
+
+* Total Bitpoints: 10/10
+* Tutorial 2: [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/884). [Entrega twiter 1](https://twitter.com/angelmicelti/status/1034941890108551168), [Entrega twiter 2](https://twitter.com/angelmicelti/status/1034944966966083585). Bitpoints: 6/6
+* Total Bitpoints: 4/4
+* Tutorial 1: [Entrega twitter](https://twitter.com/angelmicelti/status/1034397218806145025), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/878). Bitpoints tutorial 1: 4/4
+
 ## Nikitamartensita  (@nikitamartensit)
 
 * Total Bitpoints: 21/21
@@ -40,11 +47,6 @@ Notas
 * Tutorial 2: [Entrega Twitter](https://twitter.com/fernando_brea/status/1034513304058822656), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/880). Bitpoints tutorial 2: 6/6
 * Total Bitpoints: 4
 * Tutorial 1: [Entrega twitter](https://twitter.com/fernando_brea/status/1034040225981505536). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/867) Bitpoints Tutorial 1: 4/4
-
-## Angel Millán (@angelmicelti)  
-
-* Total Bitpoints: 4/4
-* Tutorial 1: [Entrega twitter](https://twitter.com/angelmicelti/status/1034397218806145025), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/878). Bitpoints tutorial 1: 4/4
 
 ## Sergio GM (@sergonau, sergomo)
 
