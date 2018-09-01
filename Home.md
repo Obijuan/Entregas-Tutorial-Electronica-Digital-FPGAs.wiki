@@ -2,6 +2,8 @@ Notas
 
 ## J. Pérez Bernal (@jperezbernal)
 
+* Total Bitpoints: 5/10
+* Tutorial 2: 1/6. [Entrega twitter. Ej1](https://twitter.com/jperezbernal/status/1035915273356959745). Falta Ej2. Falta entregas github
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/jperezbernal/status/1034735149282467840). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/886) **[Completado]**
 
