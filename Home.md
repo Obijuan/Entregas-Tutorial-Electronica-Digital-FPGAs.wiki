@@ -1,5 +1,10 @@
 Notas
 
+## Antonio Miñano (@minano_antonio)
+
+* Total Bitpoints: 2/4
+* Tutorial 1: [Entrega twitter](https://twitter.com/minano_antonio/status/1035113134690852865). Falta github. Bitpoints: 2/4
+
 ## Luis (@LuisCyrox)
 
 * Total Bitpoints: 4/4
