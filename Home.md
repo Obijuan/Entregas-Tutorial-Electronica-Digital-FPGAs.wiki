@@ -1,5 +1,14 @@
 Notas
 
+## Sergio GM (@sergonau, sergomo)
+
+* Total Bitpoints: 16/21
+* Tutorial 3: [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/885).  [Entrega twitter. Ej1](https://twitter.com/sergonau/status/1034839949667909632), [Entrega twitter Ej2.](https://twitter.com/sergonau/status/1034840657569955846). Bitpoints tutorial 2: 6/11. Falta Ej3. Falta ej. Libre
+* Total Bitpoints: 10/10
+* Tutorial 2: [Entrega twitter](https://twitter.com/sergonau/status/1034479877892829184), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/877). Bitpoints tutorial 2: 6/6
+* Total Bitpoints: 4/4
+* Tutorial 1: [Entrega por twitter](https://twitter.com/sergonau/status/1033681182918144000).  ([primera entrega por github fallida](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/863)) ([Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/877)). Bitpoints tutorial 1: 4/4.
+
 ## Antonio Miñano (@minano_antonio)
 
 * Total Bitpoints: 2/4
@@ -57,13 +66,6 @@ Notas
 * Tutorial 2: [Entrega Twitter](https://twitter.com/fernando_brea/status/1034513304058822656), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/880). Bitpoints tutorial 2: 6/6
 * Total Bitpoints: 4
 * Tutorial 1: [Entrega twitter](https://twitter.com/fernando_brea/status/1034040225981505536). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/867) Bitpoints Tutorial 1: 4/4
-
-## Sergio GM (@sergonau, sergomo)
-
-* Total Bitpoints: 10/10
-* Tutorial 2: [Entrega twitter](https://twitter.com/sergonau/status/1034479877892829184), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/877). Bitpoints tutorial 2: 6/6
-* Total Bitpoints: 4/4
-* Tutorial 1: [Entrega por twitter](https://twitter.com/sergonau/status/1033681182918144000).  ([primera entrega por github fallida](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/863)) ([Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/877)). Bitpoints tutorial 1: 4/4.
 
 ##  Miguel @gentooliano
 
