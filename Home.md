@@ -1,5 +1,10 @@
 Notas
 
+## J. Pérez Bernal (@jperezbernal)
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/jperezbernal/status/1034735149282467840). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/886) **[Completado]**
+
 ## llmll (@FACOMJ)
 
 * Total Bitpoints: 56/80
@@ -91,13 +96,6 @@ Notas
 * Tutorial 3: 11/11. Entrega github. ([VideoBlog 1](https://www.youtube.com/watch?v=1W7dp74U6sE)) **[Completado]**
 * Tutorial 2: 6/6 Bitpoints [Entrega en github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/847) **[Completado]**
 * Tutorial 1: 4/4 Bitpoints (Entrega en github) **[Completado]**
-
-
-
-## J. Pérez Bernal (@jperezbernal)
-
-* Total Bitpoints: 4/4
-* Tutorial 1: [Entrega twitter](https://twitter.com/jperezbernal/status/1034735149282467840). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/886). Bitpoints tutorial 1: 2/4 (Falta entrega github) **[Completado]**
 
 ## Sergio GM (@sergonau, sergomo)
 
