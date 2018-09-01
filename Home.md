@@ -7,7 +7,7 @@ Notas
 * Total Bitpoints: 31/31
 * Tutorial 4: 10/10: Entrega github
 * Total Bitpoints: 21/21
-* Tutorial 3: 11/11. Entrega github. ([VideoBlog 1](https://www.youtube.com/watch?v=1W7dp74U6sE))** [Completado]**
+* Tutorial 3: 11/11. Entrega github. ([VideoBlog 1](https://www.youtube.com/watch?v=1W7dp74U6sE)) **[Completado]**
 * Total Bitpoints: 10/10 
 * Tutorial 2: 6/6 Bitpoints [Entrega en github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/847) **[Completado]**
 * Total: 4/4 Bitpoints
