@@ -1,5 +1,11 @@
 Notas
 
+## Fernando Brea (@fernando_brea)
+
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Entrega Twitter](https://twitter.com/fernando_brea/status/1034513304058822656), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/880) **[Completado]**
+* Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/fernando_brea/status/1034040225981505536). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/867) **[Completado]**
+
 ##  SoJu3 (@N10_SoJu3)
 
 * Total Bitpoints: 4/4
