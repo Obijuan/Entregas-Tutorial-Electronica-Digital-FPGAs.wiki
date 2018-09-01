@@ -1,5 +1,10 @@
 Notas
 
+## Emilio Marttínez (@emtnez)
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/emtnez/status/1033849522965934080). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/871) **[Completado]**
+
 ## llmll (@FACOMJ)
 
 * Total Bitpoints: 49/62
@@ -101,11 +106,6 @@ Notas
 
 * Total Bitpoints: 4/4
 * Tutorial 1: [Entrega twitter](https://twitter.com/gentooliano/status/1034059594119749633), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/872). Total Bitpoints tutorial 1: 4/4
-
-## Emilio Marttínez (@emtnez)
-
-* Total Bitpoints: 4/4
-* Tutorial 1: [Entrega twitter](https://twitter.com/emtnez/status/1033849522965934080). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/871). Bitpoints tutorial 1: 4/4
 
 ## hlas
 
