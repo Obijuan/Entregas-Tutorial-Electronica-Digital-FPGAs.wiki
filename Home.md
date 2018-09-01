@@ -2,7 +2,7 @@ Notas
 
 ## Fernando Brea (@fernando_brea)
 
-* Total Bitpoints: 21/21
+* Total Bitpoints: 21/21 (+4)
 * Tutorial 3: 11/11 Bitpoints. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/891), [Entrega twitter](https://twitter.com/fernando_brea/status/1035858019282812929), [Entrega twitter: Soporte Alhambra II](https://twitter.com/fernando_brea/status/1035858289047871488) **[Completado]**
 * Tutorial 2: 6/6. [Entrega Twitter](https://twitter.com/fernando_brea/status/1034513304058822656), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/880) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/fernando_brea/status/1034040225981505536). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/867) **[Completado]**
