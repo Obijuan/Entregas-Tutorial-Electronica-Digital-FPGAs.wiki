@@ -1,5 +1,11 @@
 Notas
 
+##  SoJu3 (@N10_SoJu3)
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 2/4 Bitpoints. [Entrega twitter](https://twitter.com/N10_SoJu3/status/1035586200776658944). Falta entrega por github
+
+
 ## Roberto del campo (@Robertodcrsj, robertou2)
 
 * Total Bitpoints: 245/300
