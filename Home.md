@@ -2,9 +2,11 @@ Notas
 
 ## Ángela Bracho (@Profesoratecno)
 
+
+[VideoBlog 4](https://www.youtube.com/watch?v=CAIN5irkDQ0), []()
+
 * Total Bitpoints: 40/40
-* Tutorial 5: 9/9. Entrega github. Falta ejercicio libre
-* Total Bitpoints: 31/31
+* Tutorial 5: 9/9. Entrega github. ([VideoBlog 3](https://www.youtube.com/watch?v=oMCZ61E_yQw)) **[Completado]**
 * Tutorial 4: 10/10: Entrega github. ([VideoBlog 2](https://www.youtube.com/watch?v=R16uQrhNiV0)) **[Completado]**
 * Tutorial 3: 11/11. Entrega github. ([VideoBlog 1](https://www.youtube.com/watch?v=1W7dp74U6sE)) **[Completado]**
 * Tutorial 2: 6/6 Bitpoints [Entrega en github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/847) **[Completado]**
