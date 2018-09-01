@@ -1,6 +1,6 @@
 Notas
 
-## Emilio Marttínez (@emtnez)
+## Emilio Martínez (@emtnez)
 
 * Total Bitpoints: 5/10
 * Tutorial 2: 1/6. [Entrega twitter. Ej 1](https://twitter.com/emtnez/status/1035238203270352897). Falta Ej.2. Falta entrega github
