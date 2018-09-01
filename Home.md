@@ -2,8 +2,8 @@ Notas
 
 ## llmll (@FACOMJ)
 
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Entrega twitter](https://twitter.com/FACOMJ/status/1034394349285638145). Bitpoints tutorial 1: 2/4 (Falta entrega github)
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/888).[Entrega twitter](https://twitter.com/FACOMJ/status/1034394349285638145). Bitpoints tutorial 1: 2/4 (Falta entrega github) **[Completado]**
 
 ## Angel Millán (@angelmicelti)  
 
