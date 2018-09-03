@@ -1,5 +1,11 @@
 notas
 
+## Federico Coca (@fgcoca)
+
+* Total Bitpoints: 435 (+75)
+* Tutorial 26: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/898), [Twitter](https://twitter.com/fgcoca/status/1036339342216708102)
+* Tenía: 410 (+80)
+
 ## Santiago Ventura (@pinto_santisan)
 
 * Total Bitpoints: 2/4
