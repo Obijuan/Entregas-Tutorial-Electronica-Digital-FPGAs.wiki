@@ -3,7 +3,7 @@ notas
 ## Viriato (@SrViriato)
 
 * Total Bitpoints: 435 (+70)
-* Tutorial 26: 25/25 [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/903), [Twitter](https://twitter.com/SrViriato/status/1036609350536777729), [Twitter Ej1](https://twitter.com/SrViriato/status/1036609592363495424), [Twitter Ej2](https://twitter.com/SrViriato/status/1036609725033525249), [Twitter Ej3](https://twitter.com/SrViriato/status/1036609840607571968), 
+* Tutorial 26: 25/25 [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/903), [Twitter](https://twitter.com/SrViriato/status/1036609350536777729), [Twitter Ej1](https://twitter.com/SrViriato/status/1036609592363495424), [Twitter Ej2](https://twitter.com/SrViriato/status/1036609725033525249), [Twitter Ej3](https://twitter.com/SrViriato/status/1036609840607571968). El ejercicio 3 no es correcto, pero se compensa con el ejercicio libre, que es muy bueno
 * Tenía: 410 (+70) (T25)
 
 ## Sergio GM (@sergonau, sergomo)
