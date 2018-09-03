@@ -1,5 +1,10 @@
 Notas
 
+##  SoJu3 (@N10_SoJu3)
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/N10_SoJu3/status/1035586200776658944), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/894)
+
 ## Sergio GM (@sergonau, sergomo)
 
 * Total Bitpoints: 37/40
@@ -48,11 +53,6 @@ Notas
 * Tutorial 3: 11/11 Bitpoints. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/891), [Entrega twitter](https://twitter.com/fernando_brea/status/1035858019282812929), [Entrega twitter: Soporte Alhambra II](https://twitter.com/fernando_brea/status/1035858289047871488) **[Completado]**
 * Tutorial 2: 6/6. [Entrega Twitter](https://twitter.com/fernando_brea/status/1034513304058822656), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/880) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/fernando_brea/status/1034040225981505536). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/867) **[Completado]**
-
-##  SoJu3 (@N10_SoJu3)
-
-* Total Bitpoints: 4/4
-* Tutorial 1: 2/4 Bitpoints. [Entrega twitter](https://twitter.com/N10_SoJu3/status/1035586200776658944). Falta entrega por github
 
 
 ## Roberto del campo (@Robertodcrsj, robertou2)
