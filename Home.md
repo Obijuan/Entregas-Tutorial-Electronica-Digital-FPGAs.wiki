@@ -2,8 +2,9 @@ notas
 
 ## Andrés Prieto-Moreno (aprieto)
 
-* Total Bitpoints: 300/300
-* Tutorial 20: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036139232115343360)
+* Total Bitpoints: 320/320
+* Tutorial 21: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036329195784364032) **[Completado]**
+* Tutorial 20: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036139232115343360) **[Completado]**
 * Tenía 280/280 (T19)
 
 ## Roberto del campo (@Robertodcrsj, robertou2)
