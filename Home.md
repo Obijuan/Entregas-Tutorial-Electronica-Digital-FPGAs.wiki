@@ -1,4 +1,15 @@
-Notas
+notas
+
+## Roberto del campo (@Robertodcrsj, robertou2)
+
+
+* Total Bitpoints: 260/320
+* Tutorial 21: 15/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/895), [Entrega twitter](https://twitter.com/Robertodcrsj/status/1036172694285414401)
+* Total Bitpoints: 245/300
+* Tutorial 20: 15/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/890), [Entrega twitter](https://twitter.com/Robertodcrsj/status/1035571326436732932). Falta ejercicio libre
+* Total Bitpoints: 230/280
+* Tutorial 19: 15/20. [Entrega twiter](https://twitter.com/Robertodcrsj/status/1035571008852447232). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/890). Falta ejercicio libre
+* Tenía: 215
 
 ##  SoJu3 (@N10_SoJu3)
 
@@ -56,15 +67,6 @@ Notas
 * Tutorial 3: 11/11 Bitpoints. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/891), [Entrega twitter](https://twitter.com/fernando_brea/status/1035858019282812929), [Entrega twitter: Soporte Alhambra II](https://twitter.com/fernando_brea/status/1035858289047871488) **[Completado]**
 * Tutorial 2: 6/6. [Entrega Twitter](https://twitter.com/fernando_brea/status/1034513304058822656), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/880) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/fernando_brea/status/1034040225981505536). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/867) **[Completado]**
-
-
-## Roberto del campo (@Robertodcrsj, robertou2)
-
-* Total Bitpoints: 245/300
-* Tutorial 20: 15/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/890), [Entrega twitter](https://twitter.com/Robertodcrsj/status/1035571326436732932). Falta ejercicio libre
-* Total Bitpoints: 230/280
-* Tutorial 19: 15/20. [Entrega twiter](https://twitter.com/Robertodcrsj/status/1035571008852447232). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/890). Falta ejercicio libre
-* Tenía: 215
 
 ## Héctor Fernández (@HctrFernandez)
 
