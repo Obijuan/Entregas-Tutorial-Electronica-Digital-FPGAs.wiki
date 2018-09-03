@@ -2,8 +2,8 @@ notas
 
 ## Ángela Bracho (@Profesoratecno)
 
-* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/901), [Twitter](https://twitter.com/profesoratecno/status/1036403435984367617), [VideoBlog 8](https://www.youtube.com/watch?v=LVijLSpQ9cQ)
-* Total Bitpoints: 94/94
+* Total Bitpoints: 110/110
+* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/901), [Twitter](https://twitter.com/profesoratecno/status/1036403435984367617), [VideoBlog 8](https://www.youtube.com/watch?v=LVijLSpQ9cQ) **[Completado]**
 * Tutorial 9: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/901), [Twitter](https://twitter.com/profesoratecno/status/1036403277695516672), [VideoBlog 7](https://www.youtube.com/watch?v=LdK55Vg-MvQ) **[Completado]**
 * Tutorial 8: 18/18. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/887). [VideoBlog 6](https://www.youtube.com/watch?v=1NV2mVOnFRk) **[Completado]**
 * Tutorial 7: 11/11. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/887). [VideoBlog 6](https://www.youtube.com/watch?v=1NV2mVOnFRk) **[Completado]**
