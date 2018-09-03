@@ -2,7 +2,7 @@ Notas
 
 ## Talud08 (@javivicen)
 
-* Tutorial 23: (Pendiente asignar Bitpoints). [Entrega twitter](https://twitter.com/javivicen/status/1035931786793164801), [Ejercicio 4](https://twitter.com/javivicen/status/1035931793155928064)
+* Tutorial 23: (Pendiente asignar Bitpoints). Procesado todo en twitter. Esperando entrega por github. [Entrega twitter](https://twitter.com/javivicen/status/1035931786793164801), [Ejercicio 4](https://twitter.com/javivicen/status/1035931793155928064)
 * Tenía: 340 (+15) por la entrega del tutorial 22 
 
 ## J. Pérez Bernal (@jperezbernal)
