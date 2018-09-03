@@ -1,5 +1,10 @@
 notas
 
+## Santiago Ventura (@pinto_santisan)
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Entrega twitter](https://twitter.com/pinto_santisan/status/1036335960970145794). Falta github
+
 ## Angel Millán (@angelmicelti)  
 
 * Total Bitpoints: 35/40
