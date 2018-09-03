@@ -2,7 +2,8 @@ Notas
 
 ##  SoJu3 (@N10_SoJu3)
 
-* Total Bitpoints: 4/4
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/894), [Entrega twitter](https://twitter.com/N10_SoJu3/status/1036045459306033152) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/N10_SoJu3/status/1035586200776658944), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/894) **[Completado]**
 
 ## Sergio GM (@sergonau, sergomo)
