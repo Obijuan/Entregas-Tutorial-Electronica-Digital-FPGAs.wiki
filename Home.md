@@ -1,5 +1,14 @@
 notas
 
+## Andrés Prieto-Moreno (aprieto)
+
+* Total Bitpoints: 320 (+15)
+* Contribución de iconos: [Entrega icestudio-blocks-icon](https://github.com/FPGAwars/icestudio-block-icons/pull/10) (+15 Bitpoints)
+* Total Bitpoints: 320/320
+* Tutorial 21: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036329195784364032) **[Completado]**
+* Tutorial 20: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036139232115343360) **[Completado]**
+* Tenía 280/280 (T19)
+
 ## Viriato (@SrViriato)
 
 * Total Bitpoints: 435 (+75)
@@ -85,15 +94,6 @@ notas
 * Total Bitpoints: **10/10**
 * Tutorial 2: 6/6. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/884). [Entrega twiter 1](https://twitter.com/angelmicelti/status/1034941890108551168), [Entrega twiter 2](https://twitter.com/angelmicelti/status/1034944966966083585) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/angelmicelti/status/1034397218806145025), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/878) **[Completado]**
-
-## Andrés Prieto-Moreno (aprieto)
-
-* Total Bitpoints: 320 (+15)
-* Contribución de iconos: [Entrega icestudio-blocks-icon](https://github.com/FPGAwars/icestudio-block-icons/pull/10) (+15 Bitpoints)
-* Total Bitpoints: 320/320
-* Tutorial 21: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036329195784364032) **[Completado]**
-* Tutorial 20: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036139232115343360) **[Completado]**
-* Tenía 280/280 (T19)
 
 ## Roberto del campo (@Robertodcrsj, robertou2)
 
