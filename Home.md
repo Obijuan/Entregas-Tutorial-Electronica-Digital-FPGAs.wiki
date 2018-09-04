@@ -8,7 +8,7 @@ notas
 * Tutorial 2: 2/6 Bitpoints. Entrega por github. Falta Ejercicio 2
 * Tutorial 1: 4/4. Entregado por github **[Completado]**
 
-## Jose Ramón (@jr_nv)
+## Jose Ramón (@jr_nv, JuniorNV)
 
 * Total Bitpoints: 7/10
 * Tutorial 2: 3/6. [Twitter 2.1](https://twitter.com/jr_nv/status/1036701515753377794). [Twitter 2.2](https://twitter.com/jr_nv/status/1036702461325651975). Falta entrega github
