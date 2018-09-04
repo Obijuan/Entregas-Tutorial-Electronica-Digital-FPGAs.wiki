@@ -2,6 +2,7 @@ notas
 
 ## Andrés Prieto-Moreno (aprieto)
 
+* Total Bitpoints: 340 (+15) (Pendiente de asignar más bitpoints por módulos subidos)
 * Tutorial 22: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/905), [Twitter](https://twitter.com/Keithpmt/status/1036668521495719936), [Twitter 2](https://twitter.com/Keithpmt/status/1036674852764016640), [Twitter 3](https://twitter.com/Keithpmt/status/1036675134201901056), [Twitter 4](https://twitter.com/Keithpmt/status/1036675483176325121), [Twitter 5](https://twitter.com/Keithpmt/status/1036676589746933760) **[Completado]**
 * Total Bitpoints: 320 (+15)
 * Contribución de iconos: [Entrega icestudio-blocks-icon](https://github.com/FPGAwars/icestudio-block-icons/pull/10) (+15 Bitpoints)
