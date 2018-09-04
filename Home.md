@@ -1,5 +1,12 @@
 notas
 
+## Jose Ramón (@jr_nv)
+
+* Total Bitpoints: 3/10
+* Tutorial 2: 1/6. [Twitter 2.1](https://twitter.com/jr_nv/status/1036701515753377794). Falta ej2. Falta entrega github
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [1.1](https://twitter.com/jr_nv/status/1027283586381242368) (1 Bitpoint), [1.2-1](https://twitter.com/jr_nv/status/1027284026573447168), [1.2-2](https://twitter.com/jr_nv/status/1027284300675379201). Falta entrega github
+
 ## Roberto del campo (@Robertodcrsj, robertou2)
 
 * Total Bitpoints: 295/360
@@ -262,12 +269,6 @@ notas
 * Entrega: 5.1, 5.2, 5.3. [Twitter](https://twitter.com/65_Miquel/status/1022179002763669505) 
 * Tutorial 5:  4/9 Bitpoints (Falta libre (2) y Entrega github(3))
 * Tenía: 7 Bitpoints
-
-## Jose Ramon (@jr_nv)
-* Total: 2 Bitpoints
-* Tutorial 1: [1.1](https://twitter.com/jr_nv/status/1027283586381242368) (1 Bitpoint), [1.2-1](https://twitter.com/jr_nv/status/1027284026573447168), [1.2-2](https://twitter.com/jr_nv/status/1027284300675379201) (1 Bitpoint). Total Tutorial 1: 2/4 Bitpoints 
-* Tenía 0
-* Nuevo en la academia
 
 ## ToniHortal.edu (@ToniHortal_edu)
 
