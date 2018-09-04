@@ -13,7 +13,7 @@ notas
 * Total Bitpoints: 7/10
 * Tutorial 2: 3/6. [Twitter 2.1](https://twitter.com/jr_nv/status/1036701515753377794). [Twitter 2.2](https://twitter.com/jr_nv/status/1036702461325651975). Falta entrega github
 * Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [1.1](https://twitter.com/jr_nv/status/1027283586381242368) (1 Bitpoint), [1.2-1](https://twitter.com/jr_nv/status/1027284026573447168), [1.2-2](https://twitter.com/jr_nv/status/1027284300675379201). **[Completado]**
+* Tutorial 1: 4/4. [1.1](https://twitter.com/jr_nv/status/1027283586381242368), [1.2-1](https://twitter.com/jr_nv/status/1027284026573447168), [1.2-2](https://twitter.com/jr_nv/status/1027284300675379201). **[Completado]**
 * Usa Alhambra II
 
 ## Roberto del campo (@Robertodcrsj, robertou2)
