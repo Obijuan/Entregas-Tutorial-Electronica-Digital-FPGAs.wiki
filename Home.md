@@ -1,5 +1,12 @@
 notas
 
+## Jose Ramón (@jr_nv, JuniorNV)
+
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Twitter 2.1](https://twitter.com/jr_nv/status/1036701515753377794). [Twitter 2.2](https://twitter.com/jr_nv/status/1036702461325651975), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/916) **[Completado]**
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/855), [Twitter 1.1](https://twitter.com/jr_nv/status/1027283586381242368), [Twitter 1.2-1](https://twitter.com/jr_nv/status/1027284026573447168),  [Twitter 1.2-2](https://twitter.com/jr_nv/status/1027284300675379201). **[Completado]**
+* Usa Alhambra II
+
 ## llmll (@FACOMJ)
 
 * Total Bitpoints: 92/124
@@ -65,14 +72,6 @@ notas
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6. [Entrega twitter](https://twitter.com/sergonau/status/1034479877892829184), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/877) **[Completado]**
 * Tutorial 1: 4/4. [Entrega por twitter](https://twitter.com/sergonau/status/1033681182918144000).  ([primera entrega por github fallida](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/863)) ([Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/877)) **[Completado]**
-
-## Jose Ramón (@jr_nv, JuniorNV)
-
-* Total Bitpoints: 7/10
-* Tutorial 2: 3/6. [Twitter 2.1](https://twitter.com/jr_nv/status/1036701515753377794). [Twitter 2.2](https://twitter.com/jr_nv/status/1036702461325651975). Falta entrega github
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/855), [Twitter 1.1](https://twitter.com/jr_nv/status/1027283586381242368), [Twitter 1.2-1](https://twitter.com/jr_nv/status/1027284026573447168),  [Twitter 1.2-2](https://twitter.com/jr_nv/status/1027284300675379201). **[Completado]**
-* Usa Alhambra II
 
 ## Gut-mart 
 
