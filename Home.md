@@ -1,9 +1,14 @@
 notas
 
+##  oscar martinez (@sunday5_5)
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/sunday5_5/status/1037616756796399616). Falta github
+
 ## Enrique Domínguez (@endoju)
 
 * Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944)
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944). Falta github
 
 ## Jose Ramón (@jr_nv, JuniorNV)
 
