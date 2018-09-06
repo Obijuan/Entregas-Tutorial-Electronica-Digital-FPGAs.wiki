@@ -1,17 +1,19 @@
 notas
 
+## Jose Ramón (@jr_nv, JuniorNV)
+
+* Total Bitpoints: 19/21
+* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/919), [Twitter 1](https://twitter.com/jr_nv/status/1037403550685569024), [Twitter 2](https://twitter.com/jr_nv/status/1037406315092619265). Falta Ejercicio libre
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Twitter 2.1](https://twitter.com/jr_nv/status/1036701515753377794). [Twitter 2.2](https://twitter.com/jr_nv/status/1036702461325651975), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/916) **[Completado]**
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/855), [Twitter 1.1](https://twitter.com/jr_nv/status/1027283586381242368), [Twitter 1.2-1](https://twitter.com/jr_nv/status/1027284026573447168),  [Twitter 1.2-2](https://twitter.com/jr_nv/status/1027284300675379201). **[Completado]**
+* Usa Alhambra II
+
 ## J. Pérez Bernal (@jperezbernal)
 
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6. [Entrega twitter. Ej1](https://twitter.com/jperezbernal/status/1035915273356959745), [Twitter 2](https://twitter.com/jperezbernal/status/1037390854871285760), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/918) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/jperezbernal/status/1034735149282467840). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/886) **[Completado]**
-
-## Jose Ramón (@jr_nv, JuniorNV)
-
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Twitter 2.1](https://twitter.com/jr_nv/status/1036701515753377794). [Twitter 2.2](https://twitter.com/jr_nv/status/1036702461325651975), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/916) **[Completado]**
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/855), [Twitter 1.1](https://twitter.com/jr_nv/status/1027283586381242368), [Twitter 1.2-1](https://twitter.com/jr_nv/status/1027284026573447168),  [Twitter 1.2-2](https://twitter.com/jr_nv/status/1027284300675379201). **[Completado]**
-* Usa Alhambra II
 
 ## llmll (@FACOMJ)
 
