@@ -2,8 +2,8 @@ notas
 
 ## Josep Montoliu (Klarojms)
 
-* Total Bitpoints: 435 (+53)
-* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/917) **[Completado]**
+* Total Bitpoints: 435 (+60)
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/917) **[Completado]**. Ejercicio libre muy bueno: +7 Bitpoints
 * Tenía: 410 (+53)
 
 ## Jose Ramón (@jr_nv, JuniorNV)
