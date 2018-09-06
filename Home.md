@@ -1,5 +1,10 @@
 notas
 
+## Enrique Domínguez (@endoju)
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944)
+
 ## Jose Ramón (@jr_nv, JuniorNV)
 
 * Total Bitpoints: 29/31
