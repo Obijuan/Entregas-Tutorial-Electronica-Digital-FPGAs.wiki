@@ -1,5 +1,12 @@
 notas
 
+## J. Pérez Bernal (@jperezbernal)
+
+* Total Bitpoints: 7/10
+* Tutorial 2: 3/6. [Entrega twitter. Ej1](https://twitter.com/jperezbernal/status/1035915273356959745), [Twitter 2](https://twitter.com/jperezbernal/status/1037390854871285760). Falta entregas github
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/jperezbernal/status/1034735149282467840). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/886) **[Completado]**
+
 ## Jose Ramón (@jr_nv, JuniorNV)
 
 * Total Bitpoints: 10/10
@@ -173,13 +180,6 @@ notas
 
 * Tutorial 23: (Pendiente asignar Bitpoints). Procesado todo en twitter. Esperando entrega por github. [Entrega twitter](https://twitter.com/javivicen/status/1035931786793164801), [Ejercicio 4](https://twitter.com/javivicen/status/1035931793155928064)
 * Tenía: 340 (+15) por la entrega del tutorial 22 
-
-## J. Pérez Bernal (@jperezbernal)
-
-* Total Bitpoints: 5/10
-* Tutorial 2: 1/6. [Entrega twitter. Ej1](https://twitter.com/jperezbernal/status/1035915273356959745). Falta Ej2. Falta entregas github
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/jperezbernal/status/1034735149282467840). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/886) **[Completado]**
 
 ## Héctor Fernández (@HctrFernandez)
 
