@@ -2,8 +2,8 @@ notas
 
 ##  oscar martinez (@sunday5_5)
 
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Twitter](https://twitter.com/sunday5_5/status/1037616756796399616). Falta github
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Twitter](https://twitter.com/sunday5_5/status/1037616756796399616), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/921/commits/3317fbbadbf9ba58a20b801ef608fa2f5f3acf35) **[Completado]**
 
 ## Enrique Domínguez (@endoju)
 
