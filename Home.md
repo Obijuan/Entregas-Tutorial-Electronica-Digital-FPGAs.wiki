@@ -2,6 +2,9 @@ notas
 
 ##  SoJu3 (@N10_SoJu3)
 
+* Tutorial 5: x/x. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/927), [Twitter](https://twitter.com/N10_SoJu3/status/1037949004213039104), [Twitter 2](https://twitter.com/N10_SoJu3/status/1037961174992805888), [Twitter 3](https://twitter.com/N10_SoJu3/status/1037961174992805888)
+* Total Bitpoints: 26/31
+* Tutorial 4: 10/10. Convalidado por [Este Vídeo](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/raw/master/Tutorial-5/SoJu3/Nueva%20placa%20de%20desarrollo%20Libre%20en%20la%20comunidad.mp4) **[Completado]**
 * Total Bitpoints: 16/21
 * Tutorial 3: 6/11. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/894), [Entrega twitter](https://twitter.com/N10_SoJu3/status/1036310484360855553). Falta Ej 3. Falta Ej. Libre
 * Total Bitpoints: 10/10
