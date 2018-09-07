@@ -1,5 +1,10 @@
 notas
 
+##  Endimion-0130
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/926) (No encuentro envío por redes sociales) **[Completado]**
+
 ## llmll (@FACOMJ)
 
 * Tutorial Bitpoints: 105/140
