@@ -4,11 +4,8 @@ notas
 
 * Total Bitpoints: 40/40
 * Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/927), [Twitter](https://twitter.com/N10_SoJu3/status/1037949004213039104), [Twitter 2](https://twitter.com/N10_SoJu3/status/1037961174992805888), [Twitter 3](https://twitter.com/N10_SoJu3/status/1037961174992805888) **[Completado]**
-* Total Bitpoints: 31/31
 * Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/934), [Twitter](https://twitter.com/N10_SoJu3/status/1038127492383629312) **[Completado]**
-* Total Bitpoints: 21/21
-* Tutorial 3: 11/11. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/894), [Entrega twitter](https://twitter.com/N10_SoJu3/status/1036310484360855553). Convalidado por [Este Vídeo](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/raw/master/Tutorial-5/SoJu3/Nueva%20placa%20de%20desarrollo%20Libre%20en%20la%20comunidad.mp4),
-* Total Bitpoints: 10/10
+* Tutorial 3: 11/11. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/894), [Entrega twitter](https://twitter.com/N10_SoJu3/status/1036310484360855553). Convalidado por [Este Vídeo](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/raw/master/Tutorial-5/SoJu3/Nueva%20placa%20de%20desarrollo%20Libre%20en%20la%20comunidad.mp4) **[Completado]**
 * Tutorial 2: 6/6. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/894), [Entrega twitter](https://twitter.com/N10_SoJu3/status/1036045459306033152) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/N10_SoJu3/status/1035586200776658944), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/894) **[Completado]**
 * Usa la **TinyFPGA Bx**
