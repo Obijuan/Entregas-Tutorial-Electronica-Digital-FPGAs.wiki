@@ -1,5 +1,12 @@
 notas
 
+## Santiago Ventura (@pinto_santisan, Makerventura)
+
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/929), [Twitter](https://twitter.com/pinto_santisan/status/1038107799564238854) **[Completado]**
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/929), [Entrega twitter](https://twitter.com/pinto_santisan/status/1036335960970145794) **[Completado]**
+
 ## Luis Alonso (@luisenberlin)
 
 * Total Bitpoints: 4/4
@@ -67,13 +74,6 @@ notas
 * Tutorial 2: 6/6. [Twitter 2.1](https://twitter.com/jr_nv/status/1036701515753377794). [Twitter 2.2](https://twitter.com/jr_nv/status/1036702461325651975), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/916) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/855), [Twitter 1.1](https://twitter.com/jr_nv/status/1027283586381242368), [Twitter 1.2-1](https://twitter.com/jr_nv/status/1027284026573447168),  [Twitter 1.2-2](https://twitter.com/jr_nv/status/1027284300675379201). **[Completado]**
 * Usa Alhambra II
-
-## Santiago Ventura (@pinto_santisan, Makerventura)
-
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/929), [Twitter](https://twitter.com/pinto_santisan/status/1038107799564238854) **[Completado]**
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/929), [Entrega twitter](https://twitter.com/pinto_santisan/status/1036335960970145794) **[Completado]**
 
 ## Héctor López (@Afuallapis)
 
