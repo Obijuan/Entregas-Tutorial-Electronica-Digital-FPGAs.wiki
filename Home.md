@@ -1,5 +1,11 @@
 notas
 
+##  Endimion-0130
+
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/932) **[Completado]**
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/926) (No encuentro envío por redes sociales) **[Completado]**
+
 ## Andrés (@Avarez_)
 
 * Total Bitpoints: 435 (+13)
@@ -52,11 +58,6 @@ notas
 * Tutorial 2: 6/6. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/894), [Entrega twitter](https://twitter.com/N10_SoJu3/status/1036045459306033152) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/N10_SoJu3/status/1035586200776658944), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/894) **[Completado]**
 * Usa la **TinyFPGA Bx**
-
-##  Endimion-0130
-
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/926) (No encuentro envío por redes sociales) **[Completado]**
 
 ## llmll (@FACOMJ)
 
