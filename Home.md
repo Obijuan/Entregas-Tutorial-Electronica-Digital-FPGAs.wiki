@@ -2,6 +2,7 @@ notas
 
 ## Sergio GM (@sergonau, sergomo)
 
+* Tutorial 8: x/x. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/933), [Twitter 1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/933)
 * Total Bitpoints: 59/62
 * Tutorial 7: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/912), [Twitter 1](https://twitter.com/sergonau/status/1037025797972918273), [Twitter 2](https://twitter.com/sergonau/status/1037030287937548290), [Twitter hilo](https://twitter.com/sergonau/status/1037022930008526848) **[Completado]**
 * Total Bitpoints: 48/51
