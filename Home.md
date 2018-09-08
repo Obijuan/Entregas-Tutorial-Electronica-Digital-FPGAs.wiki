@@ -2,6 +2,7 @@ notas
 
 ## Santiago Ventura (@pinto_santisan, Makerventura)
 
+* Tutorial 3: x/x. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/937)
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/929), [Twitter](https://twitter.com/pinto_santisan/status/1038107799564238854) **[Completado]**
 * Total Bitpoints: 4/4
