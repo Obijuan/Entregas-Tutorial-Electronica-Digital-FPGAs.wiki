@@ -3,7 +3,7 @@ notas
 ## Héctor López (@Afuallapis)
 
 * Total Bitpoints: 108/110
-* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/928), [Twitter 1](https://twitter.com/Afuallapis/status/1038086971976048640), [Twitter 2](https://twitter.com/Afuallapis/status/1038087329943089152), [Twitter 3](https://twitter.com/Afuallapis/status/1038087548550164480), [Twitter 4](https://twitter.com/Afuallapis/status/1038087766779867136), [Twitter 5](https://twitter.com/Afuallapis/status/1038087929468477440)
+* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/928), [Twitter 1](https://twitter.com/Afuallapis/status/1038086971976048640), [Twitter 2](https://twitter.com/Afuallapis/status/1038087329943089152), [Twitter 3](https://twitter.com/Afuallapis/status/1038087548550164480), [Twitter 4](https://twitter.com/Afuallapis/status/1038087766779867136), [Twitter 5](https://twitter.com/Afuallapis/status/1038087929468477440) **[Completado]**
 * Tenía: 92
 
 ## David Arenillas (@darenillas)
