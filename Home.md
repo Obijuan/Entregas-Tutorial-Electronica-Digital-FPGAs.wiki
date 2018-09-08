@@ -1,5 +1,10 @@
 notas
 
+## Luis Alonso (@luisenberlin)
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/936), [Twitter](https://twitter.com/luisenberlin/status/1038149841958912000) **[Completado]**
+
 ## Manuel Andújar (Matalobo)
 
 * Total Bitpoints: 385 (+6)
