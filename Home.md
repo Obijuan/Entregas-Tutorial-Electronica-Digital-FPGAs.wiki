@@ -2,7 +2,9 @@ notas
 
 ## Jose Ramón (@jr_nv, JuniorNV)
 
-* Total Bipoints: 36/40
+* Total Bitpoints: 47/51
+* Tutorial 6:11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/930), [Twitter 1](https://twitter.com/jr_nv/status/1038102651278434306), [Twitter 2](https://twitter.com/jr_nv/status/1038106018654416902), [Twitter 3](https://twitter.com/jr_nv/status/1038107968854745088), [Twitter 4]()
+* Total Bipoints: 36/40 **[Completado]**
 * Tutorial 5: 7/7. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/922), [Twitter 1](https://twitter.com/jr_nv/status/1037750981008805888), [Twitter 2](https://twitter.com/jr_nv/status/1037751157635067904)
 * Total Bitpoints: 29/31
 * Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/919), [Twitter 1](https://twitter.com/jr_nv/status/1037413522047750145), [Twitter 2](https://twitter.com/jr_nv/status/1037414297658384385) **[Completado]**
