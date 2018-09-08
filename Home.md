@@ -1,5 +1,11 @@
 notas
 
+## Manuel Andújar (Matalobo)
+
+* Total Bitpoints: 385 (+6)
+* Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/935) **[Completado]**
+* Tenía: 360 (+6)
+
 ##  SoJu3 (@N10_SoJu3)
 
 * Total Bitpoints: 51/51
