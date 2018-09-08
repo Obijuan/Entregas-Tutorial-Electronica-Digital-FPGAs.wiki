@@ -1,5 +1,10 @@
 notas
 
+## David Arenillas (@darenillas)
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/darenillas/status/1038053300812369920). Falta entrega github
+
 ##  SoJu3 (@N10_SoJu3)
 
 * Total Bitpoints: 35/40
