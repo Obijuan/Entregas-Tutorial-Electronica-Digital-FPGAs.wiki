@@ -1,5 +1,7 @@
 notas
 
+* Pendiente en G+: https://plus.google.com/+JuanGonzalezGomez/posts/Ek26MwW3jEq?fscid=z13pdtlw0n30c152m23jjz0his3lzzmrz04.1536425340275929
+
 ## Roberto del campo (@Robertodcrsj, robertou2)
 
 * Total Bitpoints: 335/410
