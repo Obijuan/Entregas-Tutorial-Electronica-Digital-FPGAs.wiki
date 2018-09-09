@@ -4,7 +4,7 @@ notas
 
 * Total Bitpoints: 117/172
 * Tutorial 14: 12/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/939), [Twitter 1](https://twitter.com/FACOMJ/status/1038566013753810949)
-* Tutorial 13: 0/18.  **No entregado**
+* **Tutorial 13: 0/18**.  **No entregado**
 * Tutorial Bitpoints: 105/140
 * Tutorial 12: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/925), [Twitter 1](https://twitter.com/FACOMJ/status/1037818118696038402), [Twitter 2](https://twitter.com/FACOMJ/status/1037818791902814208)
 * Total Bitpoints: 92/124
