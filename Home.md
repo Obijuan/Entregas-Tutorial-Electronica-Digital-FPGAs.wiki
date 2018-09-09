@@ -2,6 +2,8 @@ notas
 
 ## Santiago Ventura (@pinto_santisan, Makerventura)
 
+* Total Bitpoints: 36/40
+* Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/938), [Twitter 1](https://twitter.com/pinto_santisan/status/1038490414708338689). Falta Ej. Libre
 * Total Bitpoints: 29/31
 * Tutorial 4: 8/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/938), [Twitter 1](https://twitter.com/pinto_santisan/status/1038371517313241088). Falta Ej. libre
 * Total Bitpoints: 21/21
