@@ -10,7 +10,7 @@ notas
 * Tutorial 3: 11/11. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/894), [Entrega twitter](https://twitter.com/N10_SoJu3/status/1036310484360855553). Convalidado por [Este Vídeo](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/raw/master/Tutorial-5/SoJu3/Nueva%20placa%20de%20desarrollo%20Libre%20en%20la%20comunidad.mp4) **[Completado]**
 * Tutorial 2: 6/6. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/894), [Entrega twitter](https://twitter.com/N10_SoJu3/status/1036045459306033152) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/N10_SoJu3/status/1035586200776658944), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/894) **[Completado]**
-* Usa la **TinyFPGA Bx**
+* Usa la **TinyFPGA Bx**. Guatemala
 
 ## llmll (@FACOMJ)
 
