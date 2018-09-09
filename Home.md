@@ -2,6 +2,8 @@ notas
 
 ## Roberto del campo (@Robertodcrsj, robertou2)
 
+* Total Bitpoints: 335/410
+* Tutorial 25: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/941), [Twitter](https://twitter.com/Robertodcrsj/status/1038702037775601666). Falta Ej. Libre
 * Total Bitpoints: 315/385
 * Tutorial 24: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/920), [Twitter 1](https://twitter.com/Robertodcrsj/status/1037410072811511815). Falta Ej. Libre
 * Total Bitpoints: 295/360
@@ -443,4 +445,4 @@ notas
 | Tutorial 23 | 360             |
 | Tutorial 24 | 385             |
 | Tutorial 25 | 410             |
-| Tutorial 26 |      |
+| Tutorial 26 | 435             |
