@@ -1,5 +1,12 @@
 notas
 
+## Enrique Domínguez (@endoju)
+
+* Total Bitpoints: 7/10
+* Tutorial 2: 3/6. [Twitter](https://twitter.com/endoju/status/1038343330621534209). Faltan entregas por github
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/924) **[Completado]**
+
 ## Jose Ramón (@jr_nv, JuniorNV)
 
 * Total Bitpoints: 64/80
@@ -114,11 +121,6 @@ notas
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6 Bitpoints. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/888). [Entrega twitter](https://twitter.com/FACOMJ/status/1035174422083194881) **[Completado]**
 * Tutorial 1: 4/4. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/888).[Entrega twitter](https://twitter.com/FACOMJ/status/1034394349285638145) **[Completado]**
-
-## Enrique Domínguez (@endoju)
-
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/924) **[Completado]**
 
 ## Fernando Brea (@fernando_brea)
 
