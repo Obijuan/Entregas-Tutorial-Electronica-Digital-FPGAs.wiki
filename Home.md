@@ -1,5 +1,10 @@
 notas
 
+## Garciasa
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/garciasa/status/1038394005497753600). Falta entrega github
+
 ## Santiago Ventura (@pinto_santisan, Makerventura)
 
 * Total Bitpoints: 36/40
