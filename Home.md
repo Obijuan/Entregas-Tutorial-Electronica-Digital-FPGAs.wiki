@@ -4,6 +4,11 @@ notas
 
 * Pendiente en G+: https://plus.google.com/103509289484260733143 
 
+## Daroch
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/956). No encuentro su entrega en Twitter o G+. **[Completado]**
+
 ## David Arenillas (@darenillas)
 
 * Total Bitpoints: 4/4
