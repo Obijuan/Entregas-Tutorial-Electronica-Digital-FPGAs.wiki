@@ -4,6 +4,11 @@ notas
 
 * Pendiente en G+: https://plus.google.com/103509289484260733143 
 
+## Juan Carlos Marín Giraldo
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Google+](https://plus.google.com/+JuanGonzalezGomez/posts/Ek26MwW3jEq?fscid=z13pdtlw0n30c152m23jjz0his3lzzmrz04.1536425340275929). Falta entrega por Github
+
 ## llmll (@FACOMJ)
 
 * Total Bitpoints: 132/240
