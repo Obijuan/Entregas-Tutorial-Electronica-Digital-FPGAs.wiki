@@ -4,6 +4,11 @@ notas
 
 * Pendiente en G+: https://plus.google.com/103509289484260733143 
 
+##  Francisco Javier (@Swarkor
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/Swarkor/status/1039219172163690497). Falta Github
+
 ## Jesús Sorroche (TechImagine3D)
 
 * Total Bitpoints: 4/4
