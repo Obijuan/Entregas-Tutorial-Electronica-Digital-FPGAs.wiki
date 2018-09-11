@@ -4,6 +4,30 @@ notas
 
 * Pendiente en G+: https://plus.google.com/103509289484260733143 
 
+## Andrés Prieto-Moreno (aprieto)
+
+* Total Bitpoints: 
+* [Entrega iconos](https://github.com/FPGAwars/icestudio-block-icons/commit/ca267921332b82bbf2d3c20bc13e093b910aa900): Switches: +20
+* [Entrega iconos](https://github.com/FPGAwars/icestudio-block-icons/commit/644f7cb711f556b92e1ff4efb260617ecea09275): Stepper: +5
+* [Entrega iconos](https://github.com/FPGAwars/icestudio-block-icons/commit/fbef7e174b05d2930cfb9e5d6c0d84b9eabed39a): Agregadores/separadores de bus: +20
+* [Entrega icono](https://github.com/FPGAwars/icestudio-block-icons/commit/d7dc8e77f4cbd2c11022c73ec831735aa681776e): Joiner
+* [Entrega icono](https://github.com/FPGAwars/icestudio-block-icons/commit/a9478baa997165068ee8bf66bc6224dc14cebe38): Franky II
+* [Entrega icono](https://github.com/FPGAwars/icestudio-block-icons/commit/7ebd73c99cd7aa57e802ced59b779121b475c786): +5 Bitpoints
+* [Entrega icono](https://github.com/FPGAwars/icestudio-block-icons/commit/22646f58aacf51867d8ed815c38babc2c3a9ae18): +5 Bitpoints
+* [Entrega de bloques](https://github.com/FPGAwars/icestudio-blocks/commit/cb106a09a20e8c296707f88c252615721543541b): Agregadores y separadores de bus: +20 Bitpoints
+* [Entrega de bloques](https://github.com/FPGAwars/icestudio-blocks/commit/b675536b7cb12d2feeea9b3b7ecd32571c375461): Franky I y II: +10 Bitpoints
+* [Entrega de bloques](https://github.com/FPGAwars/icestudio-blocks/commit/8d23a951e645fbeb668a3c6aacf810ac017ae81a): Tablas de 3 entradas y de 1 a 8 bits: +20 Bitpoints
+* [Entrega de bloques](https://github.com/FPGAwars/icestudio-blocks/commit/9d85a115026002573a21e08e097f8f3a530be78a): Stepper: +5 Bitpoints
+* [Entrega de bloques](https://github.com/FPGAwars/icestudio-blocks/commit/a43df8d878d90db4c9ecfbbf8cb77a93afacd37a): 4 Interruptores: +20 Bitpoints
+* Total Bitpoints: 385 (+15)
+* Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/949), [Twitter 1](https://twitter.com/Keithpmt/status/1039430324642443264), [Vídeo](https://twitter.com/Keithpmt/status/1039430425070825472), [Vídeo-3](https://twitter.com/Keithpmt/status/1039430641052340224), [Vídeo-4](https://twitter.com/Keithpmt/status/1039430713185947648) **[Completado]**
+* Tutorial 23: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/949), [Twitter](https://twitter.com/Keithpmt/status/1038893758215905280) **[Completado]**
+* Tutorial 22: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/905), [Twitter](https://twitter.com/Keithpmt/status/1036668521495719936), [Twitter 2](https://twitter.com/Keithpmt/status/1036674852764016640), [Twitter 3](https://twitter.com/Keithpmt/status/1036675134201901056), [Twitter 4](https://twitter.com/Keithpmt/status/1036675483176325121), [Twitter 5](https://twitter.com/Keithpmt/status/1036676589746933760) **[Completado]**
+* Contribución de iconos: [Entrega icestudio-blocks-icon](https://github.com/FPGAwars/icestudio-block-icons/pull/10) (+15 Bitpoints)
+* Tutorial 21: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036329195784364032) **[Completado]**
+* Tutorial 20: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036139232115343360) **[Completado]**
+* Tenía 280/280 (T19)
+
 ## Jose Ramón (@jr_nv, JuniorNV)
 
 * Total Bitpoints: 94/94
@@ -96,18 +120,6 @@ notas
 * Tutorial 2: 3/6. [Twitter](https://twitter.com/endoju/status/1038343330621534209). Faltan entregas por github
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/924) **[Completado]**
-
-## Andrés Prieto-Moreno (aprieto)
-
-* Total Bitpoints: 385 (+15)
-* Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/949), [Twitter 1](https://twitter.com/Keithpmt/status/1039430324642443264), [Vídeo](https://twitter.com/Keithpmt/status/1039430425070825472), [Vídeo-3](https://twitter.com/Keithpmt/status/1039430641052340224), [Vídeo-4](https://twitter.com/Keithpmt/status/1039430713185947648) **[Completado]**
-* Tutorial 23: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/949), [Twitter](https://twitter.com/Keithpmt/status/1038893758215905280) **[Completado]**
-* Tutorial 22: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/905), [Twitter](https://twitter.com/Keithpmt/status/1036668521495719936), [Twitter 2](https://twitter.com/Keithpmt/status/1036674852764016640), [Twitter 3](https://twitter.com/Keithpmt/status/1036675134201901056), [Twitter 4](https://twitter.com/Keithpmt/status/1036675483176325121), [Twitter 5](https://twitter.com/Keithpmt/status/1036676589746933760) **[Completado]**
-* Contribución de iconos: [Entrega icestudio-blocks-icon](https://github.com/FPGAwars/icestudio-block-icons/pull/10) (+15 Bitpoints)
-* Tutorial 21: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036329195784364032) **[Completado]**
-* Tutorial 20: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036139232115343360) **[Completado]**
-* Tenía 280/280 (T19)
-
 
 ## Fernando Brea (@fernando_brea)
 
