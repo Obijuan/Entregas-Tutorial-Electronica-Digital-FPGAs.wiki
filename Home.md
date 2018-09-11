@@ -4,6 +4,8 @@ notas
 
 * Pendiente en G+: https://plus.google.com/103509289484260733143 
 
+* Revisar a Roberto del Campo. Muy bueno. Merece más bitpoints
+
 ## Roberto del campo (@Robertodcrsj, robertou2)
 
 * Total Bitpoints: 355/435
