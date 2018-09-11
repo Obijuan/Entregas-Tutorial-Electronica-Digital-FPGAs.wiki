@@ -9,7 +9,7 @@ notas
 ## Manuel Andújar (Matalobo)
 
 * Total Bitpoints: 431/435
-* Tutorial 26: 20/25. Falta Ejercicio libre
+* Tutorial 26: 20/25. Falta Ejercicio libre (1 punto tomado del crédito)
 * Total Bitpoints: 410 (+1)
 * Tutorial 25: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/945) **[Completado]**
 * Total Bitpoints: 385 (+6)
