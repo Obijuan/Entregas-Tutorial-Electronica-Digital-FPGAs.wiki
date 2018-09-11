@@ -14,7 +14,6 @@ notas
 * Tutorial 22: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/905), [Twitter](https://twitter.com/Keithpmt/status/1036668521495719936), [Twitter 2](https://twitter.com/Keithpmt/status/1036674852764016640), [Twitter 3](https://twitter.com/Keithpmt/status/1036675134201901056), [Twitter 4](https://twitter.com/Keithpmt/status/1036675483176325121), [Twitter 5](https://twitter.com/Keithpmt/status/1036676589746933760) **[Completado]**
 * Total Bitpoints: 320 (+15)
 * Contribución de iconos: [Entrega icestudio-blocks-icon](https://github.com/FPGAwars/icestudio-block-icons/pull/10) (+15 Bitpoints)
-* Total Bitpoints: 320/320
 * Tutorial 21: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036329195784364032) **[Completado]**
 * Tutorial 20: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036139232115343360) **[Completado]**
 * Tenía 280/280 (T19)
