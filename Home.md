@@ -2,6 +2,8 @@ notas
 
 ## Francisco Jose Martinez Marcos (FJMM0)
 
+* Total Bitpoints: 26/40
+* Tutorial 5: 6/9. [G+](https://photos.google.com/share/AF1QipPaDCxHXN3n3CLKIGqfUUUPGw765wCajjA5nh0Z9IVBIZc-dkNXy-H6odvnIWysPw?key=YlJwN3ZEeXVsbjJFVW1uNW1WWEZHQjFGeTh3Vnpn). Falta entrega github
 * Total Bitpoints: 20/31
 * Tutorial 4: 5/10. [G+](https://plus.google.com/u/0/photos/103509289484260733143/album/6599870497423946993?authkey=CMnNlYjJ5ca1zgE). Falta entrega github. Falta Ej. libre
 * Total Bitpoints: 15/21
