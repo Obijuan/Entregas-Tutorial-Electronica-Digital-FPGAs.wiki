@@ -6,6 +6,12 @@ notas
 
 * Revisar a Roberto del Campo. Muy bueno. Merece más bitpoints
 
+## Manuel Andújar (Matalobo)
+
+* Total Bitpoints: 385 (+6)
+* Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/935) **[Completado]**
+* Tenía: 360 (+6)
+
 ## Roberto del campo (@Robertodcrsj, robertou2)
 
 * Total Bitpoints: 355/435
@@ -137,12 +143,6 @@ notas
 * Tutorial 2: 3/6. [Twitter](https://twitter.com/endoju/status/1038343330621534209). Faltan entregas por github
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/924) **[Completado]**
-
-## Manuel Andújar (Matalobo)
-
-* Total Bitpoints: 385 (+6)
-* Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/935) **[Completado]**
-* Tenía: 360 (+6)
 
 ## Sergio GM (@sergonau, sergomo)
 
