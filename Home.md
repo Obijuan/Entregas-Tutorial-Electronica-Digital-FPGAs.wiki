@@ -2,6 +2,8 @@ notas
 
 ## Francisco Jose Martinez Marcos (FJMM0)
 
+* Total Bitpoints: 15/21
+* Tutorial 3: 8/11. [G+](https://plus.google.com/u/0/photos/103509289484260733143/album/6599860354126373761?authkey=CI2owuGCsqul7gE). Falta entrega Github. El ej. libre es la impresión de PCBprints 
 * Total Bitpoints: 7/10
 * Tutorial 2: 3/6. [Ej1, G+](https://plus.google.com/photos/photo/103509289484260733143/6594102273992229602), [Ej2](https://plus.google.com/photos/103509289484260733143/album/6599593892694634689?authkey=CLHDpfi_6ryguAE). Falta entrega por Github
 * Total Bitpoints: 4/4
