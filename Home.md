@@ -6,7 +6,7 @@ notas
 
 ## Andrés Prieto-Moreno (aprieto)
 
-* Total Bitpoints: 
+* Total Bitpoints: 385 (+150)
 * [Entrega iconos](https://github.com/FPGAwars/icestudio-block-icons/commit/ca267921332b82bbf2d3c20bc13e093b910aa900): Switches: +20
 * [Entrega iconos](https://github.com/FPGAwars/icestudio-block-icons/commit/644f7cb711f556b92e1ff4efb260617ecea09275): Stepper: +5
 * [Entrega iconos](https://github.com/FPGAwars/icestudio-block-icons/commit/fbef7e174b05d2930cfb9e5d6c0d84b9eabed39a): Agregadores/separadores de bus: +20
