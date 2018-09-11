@@ -6,6 +6,8 @@ notas
 
 ## Ximo Catala (Ximocat)
 
+* Total Bitpoints: 435 (+80)
+* [Entrega de 4 iconos](https://github.com/FPGAwars/icestudio-block-icons/pull/12): +20 Bitpoints. **Icestudio-block-icons**
 * Total Bitpoints 435 (+60)
 * [Entrega de 4 bloques](https://github.com/FPGAwars/icestudio-blocks/pull/8): +20 Bipoints. **Icestudio-blocks**
 * Total Bitpoints: 435 (+40)
