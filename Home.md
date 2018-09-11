@@ -4,6 +4,13 @@ notas
 
 * Pendiente en G+: https://plus.google.com/103509289484260733143 
 
+## Enrique Domínguez (@endoju)
+
+* Total Bitpoints: 7/10
+* Tutorial 2: 3/6. [Twitter](https://twitter.com/endoju/status/1038343330621534209). Faltan entregas por github
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/924) **[Completado]**
+
 ## Andrés Prieto-Moreno (aprieto)
 
 * Total Bitpoints: 385 (+15)
@@ -187,13 +194,6 @@ notas
 
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Twitter](https://twitter.com/garciasa/status/1038394005497753600). Falta entrega github
-
-## Enrique Domínguez (@endoju)
-
-* Total Bitpoints: 7/10
-* Tutorial 2: 3/6. [Twitter](https://twitter.com/endoju/status/1038343330621534209). Faltan entregas por github
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/924) **[Completado]**
 
 ##  Endimion-0130
 
