@@ -6,7 +6,8 @@ notas
 
 ## Ximo Catala (Ximocat)
 
-* Tutorial 26: x/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/952), [Twitter](https://twitter.com/ximocatala/status/1039197528984571904)
+* Total Bitpoints: 435 (+40)
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/952), [Twitter](https://twitter.com/ximocatala/status/1039197528984571904) **[Completado]**
 * Tenía: 410 (+40)
 
 ## Santiago Ventura (@pinto_santisan, Makerventura)
