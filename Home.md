@@ -1,7 +1,5 @@
 notas
 
-* Pendiente en G+: https://plus.google.com/+JuanGonzalezGomez/posts/Ek26MwW3jEq?fscid=z13pdtlw0n30c152m23jjz0his3lzzmrz04.1536425340275929
-
 * Pendiente en G+: https://plus.google.com/103509289484260733143 
 
 ## Juan Carlos Marín Giraldo
