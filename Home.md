@@ -2,6 +2,24 @@ notas
 
 * Pendiente en G+: https://plus.google.com/+JuanGonzalezGomez/posts/Ek26MwW3jEq?fscid=z13pdtlw0n30c152m23jjz0his3lzzmrz04.1536425340275929
 
+## Roberto del campo (@Robertodcrsj, robertou2)
+
+* Total Bitpoints: 335/410
+* Tutorial 25: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/941), [Twitter](https://twitter.com/Robertodcrsj/status/1038702037775601666). Falta Ej. Libre
+* Total Bitpoints: 315/385
+* Tutorial 24: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/920), [Twitter 1](https://twitter.com/Robertodcrsj/status/1037410072811511815). Falta Ej. Libre
+* Total Bitpoints: 295/360
+* Tutorial 23: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/906), [Twitter](https://twitter.com/Robertodcrsj/status/1036672251385585666). Falta ejercicio libre
+* Total Bitpoints: 275/340
+* Tutorial 22: 15/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/895), [Entrega twitter](https://twitter.com/Robertodcrsj/status/1036173277998264320). Falta ejercicio libre
+* Total Bitpoints: 260/320
+* Tutorial 21: 15/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/895), [Entrega twitter](https://twitter.com/Robertodcrsj/status/1036172694285414401). Falta ejercicio libre
+* Total Bitpoints: 245/300
+* Tutorial 20: 15/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/890), [Entrega twitter](https://twitter.com/Robertodcrsj/status/1035571326436732932). Falta ejercicio libre
+* Total Bitpoints: 230/280
+* Tutorial 19: 15/20. [Entrega twiter](https://twitter.com/Robertodcrsj/status/1035571008852447232). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/890). Falta ejercicio libre
+* Tenía: 215
+
 ## Jose Ramón (@jr_nv, JuniorNV)
 
 * Total Bitpoints: 86/94
@@ -36,24 +54,6 @@ notas
 * Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/937), [Twitter](https://twitter.com/pinto_santisan/status/1038350187515858944) **[Completado]**
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/929), [Twitter](https://twitter.com/pinto_santisan/status/1038107799564238854) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/929), [Entrega twitter](https://twitter.com/pinto_santisan/status/1036335960970145794) **[Completado]**
-
-## Roberto del campo (@Robertodcrsj, robertou2)
-
-* Total Bitpoints: 335/410
-* Tutorial 25: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/941), [Twitter](https://twitter.com/Robertodcrsj/status/1038702037775601666). Falta Ej. Libre
-* Total Bitpoints: 315/385
-* Tutorial 24: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/920), [Twitter 1](https://twitter.com/Robertodcrsj/status/1037410072811511815). Falta Ej. Libre
-* Total Bitpoints: 295/360
-* Tutorial 23: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/906), [Twitter](https://twitter.com/Robertodcrsj/status/1036672251385585666). Falta ejercicio libre
-* Total Bitpoints: 275/340
-* Tutorial 22: 15/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/895), [Entrega twitter](https://twitter.com/Robertodcrsj/status/1036173277998264320). Falta ejercicio libre
-* Total Bitpoints: 260/320
-* Tutorial 21: 15/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/895), [Entrega twitter](https://twitter.com/Robertodcrsj/status/1036172694285414401). Falta ejercicio libre
-* Total Bitpoints: 245/300
-* Tutorial 20: 15/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/890), [Entrega twitter](https://twitter.com/Robertodcrsj/status/1035571326436732932). Falta ejercicio libre
-* Total Bitpoints: 230/280
-* Tutorial 19: 15/20. [Entrega twiter](https://twitter.com/Robertodcrsj/status/1035571008852447232). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/890). Falta ejercicio libre
-* Tenía: 215
 
 ##  SoJu3 (@N10_SoJu3)
 
