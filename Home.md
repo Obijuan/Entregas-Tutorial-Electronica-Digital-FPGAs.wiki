@@ -1,7 +1,5 @@
 notas
 
-* Pendiente en G+: https://plus.google.com/103509289484260733143 
-
 ## Francisco Jose Martinez Marcos (FJMM0)
 
 * Total Bitpoints: 7/10
