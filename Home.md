@@ -6,6 +6,8 @@ notas
 
 ## Josep Montoliu (Klarojms)
 
+* Total Bitpoints: 435 (+70
+* [Entrega de icono de bloque](https://github.com/FPGAwars/icestudio-block-icons/pull/11). **Icestudio-block-icons**. +5 Bitpoints
 * Total Bitpoints: 435 (+65)
 * [Entrega de bloque](https://github.com/FPGAwars/icestudio-blocks/pull/7). **Icestudio-blocks**. +5 Bitpoints
 * Total Bitpoints: 435 (+60)
