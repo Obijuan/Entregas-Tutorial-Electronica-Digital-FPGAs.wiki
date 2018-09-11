@@ -6,6 +6,8 @@ notas
 
 ## Ximo Catala (Ximocat)
 
+* Total Bitpoints 435 (+60)
+* Entrega de 4 bloques: +20 Bipoints
 * Total Bitpoints: 435 (+40)
 * Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/952), [Twitter](https://twitter.com/ximocatala/status/1039197528984571904) **[Completado]**
 * Tenía: 410 (+40)
