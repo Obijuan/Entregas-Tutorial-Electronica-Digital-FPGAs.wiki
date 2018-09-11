@@ -6,6 +6,7 @@ notas
 
 ## Gut-mart 
 
+* Tutorial 22: x/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/950), [Twitter 1](https://twitter.com/gut_mart/status/1038944374128820225), [Twitter 2](https://twitter.com/gut_mart/status/1038944721324986368), [Twitter 3](https://twitter.com/gut_mart/status/1038945222216957953), [Twitter 4](https://twitter.com/gut_mart/status/1038945716213895168), [Twitter 5](https://twitter.com/gut_mart/status/1038948603010736128)
 * Total Bitpoints: 320 (+5)
 * [Aportación de icono SVG](https://github.com/FPGAwars/icestudio-block-icons/pull/9)
 * Total Bitpoints: 320/320
