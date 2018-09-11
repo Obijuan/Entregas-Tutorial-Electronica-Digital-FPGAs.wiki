@@ -2,6 +2,14 @@ notas
 
 * Pendiente en G+: https://plus.google.com/103509289484260733143 
 
+## Francisco Jose Martinez Marcos (FJMM0)
+
+* Total Bitpoints: 7/10
+* Tutorial 2: 3/6. [Ej1, G+](https://plus.google.com/photos/photo/103509289484260733143/6594102273992229602), [Ej2](https://plus.google.com/photos/103509289484260733143/album/6599593892694634689?authkey=CLHDpfi_6ryguAE). Falta entrega por Github
+* Total Bitpoints: 4/4
+* Tutoria 1: 4/4. [Entrega G+](https://plus.google.com/103509289484260733143). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/850) **[Completado]**
+
+
 ## Juan Carlos Marín Giraldo
 
 * Total Bitpoints: 2/4
@@ -395,14 +403,6 @@ notas
 * Tutorial 2. [Entrega twitter](https://twitter.com/nikitamartensit/status/1034393298583121920). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/876). Total bitpoints Tutorial 2: 6/6
 * Total Bitpoints: 4/4
 * Tutorial 1. [Entrega twitter, Ej1](https://twitter.com/nikitamartensit/status/1033998752615411712), [Entrega github fallida](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/870), [Entrega github ok](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/875) Total bitpoints tutorial 1: 4/4
-
-
-## Francisco Jose Martinez Marcos (FJMM0)
-
-* Total Bitpoints: 5/10
-* Tutorial 2: [Ej1, G+](https://plus.google.com/photos/photo/103509289484260733143/6594102273992229602). 1 Bitpoint. Tutorial 2: 1/6
-* Total Bitpoints: 4/4
-* Tutoria 1: [Entrega G+](https://plus.google.com/103509289484260733143). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/850). Bitpoints tutorial 1: 4/4
 
 ## Fernando Brea (@fernando_brea)
 
