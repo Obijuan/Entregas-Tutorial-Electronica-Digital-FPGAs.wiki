@@ -8,9 +8,7 @@ notas
 
 * Total Bitpoints: 385 (+15)
 * Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/949), [Twitter 1](https://twitter.com/Keithpmt/status/1039430324642443264), [Vídeo](https://twitter.com/Keithpmt/status/1039430425070825472), [Vídeo-3](https://twitter.com/Keithpmt/status/1039430641052340224), [Vídeo-4](https://twitter.com/Keithpmt/status/1039430713185947648) **[Completado]**
-* Total Bitpoint: 360 (+15)
 * Tutorial 23: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/949), [Twitter](https://twitter.com/Keithpmt/status/1038893758215905280) **[Completado]**
-* Total Bitpoints: 340 (+15)
 * Tutorial 22: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/905), [Twitter](https://twitter.com/Keithpmt/status/1036668521495719936), [Twitter 2](https://twitter.com/Keithpmt/status/1036674852764016640), [Twitter 3](https://twitter.com/Keithpmt/status/1036675134201901056), [Twitter 4](https://twitter.com/Keithpmt/status/1036675483176325121), [Twitter 5](https://twitter.com/Keithpmt/status/1036676589746933760) **[Completado]**
 * Total Bitpoints: 320 (+15)
 * Contribución de iconos: [Entrega icestudio-blocks-icon](https://github.com/FPGAwars/icestudio-block-icons/pull/10) (+15 Bitpoints)
