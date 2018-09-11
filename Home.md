@@ -6,6 +6,8 @@ notas
 
 ## Andrés Prieto-Moreno (aprieto)
 
+* Total Bitpoints: 385 (+15)
+* Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/949), [Twitter 1](https://twitter.com/Keithpmt/status/1039430324642443264), [Vídeo](https://twitter.com/Keithpmt/status/1039430425070825472), [Vídeo-3](https://twitter.com/Keithpmt/status/1039430641052340224), [Vídeo-4](https://twitter.com/Keithpmt/status/1039430713185947648) **[Completado]**
 * Total Bitpoint: 360 (+15)
 * Tutorial 23: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/949), [Twitter](https://twitter.com/Keithpmt/status/1038893758215905280) **[Completado]**
 * Total Bitpoints: 340 (+15)
