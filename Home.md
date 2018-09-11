@@ -8,6 +8,7 @@ notas
 * Tutorial 2: 3/6. [Ej1, G+](https://plus.google.com/photos/photo/103509289484260733143/6594102273992229602), [Ej2](https://plus.google.com/photos/103509289484260733143/album/6599593892694634689?authkey=CLHDpfi_6ryguAE). Falta entrega por Github
 * Total Bitpoints: 4/4
 * Tutoria 1: 4/4. [Entrega G+](https://plus.google.com/103509289484260733143). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/850) **[Completado]**
+* **Alhambra II**
 
 
 ## Juan Carlos Marín Giraldo
