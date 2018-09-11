@@ -2,6 +2,11 @@ notas
 
 * Pendiente en G+: https://plus.google.com/+JuanGonzalezGomez/posts/Ek26MwW3jEq?fscid=z13pdtlw0n30c152m23jjz0his3lzzmrz04.1536425340275929
 
+## Luis Alonso (@luisenberlin)
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/936), [Twitter](https://twitter.com/luisenberlin/status/1038149841958912000) **[Completado]**
+
 ## Santiago Ventura (@pinto_santisan, Makerventura)
 
 * Total Bitpoints: 45/51
@@ -122,11 +127,6 @@ notas
 * Tutorial 2: 3/6. [Twitter](https://twitter.com/endoju/status/1038343330621534209). Faltan entregas por github
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/924) **[Completado]**
-
-## Luis Alonso (@luisenberlin)
-
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/936), [Twitter](https://twitter.com/luisenberlin/status/1038149841958912000) **[Completado]**
 
 ## Manuel Andújar (Matalobo)
 
