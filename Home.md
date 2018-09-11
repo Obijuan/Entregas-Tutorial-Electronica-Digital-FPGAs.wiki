@@ -6,6 +6,8 @@ notas
 
 ## Enrique Domínguez (@endoju)
 
+* Total Bitpoints: 13/21
+* Tutorial 3: 6/11. [Twitter Ej1,2,3](https://twitter.com/endoju/status/1038903325952016386). Falta Github. Falta ejercicio Libre
 * Total Bitpoints: 7/10
 * Tutorial 2: 3/6. [Twitter](https://twitter.com/endoju/status/1038343330621534209). Faltan entregas por github
 * Total Bitpoints: 4/4
