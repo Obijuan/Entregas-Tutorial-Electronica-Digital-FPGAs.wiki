@@ -4,6 +4,14 @@ notas
 
 * Pendiente en G+: https://plus.google.com/103509289484260733143 
 
+## Gut-mart 
+
+* Total Bitpoints: 320 (+5)
+* [Aportación de icono SVG](https://github.com/FPGAwars/icestudio-block-icons/pull/9)
+* Total Bitpoints: 320/320
+* Tutorial 21: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/899), [Twitter](https://twitter.com/gut_mart/status/1036351373187723269), [Twitter, Ej3](https://twitter.com/gut_mart/status/1036351647243546625), [Twitter, Ej2](https://twitter.com/gut_mart/status/1036352153424748544)
+* Tenia: 300/300 (T20)
+
 ## Enrique Domínguez (@endoju)
 
 * Total Bitpoints: 13/21
@@ -250,15 +258,6 @@ notas
 * Total Bitpoints: **10/10**
 * Tutorial 2: 6/6. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/884). [Entrega twiter 1](https://twitter.com/angelmicelti/status/1034941890108551168), [Entrega twiter 2](https://twitter.com/angelmicelti/status/1034944966966083585) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/angelmicelti/status/1034397218806145025), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/878) **[Completado]**
-
-
-## Gut-mart 
-
-* Total Bitpoints: 320 (+5)
-* [Aportación de icono SVG](https://github.com/FPGAwars/icestudio-block-icons/pull/9)
-* Total Bitpoints: 320/320
-* Tutorial 21: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/899), [Twitter](https://twitter.com/gut_mart/status/1036351373187723269), [Twitter, Ej3](https://twitter.com/gut_mart/status/1036351647243546625), [Twitter, Ej2](https://twitter.com/gut_mart/status/1036352153424748544)
-* Tenia: 300/300 (T20)
 
 ## Angel Millán (@angelmicelti)  
 
