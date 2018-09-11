@@ -4,7 +4,8 @@ notas
 
 ## Luis Alonso (@luisenberlin)
 
-* Tutorial 2: x/6. [Github](), [Ej-1](https://twitter.com/luisenberlin/status/1038747743840358400)
+* Total Bitpoints: 6/10
+* Tutorial 2: 2/6. [Github Ej.1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/944), [Ej-1](https://twitter.com/luisenberlin/status/1038747743840358400). Falta Ej2 (2) + Entrega github Ej2 (2)
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/936), [Twitter](https://twitter.com/luisenberlin/status/1038149841958912000) **[Completado]**
 
