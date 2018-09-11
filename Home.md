@@ -4,6 +4,11 @@ notas
 
 * Pendiente en G+: https://plus.google.com/103509289484260733143 
 
+## Jesús Sorroche (TechImagine3D)
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/951). No localizado en twitter ni G+ todavía. **[Completado]**
+
 ## Josep Montoliu (Klarojms)
 
 * Total Bitpoints: 435 (+70)
