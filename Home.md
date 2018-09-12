@@ -1,5 +1,7 @@
 notas
 
+* Pendiente G+: https://plus.google.com/u/0/photos/photo/105911752790638040983/6600308302985320210?icm=true&iso=false&ftu=false
+
 ## Francisco Jose Martinez Marcos (FJMM0)
 
 * Total Bitpoints: 26/40
