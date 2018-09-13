@@ -2,6 +2,14 @@ notas
 
 * Pendiente G+: https://plus.google.com/u/0/photos/photo/105911752790638040983/6600308302985320210?icm=true&iso=false&ftu=false
 
+## Pakogil
+
+* Total Bitpoints: 6/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/963). No le encuentro en twitter
+* Total Bitpoints: 0/4
+* Tutorial 1: **No entregado**
+* Usa la **Alhambra II**
+
 ## Angel Millán (@angelmicelti)  
 
 * Total Bitpoints: 81/94
