@@ -7,7 +7,7 @@ notas
 * Total Bitpoints: 121/124
 * Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/955), [Twitter](https://twitter.com/EstudioRoble/status/1039350285293023234), [Twitter](https://twitter.com/EstudioRoble/status/1039350902296117248). Falta el Ej. Libre
 * Total Bitpoints: 110/110
-* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/955)
+* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/955) **[Completado]**
 * Tenía 94
 
 ## Fernando Brea (@fernando_brea)
