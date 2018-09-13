@@ -2,6 +2,12 @@ notas
 
 * Pendiente G+: https://plus.google.com/u/0/photos/photo/105911752790638040983/6600308302985320210?icm=true&iso=false&ftu=false
 
+## Estudio roble
+
+* Total Bitpoints: 110/110
+* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/955)
+* Tenía 94
+
 ## Fernando Brea (@fernando_brea)
 
 * Total Bitpoints: 94/94
