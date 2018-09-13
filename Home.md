@@ -5,7 +5,7 @@ notas
 ## Jesús Sorroche (TechImagine3D)
 
 * Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/971), [Twitter](https://twitter.com/jesussorroche/status/1039975397243449344)
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/971), [Twitter](https://twitter.com/jesussorroche/status/1039975397243449344) **[Completado]**
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/951) **[Completado]**
 * Usa Alhambra II
