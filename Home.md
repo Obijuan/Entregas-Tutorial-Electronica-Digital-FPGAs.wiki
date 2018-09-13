@@ -2,6 +2,14 @@ notas
 
 * Pendiente G+: https://plus.google.com/u/0/photos/photo/105911752790638040983/6600308302985320210?icm=true&iso=false&ftu=false
 
+## Jesús Sorroche (TechImagine3D)
+
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/971), [Twitter](https://twitter.com/jesussorroche/status/1039975397243449344)
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/951) **[Completado]**
+* Usa Alhambra II
+
 ## Jose Ramón (@jr_nv, JuniorNV)
 
 * Total Bitpoints: 107/110
@@ -175,11 +183,6 @@ notas
 
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Twitter](https://twitter.com/Swarkor/status/1039219172163690497). Falta Github
-
-## Jesús Sorroche (TechImagine3D)
-
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/951). No localizado en twitter ni G+ todavía. **[Completado]**
 
 ## Josep Montoliu (Klarojms)
 
