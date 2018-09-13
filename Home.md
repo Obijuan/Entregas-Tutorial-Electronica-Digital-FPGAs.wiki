@@ -4,8 +4,8 @@ notas
 
 ## Francisco Jose Martinez Marcos (FJMM0)
 
-* Tutorial 6: x/11. [Github](https://photos.google.com/share/AF1QipNmfRPqRdGosxyURN9IIMAoMWAv7OxghfSL8et-pnm0Gs-PqOQSGr67zlseZ5iL6g?key=bXROc1I4blBPdTZfTzdzbHp4MGxvNmRXamFlSEtR)
-* Total Bitpoints: 40/40
+* Total Bitpoints: 51/51
+* Tutorial 6: 11/11. [Github](https://photos.google.com/share/AF1QipNmfRPqRdGosxyURN9IIMAoMWAv7OxghfSL8et-pnm0Gs-PqOQSGr67zlseZ5iL6g?key=bXROc1I4blBPdTZfTzdzbHp4MGxvNmRXamFlSEtR) **[Completado]**
 * Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/964),[G+](https://photos.google.com/share/AF1QipPaDCxHXN3n3CLKIGqfUUUPGw765wCajjA5nh0Z9IVBIZc-dkNXy-H6odvnIWysPw?key=YlJwN3ZEeXVsbjJFVW1uNW1WWEZHQjFGeTh3Vnpn) **[Completado]**
 * Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/964),[G+](https://plus.google.com/u/0/photos/103509289484260733143/album/6599870497423946993?authkey=CMnNlYjJ5ca1zgE) **[Completado]**
 * Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/964)[G+](https://plus.google.com/u/0/photos/103509289484260733143/album/6599860354126373761?authkey=CI2owuGCsqul7gE). El ej. libre es la impresión de PCBprints **[Completado]**
