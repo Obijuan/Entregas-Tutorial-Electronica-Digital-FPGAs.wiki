@@ -4,8 +4,8 @@ notas
 
 ## Jesús Sorroche (TechImagine3D)
 
-* Total Bitpoints: xx
-* Tutorial 3: x/x. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/977), [Twitter 1](https://twitter.com/jesussorroche/status/1040334885574111232), [Twitter 2](https://twitter.com/jesussorroche/status/1040335776414924800), [Twitter 3](https://twitter.com/jesussorroche/status/1040336155596808192)
+* Total Bitpoints: 21/21
+* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/977), [Twitter 1](https://twitter.com/jesussorroche/status/1040334885574111232), [Twitter 2](https://twitter.com/jesussorroche/status/1040335776414924800), [Twitter 3](https://twitter.com/jesussorroche/status/1040336155596808192) **[Completado]**
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/971), [Twitter](https://twitter.com/jesussorroche/status/1039975397243449344) **[Completado]**
 * Total Bitpoints: 4/4
