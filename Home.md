@@ -7,7 +7,7 @@ notas
 * Total Bitpoints: 13/21
 * Tutorial 3: 6/11. [Twitter Ej1,2,3](https://twitter.com/endoju/status/1038903325952016386). Falta Github. Falta ejercicio Libre
 * Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/967), [Twitter](https://twitter.com/endoju/status/1038343330621534209)
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/967), [Twitter](https://twitter.com/endoju/status/1038343330621534209) **[Completado]**
 * Tutorial 1: 4/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/924) **[Completado]**
 
 ## Estudio roble
