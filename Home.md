@@ -4,6 +4,9 @@ notas
 
 ## Antonio S (@AvlixA)
 
+* Total Bitpoints: 19/40
+* Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/975), [Twitter](https://twitter.com/AvlixA/status/1040297576535404544)
+* Tutorial 4: No entregado
 * Total Bitpoints: 12/21
 * Tutorial 3: 6/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/907), [Twitter](https://twitter.com/AvlixA/status/1036713153470623745), [Twitter 2](https://twitter.com/AvlixA/status/1036713269455675392). Falta Ej3. Falta ej Libre
 * Total Bitpoints: 6/10
