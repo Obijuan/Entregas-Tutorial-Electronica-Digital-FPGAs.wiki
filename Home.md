@@ -2,6 +2,11 @@ notas
 
 * Pendiente G+: https://plus.google.com/u/0/photos/photo/105911752790638040983/6600308302985320210?icm=true&iso=false&ftu=false
 
+## fcojfdezrios (solon)
+
+* Total Bitpoints: 0/4
+* [Envío fallido en github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/976). No tengo su usuario de redes sociales
+
 ## Roberto del campo (@Robertodcrsj, robertou2)
 
 * Total Bitpoints: 430/435
