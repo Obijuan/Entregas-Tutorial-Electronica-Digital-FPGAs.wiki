@@ -2,6 +2,14 @@ notas
 
 * Pendiente G+: https://plus.google.com/u/0/photos/photo/105911752790638040983/6600308302985320210?icm=true&iso=false&ftu=false
 
+## Talud08 (@javivicen)
+
+* Tutorial 24: x/x. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/968), [Twitter 1](https://twitter.com/javivicen/status/1040125811033030657), [Twitter 2](https://twitter.com/javivicen/status/1040125816720556032), [Twitter 3](https://twitter.com/javivicen/status/1040125818922577920), [Twitter 4](https://twitter.com/javivicen/status/1040125821279784965), [twitter 5](https://twitter.com/javivicen/status/1040125823641112576), [Twitter 6](https://twitter.com/javivicen/status/1040125826010886144). A la espera de recibir el 23 para evaluarlo
+
+* Total Bitpoints: 360 (+15)
+* Tutorial 23: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/973), [Entrega twitter](https://twitter.com/javivicen/status/1035931786793164801), [Ejercicio 4](https://twitter.com/javivicen/status/1035931793155928064) **[Completado]**
+* Tenía: 340 (+15) por la entrega del tutorial 22 
+
 ## Enrique Domínguez (@endoju)
 
 * Total Bitpoints: 19/21
@@ -77,13 +85,6 @@ notas
 * Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/966) **[Completado]**
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/932) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/926) (No encuentro envío por redes sociales) **[Completado]**
-
-## Talud08 (@javivicen)
-
-* Tutorial 24: x/x. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/968), [Twitter 1](https://twitter.com/javivicen/status/1040125811033030657), [Twitter 2](https://twitter.com/javivicen/status/1040125816720556032), [Twitter 3](https://twitter.com/javivicen/status/1040125818922577920), [Twitter 4](https://twitter.com/javivicen/status/1040125821279784965), [twitter 5](https://twitter.com/javivicen/status/1040125823641112576), [Twitter 6](https://twitter.com/javivicen/status/1040125826010886144). A la espera de recibir el 23 para evaluarlo
-* Total Bitpoints: xx
-* Tutorial 23: (Pendiente asignar Bitpoints). Procesado todo en twitter. Esperando entrega por github. [Entrega twitter](https://twitter.com/javivicen/status/1035931786793164801), [Ejercicio 4](https://twitter.com/javivicen/status/1035931793155928064)
-* Tenía: 340 (+15) por la entrega del tutorial 22 
 
 ## Jesús Sorroche (TechImagine3D)
 
