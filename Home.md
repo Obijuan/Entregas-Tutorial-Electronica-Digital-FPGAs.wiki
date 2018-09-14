@@ -2,6 +2,15 @@ notas
 
 * Pendiente G+: https://plus.google.com/u/0/photos/photo/105911752790638040983/6600308302985320210?icm=true&iso=false&ftu=false
 
+## Enrique Domínguez (@endoju)
+
+* Total Bitpoints: 13/21
+* Tutorial 3: 6/11. [Twitter Ej1,2,3](https://twitter.com/endoju/status/1038903325952016386). Falta Github. Falta ejercicio Libre
+* Total Bitpoints: 7/10
+* Tutorial 2: 3/6. [Twitter](https://twitter.com/endoju/status/1038343330621534209). Faltan entregas por github
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/924) **[Completado]**
+
 ## Estudio roble
 
 * Total Bitpoints: 121/124
@@ -279,15 +288,6 @@ notas
 * Total Bitpoints: 320/320
 * Tutorial 21: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/899), [Twitter](https://twitter.com/gut_mart/status/1036351373187723269), [Twitter, Ej3](https://twitter.com/gut_mart/status/1036351647243546625), [Twitter, Ej2](https://twitter.com/gut_mart/status/1036352153424748544) **[Completado]**
 * Tenia: 300/300 (T20)
-
-## Enrique Domínguez (@endoju)
-
-* Total Bitpoints: 13/21
-* Tutorial 3: 6/11. [Twitter Ej1,2,3](https://twitter.com/endoju/status/1038903325952016386). Falta Github. Falta ejercicio Libre
-* Total Bitpoints: 7/10
-* Tutorial 2: 3/6. [Twitter](https://twitter.com/endoju/status/1038343330621534209). Faltan entregas por github
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/924) **[Completado]**
 
 ## Sergio GM (@sergonau, sergomo)
 
