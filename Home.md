@@ -1,5 +1,10 @@
 notas
 
+## Joaquín Cubillo (jcubilloarr)
+
+* Tutorial 26: x/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/979). Pendiente: entregas en twitter para ver los vídeos
+* Tenía 410 (+10)
+
 ## Jesús Sorroche (TechImagine3D)
 
 * Total Bitpoints: 40/40
