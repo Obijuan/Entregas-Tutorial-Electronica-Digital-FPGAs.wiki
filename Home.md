@@ -1,9 +1,15 @@
 notas
 
+## Joaquín Cubillo (jcubilloarr)
+
+* Total Bitpoints: 435 (+10)
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/979), [Twitter](https://twitter.com/joaquin_cubillo/status/1041250101862297602) Pendiente: entregas en twitter para ver los vídeos
+* Tenía 410 (+10)
+
 ## Daroch
 
 * Total Bitpoints: 5/10
-* Tutorial 2: 1/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/982). No encuentro nada en twitter
+* Tutorial 2: 1/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/982) . No encuentro nada en twitter
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/956). No encuentro su entrega en Twitter o G+. **[Completado]**
 
@@ -30,11 +36,6 @@ notas
 * Tutorial 2: 6/6. [Twitter 2.1](https://twitter.com/jr_nv/status/1036701515753377794). [Twitter 2.2](https://twitter.com/jr_nv/status/1036702461325651975), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/916) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/855), [Twitter 1.1](https://twitter.com/jr_nv/status/1027283586381242368), [Twitter 1.2-1](https://twitter.com/jr_nv/status/1027284026573447168),  [Twitter 1.2-2](https://twitter.com/jr_nv/status/1027284300675379201). **[Completado]**
 * Usa Alhambra II
-
-## Joaquín Cubillo (jcubilloarr)
-
-* Tutorial 26: x/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/979). Pendiente: entregas en twitter para ver los vídeos
-* Tenía 410 (+10)
 
 ## Jesús Sorroche (TechImagine3D)
 
