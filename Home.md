@@ -4,7 +4,6 @@ notas
 
 * Total Bitpoints: 195/195 (+8)
 * Tutorial 15: 23/23. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/984), [Twitter](https://twitter.com/profesoratecno/status/1041402440346738690), [Videobloq 13](https://www.youtube.com/watch?v=yj6EgvZFiWs) **[Completado]** +5 Bitpoints por doble ejercicio libre: video + Ejercicio 15.4
-* Total Bitpoints: **172/172 (+3)**
 * Tutorial 14: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/984), [Twitter](https://twitter.com/profesoratecno/status/1041402140147769344), [Videoblog 12](https://www.youtube.com/watch?v=qNmZ7bBAaXc) **[Completado]**
 * Tutorial 13: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/958), [Twitter](https://twitter.com/profesoratecno/status/1039461686342758402), [Videoblog 11](https://www.youtube.com/watch?v=dFm69tWlfUk) **[Completado]**
 * Tutorial 12: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/958), [Twitter](https://twitter.com/profesoratecno/status/1039461412991631360), [Videoblog 10](https://www.youtube.com/watch?v=otw2MtOWmxo) **[Completado]** +3 Bitpoints por doble ejercicio libre: vídeo + Ejercicio 12.4
