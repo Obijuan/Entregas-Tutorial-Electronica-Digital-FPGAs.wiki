@@ -1,5 +1,11 @@
 notas
 
+## fcojfdezrios (solon)
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/981). No recibido nada por twitter
+* [Envío fallido en github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/976). No tengo su usuario de redes sociales
+
 ## Jose Ramón (@jr_nv, JuniorNV)
 
 * Total Bitpoints: 121/124
@@ -44,11 +50,6 @@ notas
 * Tutorial 2: 1/6. [G+](https://plus.google.com/u/0/photos/photo/105911752790638040983/6600308302985320210?icm=true&iso=false&ftu=false). Falta entrega por github. Falta Ej2. No se como ha enviado esa foto... no puedo poner comentarios ni decirle la puntuación...
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Google+](https://plus.google.com/+JuanGonzalezGomez/posts/Ek26MwW3jEq?fscid=z13pdtlw0n30c152m23jjz0his3lzzmrz04.1536425340275929). Falta entrega por Github
-
-## fcojfdezrios (solon)
-
-* Total Bitpoints: 0/4
-* [Envío fallido en github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/976). No tengo su usuario de redes sociales
 
 ## Roberto del campo (@Robertodcrsj, robertou2)
 
