@@ -1,5 +1,10 @@
 notas
 
+##  Antonia_puertas (@mylolaila)
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/mylolaila/status/1041356834890829824), [Twitter 2](https://twitter.com/mylolaila/status/1041359043938471936). Falta github
+
 ## Edgar.fpga (@EdgarFpga)
 
 * Total Bitpoints: 5/10 
