@@ -4,11 +4,8 @@ notas
 
 * Total Bitpoints: 31/31
 * Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/978), [Twitter](https://twitter.com/jesussorroche/status/1040638950774398978), [Twitter 2](https://twitter.com/jesussorroche/status/1040639207692222464), [Twitter 3](https://twitter.com/jesussorroche/status/1040639514090332160), [Twitter 4](https://twitter.com/jesussorroche/status/1040639937941581824) **[Completado]**
-* Total Bitpoints: 21/21
 * Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/977), [Twitter 1](https://twitter.com/jesussorroche/status/1040334885574111232), [Twitter 2](https://twitter.com/jesussorroche/status/1040335776414924800), [Twitter 3](https://twitter.com/jesussorroche/status/1040336155596808192) **[Completado]**
-* Total Bitpoints: 10/10
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/971), [Twitter](https://twitter.com/jesussorroche/status/1039975397243449344) **[Completado]**
-* Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/951) **[Completado]**
 * Usa Alhambra II
 
