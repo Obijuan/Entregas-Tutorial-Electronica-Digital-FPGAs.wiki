@@ -1,5 +1,10 @@
 notas
 
+##  Iván Eguiguren (@ivan_eguiguren)
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/ivan_eguiguren/status/1040532166399205376). Falta entrega github
+
 ## Juan Carlos Marín Giraldo
 
 * Total Bitpoints: 3/10
