@@ -3,7 +3,7 @@ notas
 ## Joaquín Cubillo (jcubilloarr)
 
 * Total Bitpoints: 435 (+10)
-* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/979), [Twitter](https://twitter.com/joaquin_cubillo/status/1041250101862297602) Pendiente: entregas en twitter para ver los vídeos
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/979), [Twitter](https://twitter.com/joaquin_cubillo/status/1041250101862297602) **[Completado]**
 * Tenía 410 (+10)
 
 ## Daroch
