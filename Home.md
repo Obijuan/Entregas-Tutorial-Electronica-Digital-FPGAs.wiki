@@ -1,5 +1,14 @@
 notas
 
+## Pakogil
+
+* Total Bitpoints: 16/21
+* Tutorial 3: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/983) **[Completado]**
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/963) **[Completado]**
+* Total Bitpoints: 0/4
+* Tutorial 1: 0/0. **No entregado**. No le encuentro en twitter
+* Usa la **Alhambra II**
+
 ## Joaquín Cubillo (jcubilloarr)
 
 * Total Bitpoints: 435 (+10)
@@ -176,14 +185,6 @@ notas
 * Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/966) **[Completado]**
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/932) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/926) (No encuentro envío por redes sociales) **[Completado]**
-
-## Pakogil
-
-* Total Bitpoints: 6/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/963). No le encuentro en twitter
-* Total Bitpoints: 0/4
-* Tutorial 1: **No entregado**
-* Usa la **Alhambra II**
 
 ## Angel Millán (@angelmicelti)  
 
