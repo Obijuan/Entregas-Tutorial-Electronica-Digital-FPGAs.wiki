@@ -1,6 +1,6 @@
 notas
 
-## fcojfdezrios (solon)
+## fcojfdezrios
 
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/981). No recibido nada por twitter
