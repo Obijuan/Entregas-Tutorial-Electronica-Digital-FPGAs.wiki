@@ -3,7 +3,7 @@ notas
 ## Edgar.fpga (@EdgarFpga)
 
 * Total Bitpoints: 5/10 
-* Tutorial 2: 3/6. [Twitter](https://twitter.com/EdgarFpga/status/1041294515007569921)
+* Tutorial 2: 3/6. [Twitter](https://twitter.com/EdgarFpga/status/1041294515007569921). Falta github
 * Tota Bitpoints: 2/4
 * Tutorial 1: 2/4. [Twitter](https://twitter.com/EdgarFpga/status/1041294111184179200). Falta github
 
