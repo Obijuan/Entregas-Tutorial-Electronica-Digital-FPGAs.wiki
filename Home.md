@@ -2,7 +2,7 @@ notas
 
 ## Jose Luis González (@gnjoseluis)
 * Total Bitpoints: 3/10
-* Tutorial 2: 1/6. [Entrega twitter](https://twitter.com/gnjoseluis/status/1041430065941237760). Falta entrega por github
+* Tutorial 2: 1/6. [Entrega twitter](https://twitter.com/gnjoseluis/status/1041430065941237760). Falta entregas por github. Falta Ej.2
 * Total Bitpoint: 2/4
 * Tutorial 1: 2/4. [Entrega Twitter](https://twitter.com/gnjoseluis/status/1033089168803594242). Falta entrega por github
 
