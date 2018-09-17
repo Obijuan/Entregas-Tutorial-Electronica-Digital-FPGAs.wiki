@@ -1,5 +1,11 @@
 notas
 
+## Jose Luis González (@gnjoseluis)
+* Total Bitpoints: 3/10
+* Tutorial 2: 1/6. [Entrega twitter](https://twitter.com/gnjoseluis/status/1041430065941237760). Falta entrega por github
+* Total Bitpoint: 2/4
+* Tutorial 1: 2/4. [Entrega Twitter](https://twitter.com/gnjoseluis/status/1033089168803594242). Falta entrega por github
+
 ## Jesús Sorroche (TechImagine3D)
 
 * Total Bitpoints: 51/51
@@ -527,10 +533,6 @@ notas
 * Tutorial 2: [Ejercicio 1][https://twitter.com/make_academy/status/1033345560009424896] (Entrega github). Bitpoints tutorial 2: 2/6
 * Total bitpoints: 4/4
 * Tutorial 1: [Entrega Twitter](https://twitter.com/make_academy/status/1033340702346895360). Bitpoints Tutorial 1: 4/4
-
-## Jose Luis González (@gnjoseluis)
-* Total Bitpoint: 2
-* Tutorial 1: [Entrega Twitter](https://twitter.com/gnjoseluis/status/1033089168803594242). Bitpoints tutorial 1: 2/4 (Falta entrega por github)
 
 ## Richalencat
 
