@@ -1,5 +1,16 @@
 notas
 
+## Jesús Sorroche (TechImagine3D)
+
+* Tutorial 6: x/x. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/986), [Twitter 1](https://twitter.com/jesussorroche/status/1041411008168902656), [Twitter 2](https://twitter.com/jesussorroche/status/1041411726783201280), [Twitter 3](https://twitter.com/jesussorroche/status/1041412812889882624), [Twitter 4](https://twitter.com/jesussorroche/status/1041421039098621957)
+* Total Bitpoints: 40/40
+* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/978), [Twitter 1](https://twitter.com/jesussorroche/status/1041057223051554817), [Twitter 2](https://twitter.com/jesussorroche/status/1041057919813513216), [Twitter 3](https://twitter.com/jesussorroche/status/1041058392469655552) **[Completado]**
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/978), [Twitter](https://twitter.com/jesussorroche/status/1040638950774398978), [Twitter 2](https://twitter.com/jesussorroche/status/1040639207692222464), [Twitter 3](https://twitter.com/jesussorroche/status/1040639514090332160), [Twitter 4](https://twitter.com/jesussorroche/status/1040639937941581824) **[Completado]**
+* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/977), [Twitter 1](https://twitter.com/jesussorroche/status/1040334885574111232), [Twitter 2](https://twitter.com/jesussorroche/status/1040335776414924800), [Twitter 3](https://twitter.com/jesussorroche/status/1040336155596808192) **[Completado]**
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/971), [Twitter](https://twitter.com/jesussorroche/status/1039975397243449344) **[Completado]**
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/951) **[Completado]**
+* Usa Alhambra II
+
 ## Joseplur
 
 * Total Bitpoints: 0/0
@@ -80,16 +91,6 @@ notas
 * Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/919), [Twitter 1](https://twitter.com/jr_nv/status/1037403550685569024), [Twitter 2](https://twitter.com/jr_nv/status/1037406315092619265). **[Completado]**  (Ejercicio libre convalidado). 
 * Tutorial 2: 6/6. [Twitter 2.1](https://twitter.com/jr_nv/status/1036701515753377794). [Twitter 2.2](https://twitter.com/jr_nv/status/1036702461325651975), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/916) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/855), [Twitter 1.1](https://twitter.com/jr_nv/status/1027283586381242368), [Twitter 1.2-1](https://twitter.com/jr_nv/status/1027284026573447168),  [Twitter 1.2-2](https://twitter.com/jr_nv/status/1027284300675379201). **[Completado]**
-* Usa Alhambra II
-
-## Jesús Sorroche (TechImagine3D)
-
-* Total Bitpoints: 40/40
-* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/978), [Twitter 1](https://twitter.com/jesussorroche/status/1041057223051554817), [Twitter 2](https://twitter.com/jesussorroche/status/1041057919813513216), [Twitter 3](https://twitter.com/jesussorroche/status/1041058392469655552) **[Completado]**
-* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/978), [Twitter](https://twitter.com/jesussorroche/status/1040638950774398978), [Twitter 2](https://twitter.com/jesussorroche/status/1040639207692222464), [Twitter 3](https://twitter.com/jesussorroche/status/1040639514090332160), [Twitter 4](https://twitter.com/jesussorroche/status/1040639937941581824) **[Completado]**
-* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/977), [Twitter 1](https://twitter.com/jesussorroche/status/1040334885574111232), [Twitter 2](https://twitter.com/jesussorroche/status/1040335776414924800), [Twitter 3](https://twitter.com/jesussorroche/status/1040336155596808192) **[Completado]**
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/971), [Twitter](https://twitter.com/jesussorroche/status/1039975397243449344) **[Completado]**
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/951) **[Completado]**
 * Usa Alhambra II
 
 ##  Iván Eguiguren (@ivan_eguiguren)
