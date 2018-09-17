@@ -2,8 +2,8 @@ notas
 
 ## Andrés Prieto-Moreno (aprieto)
 
-* Total Bitpoints: 435 (+160). Ej Libre de la matriz. ¡Muy bueno! +10 Bitpoints
-* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/987), [Twitter 1](https://twitter.com/Keithpmt/status/1041506507337084928), [Twitter 2](https://twitter.com/Keithpmt/status/1041523081347457024), [Twitter 3](https://twitter.com/Keithpmt/status/1041523241284591616), [Twitter 4](https://twitter.com/Keithpmt/status/1041523325275537409) **[Completado]**
+* Total Bitpoints: 435 (+160). 
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/987), [Twitter 1](https://twitter.com/Keithpmt/status/1041506507337084928), [Twitter 2](https://twitter.com/Keithpmt/status/1041523081347457024), [Twitter 3](https://twitter.com/Keithpmt/status/1041523241284591616), [Twitter 4](https://twitter.com/Keithpmt/status/1041523325275537409) **[Completado]** Ej Libre de la matriz. ¡Muy bueno! +10 Bitpoints
 * Tutorial 25: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/969), [Twitter 1](https://twitter.com/Keithpmt/status/1040135781799456769), [Twitter 2](https://twitter.com/Keithpmt/status/1040137435659661312) **[Completado]**
 * Total Bitpoints: 385 (+150)
 * [Entrega iconos](https://github.com/FPGAwars/icestudio-block-icons/commit/ca267921332b82bbf2d3c20bc13e093b910aa900): Switches: +20
