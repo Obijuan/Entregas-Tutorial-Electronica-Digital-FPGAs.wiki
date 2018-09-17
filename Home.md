@@ -1,5 +1,10 @@
 notas
 
+## Joseplur
+
+* Total Bitpoints: 0/0
+* Tutorial 1: 0/0. [Subida fallida a github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/985). No encuentro en twitter
+
 ## Ángela Bracho (@Profesoratecno)
 
 * Total Bitpoints: 195/195 (+8)
