@@ -2,8 +2,8 @@ notas
 
 ## Jesús Sorroche (TechImagine3D)
 
-* Tutorial 6: x/x. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/986), [Twitter 1](https://twitter.com/jesussorroche/status/1041411008168902656), [Twitter 2](https://twitter.com/jesussorroche/status/1041411726783201280), [Twitter 3](https://twitter.com/jesussorroche/status/1041412812889882624), [Twitter 4](https://twitter.com/jesussorroche/status/1041421039098621957)
-* Total Bitpoints: 40/40
+* Total Bitpoints: 51/51
+* Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/986), [Twitter 1](https://twitter.com/jesussorroche/status/1041411008168902656), [Twitter 2](https://twitter.com/jesussorroche/status/1041411726783201280), [Twitter 3](https://twitter.com/jesussorroche/status/1041412812889882624), [Twitter 4](https://twitter.com/jesussorroche/status/1041421039098621957) **[Completado]**
 * Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/978), [Twitter 1](https://twitter.com/jesussorroche/status/1041057223051554817), [Twitter 2](https://twitter.com/jesussorroche/status/1041057919813513216), [Twitter 3](https://twitter.com/jesussorroche/status/1041058392469655552) **[Completado]**
 * Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/978), [Twitter](https://twitter.com/jesussorroche/status/1040638950774398978), [Twitter 2](https://twitter.com/jesussorroche/status/1040639207692222464), [Twitter 3](https://twitter.com/jesussorroche/status/1040639514090332160), [Twitter 4](https://twitter.com/jesussorroche/status/1040639937941581824) **[Completado]**
 * Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/977), [Twitter 1](https://twitter.com/jesussorroche/status/1040334885574111232), [Twitter 2](https://twitter.com/jesussorroche/status/1040335776414924800), [Twitter 3](https://twitter.com/jesussorroche/status/1040336155596808192) **[Completado]**
