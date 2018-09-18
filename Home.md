@@ -1,5 +1,11 @@
 notas
 
+##  Manu (@mrcatacroquer)
+
+* Total Bitpoits: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/mrcatacroquer/status/1041815742482710528). Falta github
+* [Pidió permiso para acceder en la academia en la lista de Clonewars](https://groups.google.com/d/msg/fpga-wars-explorando-el-lado-libre/Nw-qtrgU0KA/hgCeXRAVCQAJ)
+
 ## David Arenillas (@darenillas)
 
 * Total Bitpoints: 6/10
