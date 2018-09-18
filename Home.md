@@ -1,5 +1,12 @@
 notas
 
+## David Arenillas (@darenillas)
+
+* Total Bitpoints: 6/10
+* Tutorial 2: 2/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/991), [Twitter](https://twitter.com/darenillas/status/1041770581618774017). Falta Ej.2.
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/954), [Twitter](https://twitter.com/darenillas/status/1038053300812369920) **[Completado]**
+
 ## Fernando Brea (@fernando_brea)
 
 * Total Bitpoints: 110/110 (+3)
@@ -310,11 +317,6 @@ notas
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/964),[Ej1, G+](https://plus.google.com/photos/photo/103509289484260733143/6594102273992229602), [Ej2](https://plus.google.com/photos/103509289484260733143/album/6599593892694634689?authkey=CLHDpfi_6ryguAE)  **[Completado]**
 * Tutoria 1: 4/4. [Entrega G+](https://plus.google.com/103509289484260733143). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/850) **[Completado]**
 * **Alhambra II**
-
-## David Arenillas (@darenillas)
-
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/954), [Twitter](https://twitter.com/darenillas/status/1038053300812369920) **[Completado]**
 
 ##  Francisco Javier (@Swarkor)
 
