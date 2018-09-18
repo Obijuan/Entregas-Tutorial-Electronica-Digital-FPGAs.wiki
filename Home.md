@@ -1,5 +1,11 @@
 notas
 
+## Joseplur
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/988). No hay twitter ni G+
+* Tutorial 1: 0/0. [Subida fallida a github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/985). No encuentro en twitter
+
 ## llmll (@FACOMJ)
 
 * Total Bitpoints: 144/280
@@ -87,11 +93,6 @@ notas
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/971), [Twitter](https://twitter.com/jesussorroche/status/1039975397243449344) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/951) **[Completado]**
 * Usa Alhambra II
-
-## Joseplur
-
-* Total Bitpoints: 0/0
-* Tutorial 1: 0/0. [Subida fallida a github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/985). No encuentro en twitter
 
 ## Ángela Bracho (@Profesoratecno)
 
