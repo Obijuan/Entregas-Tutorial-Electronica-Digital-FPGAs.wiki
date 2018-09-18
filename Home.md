@@ -2,8 +2,8 @@ notas
 
 ## Fernando Brea (@fernando_brea)
 
-* Tutorial 10: x/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/990), [Twitter](https://twitter.com/fernando_brea/status/1041753138301153280)
-* Total Bitpoints: 94/94
+* Total Bitpoints: 110/110
+* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/990), [Twitter](https://twitter.com/fernando_brea/status/1041753138301153280), [Youtube](https://www.youtube.com/watch?v=joDgJntuCw4) **[Completado]** (+3 Bitpoints por la edición del vídeo). ¡Los ejercicios están muy bien! :-)
 * Tutorial 9: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/972), [Twitter](https://twitter.com/fernando_brea/status/1040269903285166080) **[Completado]** +2 bitpoints por la edición del vídeo
 * Total Bitpoints: 78/80
 * Tutorial 8: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/948), [Twitter](https://twitter.com/fernando_brea/status/1038860332326940673), [Vídeo](https://www.youtube.com/watch?v=ohp0dEOztYw)  **[Completado]** +2 Bitpoints adicionales por la edición del vídeo
