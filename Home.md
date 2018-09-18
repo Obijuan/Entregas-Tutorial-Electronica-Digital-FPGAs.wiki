@@ -4,7 +4,10 @@ notas
 
 ## Carlos Lloret
 
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [G+](https://plus.google.com/+CarlosLloretPrats/posts/4Pcx6nGWJUA), [G+ 2](https://plus.google.com/+CarlosLloretPrats/posts/DtmJtNAFfhD). Falta Github
 * Envío de correo solicitando acceso (el Lunes-17-Sep-2018). Concecido. Apuntado como observador con 0 Bitpoints
+
 
 ## Andrés Prieto-Moreno (aprieto)
 
