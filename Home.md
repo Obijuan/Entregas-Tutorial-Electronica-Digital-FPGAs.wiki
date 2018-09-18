@@ -1,5 +1,7 @@
 notas
 
+* Carlos Lloret: G+: https://plus.google.com/+CarlosLloretPrats
+
 ## Carlos Lloret
 
 * Envío de correo solicitando acceso (el Lunes-17-Sep-2018). Concecido. Apuntado como observador con 0 Bitpoints
