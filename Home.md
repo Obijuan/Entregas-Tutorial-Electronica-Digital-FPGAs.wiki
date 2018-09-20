@@ -647,7 +647,10 @@ notas
 | Tutorial 24 | 385             |
 | Tutorial 25 | 410             |
 | Tutorial 26 | 435             |
-
+| Tutorial 27 | 455             |
+| Tutorial 28 | 475             |
+| Tutorial 29 | 495             |
+| Tutorial 30 | 520             |
 
 * Total Bitpoints ejercicios libres **Primer curso** (Hasta tutorial 13): T3(2), T4(2), T5(2), T6(2), T7(2), T8(3), T9(5), T10(3),T11(3), T12(3), T13(3). **Total: 30**
 * Total Bitpoints ejercicios libres **Segundo curso** (hasta tutorial 25): T14(3), T15(5), T16(5), T17(5), T18(5), T19(5), T20(5), T21(5), T22(5), T23(5), T24(5), T25(5). **Total: 108**
