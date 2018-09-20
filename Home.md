@@ -1,5 +1,11 @@
 notas
 
+## JuanRa Hortal (@JuanRaHortal, JuanRA007)
+
+
+* Total Bitponts: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/846). No entrega por twitter. **[Completado]**
+
 ## Carlos Lloret (Charly127)
 
 * Total Bitpoints: 4/4
