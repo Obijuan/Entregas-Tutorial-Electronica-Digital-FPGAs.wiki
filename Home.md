@@ -2,7 +2,8 @@ notas
 
 ## Jesús Sorroche (TechImagine3D)
 
-* Tutorial 7: x/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/996), [Twitter](https://twitter.com/jesussorroche/status/1042135767659806720), [Twitter 2](https://twitter.com/jesussorroche/status/1042136181385908224)
+* Total Bitpoints: 60/62
+* Tutorial 7: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/996), [Twitter](https://twitter.com/jesussorroche/status/1042135767659806720), [Twitter 2](https://twitter.com/jesussorroche/status/1042136181385908224). Falta ejercicio libre. Le peta Icestudio en Windowws 10 al insertar el bit 0 y el inversor...
 * Total Bitpoints: 51/51
 * Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/986), [Twitter 1](https://twitter.com/jesussorroche/status/1041411008168902656), [Twitter 2](https://twitter.com/jesussorroche/status/1041411726783201280), [Twitter 3](https://twitter.com/jesussorroche/status/1041412812889882624), [Twitter 4](https://twitter.com/jesussorroche/status/1041421039098621957) **[Completado]**
 * Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/978), [Twitter 1](https://twitter.com/jesussorroche/status/1041057223051554817), [Twitter 2](https://twitter.com/jesussorroche/status/1041057919813513216), [Twitter 3](https://twitter.com/jesussorroche/status/1041058392469655552) **[Completado]**
