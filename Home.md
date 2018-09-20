@@ -2,6 +2,14 @@ notas
 
 * G+ Procesar: https://plus.google.com/+CarlosLloretPrats/posts/KEJ1SeAESee
 
+## JuanRa Hortal (@JuanRaHortal, JuanRA007)
+
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/995). No entregado por twitter. **[Completado]**
+* Total Bitponts: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/846). No entrega por twitter. **[Completado]**
+* Tiene Alhambra II
+
 ##  Endimion-0130
 
 * Total Bitpoints: 71/80
@@ -36,14 +44,6 @@ notas
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/971), [Twitter](https://twitter.com/jesussorroche/status/1039975397243449344) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/951) **[Completado]**
 * Usa Alhambra II
-
-## JuanRa Hortal (@JuanRaHortal, JuanRA007)
-
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/995). No entregado por twitter. **[Completado]**
-* Total Bitponts: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/846). No entrega por twitter. **[Completado]**
-* Tiene Alhambra II
 
 ## Carlos Lloret (Charly127)
 
