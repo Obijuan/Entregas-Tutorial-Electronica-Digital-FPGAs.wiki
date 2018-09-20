@@ -1,5 +1,13 @@
 notas
 
+## Carlos Lloret
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/993), [G+](https://plus.google.com/+CarlosLloretPrats/posts/4Pcx6nGWJUA), [G+ 2](https://plus.google.com/+CarlosLloretPrats/posts/DtmJtNAFfhD) **[Completado]**
+* Tutorial 1: Entrega fallida por [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/989)
+* [Perfil G+](https://plus.google.com/+CarlosLloretPrats)
+* Envío de correo solicitando acceso (el Lunes-17-Sep-2018). Concecido. Apuntado como observador con 0 Bitpoints
+
 ## llmll (@FACOMJ)
 
 * Total Bitpoints: 177/320
@@ -78,14 +86,6 @@ notas
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/988). No hay twitter ni G+
 * Tutorial 1: 0/0. [Subida fallida a github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/985). No encuentro en twitter
-
-## Carlos Lloret
-
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [G+](https://plus.google.com/+CarlosLloretPrats/posts/4Pcx6nGWJUA), [G+ 2](https://plus.google.com/+CarlosLloretPrats/posts/DtmJtNAFfhD). Falta Github. [Github Fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/989)
-* [Perfil G+](https://plus.google.com/+CarlosLloretPrats)
-* Envío de correo solicitando acceso (el Lunes-17-Sep-2018). Concecido. Apuntado como observador con 0 Bitpoints
-
 
 ## Andrés Prieto-Moreno (aprieto)
 
