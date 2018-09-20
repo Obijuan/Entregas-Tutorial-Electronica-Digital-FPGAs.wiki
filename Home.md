@@ -2,6 +2,16 @@ notas
 
 * G+ Procesar: https://plus.google.com/+CarlosLloretPrats/posts/KEJ1SeAESee
 
+##  Endimion-0130
+
+* Total Bitpoints: 38/40
+* Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/966). Falta Ej. Libre
+* Total bitpoints: 31/31
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/966) **[Completado]** Ej. libre le vale el del 3
+* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/966) **[Completado]**
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/932) **[Completado]**
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/926) (No encuentro envío por redes sociales) **[Completado]**
+
 ##  Iván Eguiguren (@ivan_eguiguren, ieguiguren)
 
 * Total Bitpoints: 4/4
@@ -294,16 +304,6 @@ notas
 
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/970), [Twitter](https://twitter.com/jorgesanzs/status/1040167595796779008)  **[Completado]**
-
-##  Endimion-0130
-
-* Total Bitpoints: 38/40
-* Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/966). Falta Ej. Libre
-* Total bitpoints: 31/31
-* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/966) **[Completado]** Ej. libre le vale el del 3
-* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/966) **[Completado]**
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/932) **[Completado]**
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/926) (No encuentro envío por redes sociales) **[Completado]**
 
 ## Angel Millán (@angelmicelti)  
 
