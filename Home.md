@@ -2,6 +2,11 @@ notas
 
 * G+ Procesar: https://plus.google.com/+CarlosLloretPrats/posts/KEJ1SeAESee
 
+##  Iván Eguiguren (@ivan_eguiguren, ieguiguren)
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/ivan_eguiguren/status/1040532166399205376). Falta entrega github
+
 ## Jesús Sorroche (TechImagine3D)
 
 * Total Bitpoints: 60/62
@@ -219,11 +224,6 @@ notas
 * Tutorial 2: 6/6. [Twitter 2.1](https://twitter.com/jr_nv/status/1036701515753377794). [Twitter 2.2](https://twitter.com/jr_nv/status/1036702461325651975), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/916) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/855), [Twitter 1.1](https://twitter.com/jr_nv/status/1027283586381242368), [Twitter 1.2-1](https://twitter.com/jr_nv/status/1027284026573447168),  [Twitter 1.2-2](https://twitter.com/jr_nv/status/1027284300675379201). **[Completado]**
 * Usa Alhambra II
-
-##  Iván Eguiguren (@ivan_eguiguren)
-
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Twitter](https://twitter.com/ivan_eguiguren/status/1040532166399205376). Falta entrega github
 
 ## Juan Carlos Marín Giraldo
 
