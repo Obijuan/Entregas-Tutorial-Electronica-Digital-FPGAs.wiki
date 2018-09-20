@@ -1,5 +1,7 @@
 notas
 
+* G+ Procesar: https://plus.google.com/+CarlosLloretPrats/posts/KEJ1SeAESee
+
 ## Jesús Sorroche (TechImagine3D)
 
 * Total Bitpoints: 60/62
