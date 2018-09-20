@@ -4,6 +4,8 @@ notas
 
 ## JuanRa Hortal (@JuanRaHortal, JuanRA007)
 
+* Total Bitpoints: 21/21 
+* Tutorial 3: 11/11 Bitpoints. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/995)  **[Completado]**
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/995). No entregado por twitter. **[Completado]**
 * Total Bitponts: 4/4
