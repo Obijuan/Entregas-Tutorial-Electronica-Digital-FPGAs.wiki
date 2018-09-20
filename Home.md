@@ -4,7 +4,7 @@ notas
 
 ##  Iván Eguiguren (@ivan_eguiguren, ieguiguren)
 
-* Total Bitpoints: 2/4
+* Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/997), [Twitter](https://twitter.com/ivan_eguiguren/status/1040532166399205376) **[Completado]**
 
 ## Jesús Sorroche (TechImagine3D)
