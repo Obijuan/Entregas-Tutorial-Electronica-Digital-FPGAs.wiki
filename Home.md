@@ -1,6 +1,6 @@
 notas
 
-## Carlos Lloret
+## Carlos Lloret (Charly127)
 
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/993), [G+](https://plus.google.com/+CarlosLloretPrats/posts/4Pcx6nGWJUA), [G+ 2](https://plus.google.com/+CarlosLloretPrats/posts/DtmJtNAFfhD) **[Completado]**
