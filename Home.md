@@ -2,6 +2,8 @@ notas
 
 ## hlas
 
+* Total Bitpoints: 36/40
+* Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1006)
 * Total Bitpoints: 29/31
 * Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1006)
 * Total Bitpoints: 19/21 **[Completado]**
