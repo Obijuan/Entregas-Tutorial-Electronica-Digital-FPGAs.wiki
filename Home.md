@@ -1,5 +1,14 @@
 notas
 
+## Estudio roble
+
+* Tutorial 12: x/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1003), [Twitter](https://twitter.com/EstudioRoble/status/1042908884405501952), [Twitter 2](https://twitter.com/EstudioRoble/status/1042912390478815232), [Twitter 3](https://twitter.com/EstudioRoble/status/1042913463767584769)
+* Total Bitpoints: 121/124
+* Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/955), [Twitter](https://twitter.com/EstudioRoble/status/1039350285293023234), [Twitter](https://twitter.com/EstudioRoble/status/1039350902296117248). Falta el Ej. Libre
+* Total Bitpoints: 110/110
+* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/955) **[Completado]**
+* Tenía 94
+
 ## Eduardo Álvarez (@Eduardo42)
 
 * Total Bitpoints: 10/10
@@ -330,14 +339,6 @@ notas
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/967), [Twitter](https://twitter.com/endoju/status/1038343330621534209) **[Completado]**
 * Tutorial 1: 4/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/924) **[Completado]**
-
-## Estudio roble
-
-* Total Bitpoints: 121/124
-* Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/955), [Twitter](https://twitter.com/EstudioRoble/status/1039350285293023234), [Twitter](https://twitter.com/EstudioRoble/status/1039350902296117248). Falta el Ej. Libre
-* Total Bitpoints: 110/110
-* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/955) **[Completado]**
-* Tenía 94
 
 ## Jorge Sanz (@jorgesanzs, sanchi)
 
