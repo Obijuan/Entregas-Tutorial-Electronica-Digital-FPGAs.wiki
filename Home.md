@@ -1,5 +1,15 @@
 notas
 
+
+
+## Federico Coca (@fgcoca)
+
+* Tutorial 27: x/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1000)
+* Total Bitpoints: 435 (+75)
+* Tutorial 26: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/898), [Twitter](https://twitter.com/fgcoca/status/1036339342216708102) **[Completado]**
+* Tenía: 410 (+80)
+
+
 ## Carlos Lloret (Charly127)
 
 * Total Bitpoints: 5/10
@@ -499,12 +509,6 @@ notas
 * Total Bitpoints: 435 (+75)
 * Tutorial 26: 25/25 [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/903), [Twitter](https://twitter.com/SrViriato/status/1036609350536777729), [Twitter Ej1](https://twitter.com/SrViriato/status/1036609592363495424), [Twitter Ej2](https://twitter.com/SrViriato/status/1036609725033525249), [Twitter Ej3](https://twitter.com/SrViriato/status/1036609840607571968) **[Completado]**
 * Tenía: 410 (+70) (T25)
-
-## Federico Coca (@fgcoca)
-
-* Total Bitpoints: 435 (+75)
-* Tutorial 26: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/898), [Twitter](https://twitter.com/fgcoca/status/1036339342216708102) **[Completado]**
-* Tenía: 410 (+80)
 
 ## Héctor Fernández (@HctrFernandez)
 
