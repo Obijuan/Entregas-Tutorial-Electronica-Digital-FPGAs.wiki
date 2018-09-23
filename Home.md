@@ -2,7 +2,7 @@ notas
 
 ## Gut-mart 
 
-* Tutorial 23: x/x. [Github](), [Twitter]().
+* Tutorial 23: x/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1001), [Twitter 1](https://twitter.com/gut_mart/status/1042881327316590592), [Twitter 2](https://twitter.com/gut_mart/status/1042881876816547840), [Twitter 3](https://twitter.com/gut_mart/status/1042882229112848387)
 * Total Bitpoints: 340 (+5)
 * Tutorial 22: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/950), [Twitter 1](https://twitter.com/gut_mart/status/1038944374128820225), [Twitter 2](https://twitter.com/gut_mart/status/1038944721324986368), [Twitter 3](https://twitter.com/gut_mart/status/1038945222216957953), [Twitter 4](https://twitter.com/gut_mart/status/1038945716213895168), [Twitter 5](https://twitter.com/gut_mart/status/1038948603010736128)
 * Total Bitpoints: 320 (+5)
