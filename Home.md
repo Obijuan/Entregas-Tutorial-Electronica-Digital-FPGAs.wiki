@@ -1,5 +1,12 @@
 notas
 
+## hlas
+
+* Total bitpoints: 6/10
+* Tutorial 2: 2/6. [Ejercicio 1, github][https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/859] (Entrega github)
+* Total bitpoints: 4/4
+* Tutorial 1: 4/4. No le veo en redes sociales **[Completado]**
+
 ## Estudio roble
 
 * Total Bitpoints: 140/140 (+10)
@@ -585,13 +592,6 @@ notas
 
 * Total Bitpoints: 4/4
 * Tutorial 1: [Entrega twitter](https://twitter.com/gentooliano/status/1034059594119749633), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/872). Total Bitpoints tutorial 1: 4/4
-
-## hlas
-
-* Total bitpoints: 6
-* Tutorial 2: [Ejercicio 1, github][https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/859] (Entrega github). Bitpoints tutorial 2: 2/6
-* Total bitpoints: 4/4
-* Tutorial 1: entrega todo en github. Bitpoints Tutorial 1: 4/4
 
 ## David Alemany (@make_academy, daribes)
 
