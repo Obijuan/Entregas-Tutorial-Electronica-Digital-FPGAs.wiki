@@ -1,6 +1,10 @@
 notas
 
+## Jose Zancada Gonzalez (jzancada)
 
+
+* Total bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1008). No encuentro en redes sociales
 
 ## Andrés Prieto-Moreno (aprieto)
 
