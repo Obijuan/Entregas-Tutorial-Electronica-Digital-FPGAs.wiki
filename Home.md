@@ -5,7 +5,7 @@ notas
 ## Andrés Prieto-Moreno (aprieto)
 
 * Total Bitpoints: 455 (+300)
-ribución de bloques e iconos](https://github.com/FPGAwars/icestudio-block-icons/commit/921710a223ea99e62ecd48619f53e3c149aa4b33) +130 Bitpoints!!!!!
+* [Controbución  de bloques e iconos](https://github.com/FPGAwars/icestudio-block-icons/commit/921710a223ea99e62ecd48619f53e3c149aa4b33) +130 Bitpoints!!!!!
 * Total Bitpoints: 455 (+170)
 * Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1004), [Twitter 1](https://twitter.com/Keithpmt/status/1043028861888356353), [Twitter 2](https://twitter.com/Keithpmt/status/1042666425184280576) **[Completado]**. Ej. Libre muy bueno: +10 Bitpoints
 * Total Bitpoints: 435 (+160). 
