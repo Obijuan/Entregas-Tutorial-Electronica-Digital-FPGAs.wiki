@@ -1,5 +1,13 @@
 notas
 
+## Eduardo Álvarez (@Eduardo42)
+
+* Total Bitpoints: 5/10
+* Tutorial 2: 1/6. [Ejercicio 1](https://twitter.com/Eduardo42462446/status/1033824530777747458). Falta ejercicio 2 y entregas github
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4: [Entrega Twitter](https://twitter.com/Eduardo42462446/status/1032331719456768000) **[Completado]**
+* Nuevo ingreso
+
 ## Gut-mart 
 
 * Total Bitpoints: 360 (+5)
@@ -592,14 +600,6 @@ notas
 ## Richalencat
 
 * Intento de envío del pull-request para el tutorial 1. Fallido: https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/856
-
-## Eduardo Álvarez (@Eduardo42)
-
-* Total Bitpoints: 5
-* Tutorial 2: [Ejercicio 1](https://twitter.com/Eduardo42462446/status/1033824530777747458). Total: 1/6 Bitpoints. Falta ejercicio 2 y entregas github
-* Total Bitpoints: 4
-* Tutorial 1: [Entrega Twitter](https://twitter.com/Eduardo42462446/status/1032331719456768000). Total tutorial 1: 4/4 Bitpoints
-* Nuevo ingreso
 
 ## Miquel Servera (@65_Miquel)
 
