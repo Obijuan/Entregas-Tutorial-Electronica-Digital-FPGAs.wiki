@@ -2,6 +2,8 @@ notas
 
 ## Estudio roble
 
+* Total Bitpoints: 140/140 (+10)
+* [Aportación: PCBPrint. Portainterruptores](https://github.com/PCBPrints/PCbPrints/pull/12): +10 Bitpoints!
 * Total Bitpoints: 140/140
 * Tutorial 12: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1003), [Twitter](https://twitter.com/EstudioRoble/status/1042908884405501952), [Twitter 2](https://twitter.com/EstudioRoble/status/1042912390478815232), [Twitter 3](https://twitter.com/EstudioRoble/status/1042913463767584769). Ejercicio libre muy bueno. **+3** Bitpoints adicionales **[Completado]**
 * Total Bitpoints: 121/124
