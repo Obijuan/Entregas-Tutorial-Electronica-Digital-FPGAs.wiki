@@ -2,10 +2,12 @@ notas
 
 ## hlas
 
+* Total Bitpoints: 19/21
+* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1006)
 * Total bitpoints: 10/10
 * Tutorial 2: 6/6. [Ejercicio 1, github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/859), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1006) **[Completado]**
 * Tutorial 1: 4/4. No le veo en redes sociales **[Completado]**
-* Tiene una Alhambra II
+* Tiene una **Alhambra II**
 
 ## Estudio roble
 
