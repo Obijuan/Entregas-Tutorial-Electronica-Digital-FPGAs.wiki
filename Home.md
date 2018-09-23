@@ -1,5 +1,14 @@
 notas
 
+## Jose Miguel Tirado (@Josemimolon)
+
+* Total Bitpoints: 21/21
+* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1007)
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/961), [Twitter](https://twitter.com/Josemimolon/status/1039574930965377026) **[Completado]**
+* Total Bitpoints: 4/4. **[Completado]**
+* Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/Josemimolon/status/1033303320461537281)
+
 ## hlas
 
 * Total bitpoints: 45/51
@@ -379,13 +388,6 @@ notas
 * Total Bitpoints: **10/10**
 * Tutorial 2: 6/6. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/884). [Entrega twiter 1](https://twitter.com/angelmicelti/status/1034941890108551168), [Entrega twiter 2](https://twitter.com/angelmicelti/status/1034944966966083585) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/angelmicelti/status/1034397218806145025), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/878) **[Completado]**
-
-## Jose Miguel Tirado (@Josemimolon)
-
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/961), [Twitter](https://twitter.com/Josemimolon/status/1039574930965377026) **[Completado]**
-* Total Bitpoints: 4/4. **[Completado]**
-* Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/Josemimolon/status/1033303320461537281)
 
 ## Francisco Jose Martinez Marcos (FJMM0)
 
