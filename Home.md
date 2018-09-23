@@ -4,7 +4,8 @@ notas
 
 ## Federico Coca (@fgcoca)
 
-* Tutorial 27: x/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1000)
+* Total Bitpoints: 455 (+85)
+* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1000) **[Completado]**. El ejercicio libre es muy bueno: +10 Bitpoints! (diseño de un soporte para el spiner)
 * Total Bitpoints: 435 (+75)
 * Tutorial 26: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/898), [Twitter](https://twitter.com/fgcoca/status/1036339342216708102) **[Completado]**
 * Tenía: 410 (+80)
