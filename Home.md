@@ -2,6 +2,7 @@ notas
 
 ## Pakogil
 
+* Tutorial 5: x/x. [Pull-req fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1005). Lo ha cerrado y no lo puedo re-abrir. Tiene que volver a emitirlo
 * Total Bitpoints: 24/31
 * Tutoria 4: 8/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/999)
 * Total Bitpoints: 16/21
