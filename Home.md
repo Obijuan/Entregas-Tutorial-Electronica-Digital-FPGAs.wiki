@@ -3,7 +3,7 @@ notas
 ## Viriato (@SrViriato)
 
 * Total Bitpoints: 455 (+125)
-* [Entrega de 5 bloques con sus iconos](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1010): +50 Bitpoints
+* [Entrega de 5 bloques con sus iconos](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1010): +50 Bitpoints **[Completado]**
 * Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1010), [Twitter 1](https://twitter.com/SrViriato/status/1043804481861881860), [Twitter 2](https://twitter.com/SrViriato/status/1043806062388731905), [Twitter 3](https://twitter.com/SrViriato/status/1043806225836765184), [Twitter 4](https://twitter.com/SrViriato/status/1043806412231659520), [Twitter 5](https://twitter.com/SrViriato/status/1043806553579622400)
 * Total Bitpoints: 435 (+75)
 * Tutorial 26: 25/25 [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/903), [Twitter](https://twitter.com/SrViriato/status/1036609350536777729), [Twitter Ej1](https://twitter.com/SrViriato/status/1036609592363495424), [Twitter Ej2](https://twitter.com/SrViriato/status/1036609725033525249), [Twitter Ej3](https://twitter.com/SrViriato/status/1036609840607571968) **[Completado]**
