@@ -1,5 +1,14 @@
 notas
 
+## Viriato (@SrViriato)
+
+* Total Bitpoints: 455 (+125)
+* [Entrega de 5 bloques con sus iconos](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1010): +50 Bitpoints
+* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1010), [Twitter 1](https://twitter.com/SrViriato/status/1043804481861881860), [Twitter 2](https://twitter.com/SrViriato/status/1043806062388731905), [Twitter 3](https://twitter.com/SrViriato/status/1043806225836765184), [Twitter 4](https://twitter.com/SrViriato/status/1043806412231659520), [Twitter 5](https://twitter.com/SrViriato/status/1043806553579622400)
+* Total Bitpoints: 435 (+75)
+* Tutorial 26: 25/25 [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/903), [Twitter](https://twitter.com/SrViriato/status/1036609350536777729), [Twitter Ej1](https://twitter.com/SrViriato/status/1036609592363495424), [Twitter Ej2](https://twitter.com/SrViriato/status/1036609725033525249), [Twitter Ej3](https://twitter.com/SrViriato/status/1036609840607571968) **[Completado]**
+* Tenía: 410 (+70) (T25)
+
 ## Fernando Brea (@fernando_brea)
 
 * Total Bitpoints: 124/124 (+3)
@@ -550,12 +559,6 @@ notas
 * Total Bitpoints: **10/10**
 * Tutorial 2: 6/6. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/884). [Entrega twiter 1](https://twitter.com/angelmicelti/status/1034941890108551168), [Entrega twiter 2](https://twitter.com/angelmicelti/status/1034944966966083585) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/angelmicelti/status/1034397218806145025), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/878) **[Completado]**
-
-## Viriato (@SrViriato)
-
-* Total Bitpoints: 435 (+75)
-* Tutorial 26: 25/25 [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/903), [Twitter](https://twitter.com/SrViriato/status/1036609350536777729), [Twitter Ej1](https://twitter.com/SrViriato/status/1036609592363495424), [Twitter Ej2](https://twitter.com/SrViriato/status/1036609725033525249), [Twitter Ej3](https://twitter.com/SrViriato/status/1036609840607571968) **[Completado]**
-* Tenía: 410 (+70) (T25)
 
 ## Héctor Fernández (@HctrFernandez)
 
