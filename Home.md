@@ -1,5 +1,18 @@
 notas
 
+## Pakogil
+
+* Total Bitpoints: 33/40
+* Tutorial 5: 9/9. [Pull-req fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1005), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1016) **[Completado]**
+* Total Bitpoints: 24/31
+* Tutoria 4: 8/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/999)
+* Total Bitpoints: 16/21
+* Tutorial 3: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/983) **[Completado]**
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/963) **[Completado]**
+* Total Bitpoints: 0/4
+* Tutorial 1: 0/0. **No entregado**. No le encuentro en twitter
+* Usa la **Alhambra II**
+
 ## llmll (@FACOMJ)
 
 * Total Bitpoints: 195/320
@@ -123,19 +136,6 @@ notas
 * Tutorial 2: 6/6. [Entrega Twitter](https://twitter.com/fernando_brea/status/1034513304058822656), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/880) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/fernando_brea/status/1034040225981505536). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/867) **[Completado]**
 * Usa Alhambra II
-
-## Pakogil
-
-* Tutorial 5: x/x. [Pull-req fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1005). Lo ha cerrado y no lo puedo re-abrir. Tiene que volver a emitirlo
-* Total Bitpoints: 24/31
-* Tutoria 4: 8/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/999)
-* Total Bitpoints: 16/21
-* Tutorial 3: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/983) **[Completado]**
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/963) **[Completado]**
-* Total Bitpoints: 0/4
-* Tutorial 1: 0/0. **No entregado**. No le encuentro en twitter
-* Usa la **Alhambra II**
-
 
 ## Jose Zancada Gonzalez (jzancada)
 
