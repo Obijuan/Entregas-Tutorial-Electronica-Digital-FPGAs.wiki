@@ -212,6 +212,8 @@ notas
 
 ## Andrés Prieto-Moreno (aprieto)
 
+* Total Bitpoints: 455 (+360)
+* [Contribución de bloques](https://github.com/FPGAwars/icestudio-blocks/pull/9): 12 Bloques * 5 = +60 Bitpoints
 * Total Bitpoints: 455 (+300)
 * [Controbución  de bloques e iconos](https://github.com/FPGAwars/icestudio-block-icons/commit/921710a223ea99e62ecd48619f53e3c149aa4b33) +130 Bitpoints!!!!!
 * Total Bitpoints: 455 (+170)
