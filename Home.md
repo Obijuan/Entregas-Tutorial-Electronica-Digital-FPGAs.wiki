@@ -2,6 +2,7 @@ notas
 
 ## Jesús Sorroche (TechImagine3D)
 
+* Total Bitpoints: 80/80
 * Tutorial 8: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1020), [Twitter 1](https://twitter.com/jesussorroche/status/1044326537292591104), [Twitter 2](https://twitter.com/jesussorroche/status/1044326994387902464), [Twitter 3](https://twitter.com/jesussorroche/status/1044327429903405056), [Twitter 4](https://twitter.com/jesussorroche/status/1044328013184335872) **[Completado]**
 * Total Bitpoints: 62/62
 * Tutorial 7: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/996), [Twitter](https://twitter.com/jesussorroche/status/1042135767659806720), [Twitter 2](https://twitter.com/jesussorroche/status/1042136181385908224),[Github2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1020). Le peta Icestudio en Windowws 10 al insertar el bit 0 y el inversor... **[Completado]**
