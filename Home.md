@@ -1,5 +1,10 @@
 notas
 
+## Javier Adrián Liu Manzanilla
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1021). Entra fuera de plazo... 
+
 ## Jesús Sorroche (TechImagine3D)
 
 * Total Bitpoints: 80/80
