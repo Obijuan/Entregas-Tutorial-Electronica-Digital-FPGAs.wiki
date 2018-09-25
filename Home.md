@@ -1,5 +1,13 @@
 notas
 
+## Eduardo Álvarez (@Eduardo42)
+
+* Total Bitpoints: 19/21
+* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1014), [Twitter 1](https://twitter.com/Eduardo42462446/status/1043906615773196288), [Twitter 2](https://twitter.com/Eduardo42462446/status/1043906949492994048), [Twitter 3](https://twitter.com/Eduardo42462446/status/1043913309244850178). Falta Ejercicio libre
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1002), [Ejercicio 1](https://twitter.com/Eduardo42462446/status/1033824530777747458), [Ej 2](https://twitter.com/Eduardo42462446/status/1043167301586087937), [Twitter](https://twitter.com/Eduardo42462446/status/1043167301586087937) **[Completado]**
+* Tutorial 1: 4/4: [Entrega Twitter](https://twitter.com/Eduardo42462446/status/1032331719456768000) **[Completado]**
+* Usa **Alhambra II**
+
 ## Jose Zancada Gonzalez (jzancada)
 
 * Total Bitpoints: 11/21
@@ -113,14 +121,6 @@ notas
 * Tutorial 2: 6/6 Bitpoints. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/888). [Entrega twitter](https://twitter.com/FACOMJ/status/1035174422083194881) **[Completado]**
 * Tutorial 1: 4/4. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/888).[Entrega twitter](https://twitter.com/FACOMJ/status/1034394349285638145) **[Completado]**
 
-
-## Eduardo Álvarez (@Eduardo42)
-
-* Total Bitpoints: 19/21
-* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1014), [Twitter 1](https://twitter.com/Eduardo42462446/status/1043906615773196288), [Twitter 2](https://twitter.com/Eduardo42462446/status/1043906949492994048), [Twitter 3](https://twitter.com/Eduardo42462446/status/1043913309244850178). Falta Ejercicio libre
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1002), [Ejercicio 1](https://twitter.com/Eduardo42462446/status/1033824530777747458), [Ej 2](https://twitter.com/Eduardo42462446/status/1043167301586087937), [Twitter](https://twitter.com/Eduardo42462446/status/1043167301586087937) **[Completado]**
-* Tutorial 1: 4/4: [Entrega Twitter](https://twitter.com/Eduardo42462446/status/1032331719456768000) **[Completado]**
-* Usa **Alhambra II**
 
 ## Andrés (@Avarez_)
 
