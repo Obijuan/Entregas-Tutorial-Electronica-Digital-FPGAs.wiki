@@ -1,6 +1,6 @@
 notas
 
-## Javier Adrián Liu Manzanilla
+## Javier Adrián Liu Manzanilla (javiliu)
 
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1021). Entra fuera de plazo... 
