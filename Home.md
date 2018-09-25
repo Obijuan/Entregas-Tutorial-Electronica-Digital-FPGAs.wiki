@@ -1,5 +1,21 @@
 notas
 
+## hlas
+
+* Tutorial 7: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1017). Falta Ej. Libre
+* Total bitpoints: 45/51
+* Tutorial 6: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1006). Falta Ej. Libre
+* Total Bitpoints: 36/40
+* Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1006). Falta Ej. Libre
+* Total Bitpoints: 29/31
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1006). Falta Ej. Libre
+* Total Bitpoints: 19/21 **[Completado]**
+* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1006)
+* Total bitpoints: 10/10
+* Tutorial 2: 6/6. [Ejercicio 1, github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/859), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1006) **[Completado]**
+* Tutorial 1: 4/4. No le veo en redes sociales **[Completado]**
+* Tiene una **Alhambra II**
+
 ## Pakogil
 
 * Total Bitpoints: 33/40
@@ -182,21 +198,6 @@ notas
 * Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1007), [Twitter](https://twitter.com/Josemimolon/status/1043256454747176960) **[Completado]**
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/961), [Twitter](https://twitter.com/Josemimolon/status/1039574930965377026) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/Josemimolon/status/1033303320461537281) **[Completado]**
-
-## hlas
-
-* Total bitpoints: 45/51
-* Tutorial 6: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1006)
-* Total Bitpoints: 36/40
-* Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1006)
-* Total Bitpoints: 29/31
-* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1006)
-* Total Bitpoints: 19/21 **[Completado]**
-* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1006)
-* Total bitpoints: 10/10
-* Tutorial 2: 6/6. [Ejercicio 1, github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/859), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1006) **[Completado]**
-* Tutorial 1: 4/4. No le veo en redes sociales **[Completado]**
-* Tiene una **Alhambra II**
 
 ## Estudio roble
 
