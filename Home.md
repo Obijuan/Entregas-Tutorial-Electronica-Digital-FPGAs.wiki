@@ -2,6 +2,8 @@ notas
 
 ## Gut-mart 
 
+* Total Bitpoints: 385 (+405)
+* Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1027), [Twitter 1](https://twitter.com/gut_mart/status/1044718695187193856), [Twitter 2](https://twitter.com/gut_mart/status/1044718999777480705), [Twitter 3](https://twitter.com/gut_mart/status/1044719382289633281), [Twitter 4](https://twitter.com/gut_mart/status/1044719854459244549), [Twitter 5](https://twitter.com/gut_mart/status/1044720157971681280) **[Completado]** (Me ha gustado mucho su ejercicio libre :-)
 * Total Bitpoints: 360 (+405)
 * [Entrega de 80 bloques!](https://github.com/FPGAwars/icestudio-blocks/pull/10): +400 Bitpoints
 * Total Bitpoints: 360 (+5)
