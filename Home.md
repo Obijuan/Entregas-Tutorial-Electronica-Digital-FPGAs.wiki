@@ -3,7 +3,7 @@ notas
 ## Angel Millán (@angelmicelti)  
 
 * Total Bitpoints: 111/124
-* Tutorial 11: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1025), [Twitter](https://twitter.com/angelmicelti/status/1044659299010711552)
+* Tutorial 11: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1025), [Twitter](https://twitter.com/angelmicelti/status/1044659299010711552) **[Completado]**
 * Total Bitpoints: 97/110
 * Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1010), [Twitter](https://twitter.com/angelmicelti/status/1043856367881195521) **[Completado]**
 * Total Bitpoints: 81/94
