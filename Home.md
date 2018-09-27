@@ -1,5 +1,15 @@
 notas
 
+## Eduardo Álvarez (@Eduardo42)
+
+* Total Bitpoints: 29/31
+* Tutorial 4: 8/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1030), [Twitter 1](https://twitter.com/Eduardo42462446/status/1045006288235745281), [Twitter 2](https://twitter.com/Eduardo42462446/status/1045006581337927682). Falta Ej. Libre
+* Total Bitpoints: 21/21
+* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1014), [Twitter 1](https://twitter.com/Eduardo42462446/status/1043906615773196288), [Twitter 2](https://twitter.com/Eduardo42462446/status/1043906949492994048), [Twitter 3](https://twitter.com/Eduardo42462446/status/1043913309244850178), [Twitter 4](https://twitter.com/Eduardo42462446/status/1044341088142729217) **[Completado]**
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1002), [Ejercicio 1](https://twitter.com/Eduardo42462446/status/1033824530777747458), [Ej 2](https://twitter.com/Eduardo42462446/status/1043167301586087937), [Twitter](https://twitter.com/Eduardo42462446/status/1043167301586087937) **[Completado]**
+* Tutorial 1: 4/4: [Entrega Twitter](https://twitter.com/Eduardo42462446/status/1032331719456768000) **[Completado]**
+* Usa **Alhambra II**
+
 ## Jorge Sanz (@jorgesanzs, sanchi)
 
 * Total Bitpoints: 10/10
@@ -179,14 +189,6 @@ notas
 * Tutorial 21: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036329195784364032) **[Completado]**
 * Tutorial 20: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036139232115343360) **[Completado]**
 * Tenía 280/280 (T19)
-
-## Eduardo Álvarez (@Eduardo42)
-
-* Total Bitpoints: 21/21
-* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1014), [Twitter 1](https://twitter.com/Eduardo42462446/status/1043906615773196288), [Twitter 2](https://twitter.com/Eduardo42462446/status/1043906949492994048), [Twitter 3](https://twitter.com/Eduardo42462446/status/1043913309244850178), [Twitter 4](https://twitter.com/Eduardo42462446/status/1044341088142729217) **[Completado]**
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1002), [Ejercicio 1](https://twitter.com/Eduardo42462446/status/1033824530777747458), [Ej 2](https://twitter.com/Eduardo42462446/status/1043167301586087937), [Twitter](https://twitter.com/Eduardo42462446/status/1043167301586087937) **[Completado]**
-* Tutorial 1: 4/4: [Entrega Twitter](https://twitter.com/Eduardo42462446/status/1032331719456768000) **[Completado]**
-* Usa **Alhambra II**
 
 ## Jose Zancada Gonzalez (jzancada)
 
