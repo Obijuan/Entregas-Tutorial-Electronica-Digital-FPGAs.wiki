@@ -2,6 +2,8 @@ notas
 
 ## hlas
 
+* Total Bitpoints: 78/110
+* Tutorial 10: 8/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1023). Falta ej.3. Falta. Ej. Libre
 * Total Bitpoints: 70/94
 * Tutorial 9: 9/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1023). Falta Ej. libre
 * Total Bitpoints: 61/80
