@@ -2,8 +2,10 @@ notas
 
 ## Josep Plana (@JosepRPlana, xv5004)
 
+* Total Bitpoints: 3/10
+* Tutorial 2: 1/6. Falta github. [Twitter](https://twitter.com/JosepRPlana/status/1045249338178514945)
 * Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1031), [Twitter](https://twitter.com/JosepRPlana/status/1045234680629530624), [Twitter 2](https://twitter.com/JosepRPlana/status/1045234797222797312). Entrega fuera de plazo...
+* Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1031), [Twitter](https://twitter.com/JosepRPlana/status/1045234680629530624), [Twitter 2](https://twitter.com/JosepRPlana/status/1045234797222797312). Entrega fuera de plazo... Falta github
 
 ## Eduardo Álvarez (@Eduardo42)
 
