@@ -2,6 +2,8 @@ notas
 
 ## Eduardo Álvarez (@Eduardo42)
 
+* Total Bitpoints: 36/40
+* Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1030). Twitter no reicibido. Falta ej. Libre
 * Total Bitpoints: 29/31
 * Tutorial 4: 8/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1030), [Twitter 1](https://twitter.com/Eduardo42462446/status/1045006288235745281), [Twitter 2](https://twitter.com/Eduardo42462446/status/1045006581337927682). Falta Ej. Libre
 * Total Bitpoints: 21/21
