@@ -2,7 +2,8 @@ notas
 
 ## Jorge Sanz (@jorgesanzs, sanchi)
 
-* Total Bitpoints: 4/4
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1029). No encuentro entrega por twitter. **[Completado]** 
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/970), [Twitter](https://twitter.com/jorgesanzs/status/1040167595796779008)  **[Completado]**
 
 ##  Endimion-0130
