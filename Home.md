@@ -1,5 +1,10 @@
 notas
 
+## Jorge Sanz (@jorgesanzs, sanchi)
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/970), [Twitter](https://twitter.com/jorgesanzs/status/1040167595796779008)  **[Completado]**
+
 ##  Endimion-0130
 
 * Total Bitpoints: 109/124
@@ -475,11 +480,6 @@ notas
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/967), [Twitter](https://twitter.com/endoju/status/1038343330621534209) **[Completado]**
 * Tutorial 1: 4/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/924) **[Completado]**
-
-## Jorge Sanz (@jorgesanzs, sanchi)
-
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/970), [Twitter](https://twitter.com/jorgesanzs/status/1040167595796779008)  **[Completado]**
 
 ## Francisco Jose Martinez Marcos (FJMM0)
 
