@@ -3,8 +3,9 @@ notas
 ## hlas
 
 
+* Tutorial 11: x/x. [Github]([Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1023)). Pendiente de procesar
 * Total Bitpoints: 83/110
-* Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1023).  Falta. Ej. Libre
+* Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1023), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1032)  Falta. Ej. Libre
 * Total Bitpoints: 70/94
 * Tutorial 9: 9/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1023). Falta Ej. libre
 * Total Bitpoints: 61/80
