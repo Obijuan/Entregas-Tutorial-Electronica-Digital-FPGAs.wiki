@@ -4,7 +4,6 @@ notas
 
 * Total Bitpoints: 127/140
 * Tutorial 12: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1034), [Twitter 1](https://twitter.com/angelmicelti/status/1045773347601231872) **[Completado]**
-* Total Bitpoints: 111/124
 * Tutorial 11: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1025), [Twitter](https://twitter.com/angelmicelti/status/1044659299010711552) **[Completado]**
 * Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1010), [Twitter](https://twitter.com/angelmicelti/status/1043856367881195521) **[Completado]**
 * Tutorial 9: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/962), [Twitter](https://twitter.com/angelmicelti/status/1039588564214980608) **[Completado]**
