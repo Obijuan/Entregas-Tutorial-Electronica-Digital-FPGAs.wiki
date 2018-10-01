@@ -1,5 +1,14 @@
 notas
 
+## Jose Miguel Tirado (@Josemimolon)
+
+* Total Bitpoints: 40/40
+* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1038), [Twitter 1](https://twitter.com/Josemimolon/status/1045966143788339200), [Twitter 2](https://twitter.com/Josemimolon/status/1045967653972643840) **[Completado]**
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1007), [Twitter 1](https://twitter.com/Josemimolon/status/1043257208828559360), [Twitter 2](https://twitter.com/Josemimolon/status/1043257457638817794), [Twitter 3](https://twitter.com/Josemimolon/status/1043258213506985984) **[Completado]**
+* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1007), [Twitter](https://twitter.com/Josemimolon/status/1043256454747176960) **[Completado]**
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/961), [Twitter](https://twitter.com/Josemimolon/status/1039574930965377026) **[Completado]**
+* Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/Josemimolon/status/1033303320461537281) **[Completado]**
+
 ## Roberto del campo (@Robertodcrsj, robertou2)
 
 * Total Bitpoints: 450/455
@@ -343,14 +352,6 @@ notas
 * Tutorial 2: 6/6. [Entrega Twitter](https://twitter.com/fernando_brea/status/1034513304058822656), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/880) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/fernando_brea/status/1034040225981505536). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/867) **[Completado]**
 * Usa Alhambra II
-
-## Jose Miguel Tirado (@Josemimolon)
-
-* Total Bitpoints: 31/31
-* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1007), [Twitter 1](https://twitter.com/Josemimolon/status/1043257208828559360), [Twitter 2](https://twitter.com/Josemimolon/status/1043257457638817794), [Twitter 3](https://twitter.com/Josemimolon/status/1043258213506985984) **[Completado]**
-* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1007), [Twitter](https://twitter.com/Josemimolon/status/1043256454747176960) **[Completado]**
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/961), [Twitter](https://twitter.com/Josemimolon/status/1039574930965377026) **[Completado]**
-* Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/Josemimolon/status/1033303320461537281) **[Completado]**
 
 ## Estudio roble
 
