@@ -4,6 +4,7 @@ notas
 
 ##  Endimion-0130
 
+* Tutorial 13: x/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1043), [G+](https://plus.google.com/u/0/101832041240368547733/posts/PXFHd9S2ZMk). Falta Ej. Libre
 * Total Bitpoints: 122/140
 * Tutorial 12: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1043), [G+](https://plus.google.com/u/0/101832041240368547733/posts/1NUas8WavbC). Falta Ej. Libre
 * Total Bitpoints: 109/124
