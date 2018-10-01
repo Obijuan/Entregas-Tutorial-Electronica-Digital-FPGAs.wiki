@@ -3,7 +3,7 @@ notas
 ## Eduardo Álvarez (@Eduardo42)
 
 * Total Bitpoints: 45/51
-* Tutorial 6: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1033), [Twitter 1](https://twitter.com/Eduardo42462446/status/1045377447292805120), [Twitter 2](https://twitter.com/Eduardo42462446/status/1045380142850347008), [Twitter 3](https://twitter.com/Eduardo42462446/status/1045382356754976770)
+* Tutorial 6: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1033), [Twitter 1](https://twitter.com/Eduardo42462446/status/1045377447292805120), [Twitter 2](https://twitter.com/Eduardo42462446/status/1045380142850347008), [Twitter 3](https://twitter.com/Eduardo42462446/status/1045382356754976770). Falta Ej. Libre
 * Total Bitpoints: 36/40
 * Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1030). Twitter no reicibido. Falta ej. Libre
 * Total Bitpoints: 29/31
