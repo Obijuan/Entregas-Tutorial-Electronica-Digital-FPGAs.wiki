@@ -2,7 +2,8 @@ notas
 
 ## Ramon Juncosa (Ramonjv)
 
-* Tutorial 9: x/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1035), [Vídeo 1](https://photos.app.goo.gl/KYEZ6mR7nVa8D21U6), [Vídeo 2](https://photos.app.goo.gl/ofsLGpXStz6cnByZ9), [Vídeo 3](https://photos.app.goo.gl/gAbdme3sp5fQpmSs8)
+* Total Bitpoints: 74/94
+* Tutorial 9: 9/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1035), [Vídeo 1](https://photos.app.goo.gl/KYEZ6mR7nVa8D21U6), [Vídeo 2](https://photos.app.goo.gl/ofsLGpXStz6cnByZ9), [Vídeo 3](https://photos.app.goo.gl/gAbdme3sp5fQpmSs8). Falta ej. Libre
 * Total Bitpoints: 65/80
 * Tutorial 8: 12/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1035), [Vídeo 1 G+](https://photos.app.goo.gl/Mkn3XgaD4tBpzG5Q6), [Vídeo 2 G+](https://photos.app.goo.gl/ffLePfpxc5qs7cN87), [Vídeo 3 G+](https://photos.app.goo.gl/1nqqDSaEqcHVBmX7A). Falta ej. Libre. Faltan 3 PCBprints para llegar a la máxima puntuación
 * Total Bitponts: 53/62
