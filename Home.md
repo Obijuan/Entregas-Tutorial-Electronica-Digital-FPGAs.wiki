@@ -104,6 +104,8 @@ notas
 
 ## Roberto del campo (@Robertodcrsj, robertou2)
 
+* Total Bitpoints: 455/455
+* [Ejercicio libre adicional, twiter](https://twitter.com/Robertodcrsj/status/1046303727500570624) +5 Bitpoints!
 * Total Bitpoints: 450/455
 * Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1037), [Twitter](https://twitter.com/Robertodcrsj/status/1045956612026978304) **[Completado]** 
 * Total Bitpoints: 430/435
