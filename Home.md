@@ -1,5 +1,24 @@
 notas
 
+## Sergio GM (@sergonau, sergomo)
+ 
+* Tutorial 9: x/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1044), [Twitter hilo](https://twitter.com/sergonau/status/1046341018088599552)
+* Total Bitpoints: 80/80
+* Tutorial 8: 18/18. [Github 1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/933), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/946), [Twitter 1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/933), [Twitter 2](https://twitter.com/sergonau/status/1037619088066052096), [Twitter 3](https://twitter.com/sergonau/status/1038122442928074752), [Twitter 4](https://twitter.com/sergonau/status/1038124283212587008), [Ej3](https://twitter.com/sergonau/status/1038838334745964546), [Video 3](https://twitter.com/sergonau/status/1038839499848118273), [Ej4](https://twitter.com/sergonau/status/1038843278488215553) **[Completado]**. Ejercicio libre muy bueno: **+3 Bitpoints extra**
+* Total Bitpoints: 59/62
+* Tutorial 7: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/912), [Twitter 1](https://twitter.com/sergonau/status/1037025797972918273), [Twitter 2](https://twitter.com/sergonau/status/1037030287937548290), [Twitter hilo](https://twitter.com/sergonau/status/1037022930008526848) **[Completado]**
+* Total Bitpoints: 48/51
+* Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/902), [Twitter](https://twitter.com/sergonau/status/1036577815171407873) **[Completado]**
+* Total Bitpoints: 37/40
+* Tutorial 5: 9/9. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/893), [Entrega twitter. Ej. Libre](https://twitter.com/sergonau/status/1035943502339878913), [Ej.1](https://twitter.com/sergonau/status/1035939912875421698), [Ej2.](https://twitter.com/sergonau/status/1035940865460588549), [Ej 3](https://twitter.com/sergonau/status/1035941627477544960) **[Completado]**
+* Total Bitpoints: 28/31
+* Tutorial 4: 10/10. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/885). [Entrega twitter. Ej1](https://twitter.com/sergonau/status/1035563004560072704), [Twitter Ej2](https://twitter.com/sergonau/status/1035566002107494401), [Twitter Ej3](https://twitter.com/sergonau/status/1035568937000464385), [Twitter Ej4](https://twitter.com/sergonau/status/1035573703550152706) **[Completado]**
+* Total Bitpoints: 18/21
+* Tutorial 3: 8/11. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/885).  [Entrega twitter. Ej1](https://twitter.com/sergonau/status/1034839949667909632), [Entrega twitter Ej2.](https://twitter.com/sergonau/status/1034840657569955846). [Twitter Ej3](https://twitter.com/sergonau/status/1035579847656058881). Falta entrega ej3 github. Falta ej. Libre
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Entrega twitter](https://twitter.com/sergonau/status/1034479877892829184), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/877) **[Completado]**
+* Tutorial 1: 4/4. [Entrega por twitter](https://twitter.com/sergonau/status/1033681182918144000).  ([primera entrega por github fallida](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/863)) ([Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/877)) **[Completado]**
+
 ## Talud08 (@javivicen)
 
 * Total Bipoints: 410 (+30)
@@ -556,24 +575,6 @@ notas
 * Total Bitpoints: 435 (+40)
 * Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/952), [Twitter](https://twitter.com/ximocatala/status/1039197528984571904) **[Completado]**
 * Tenía: 410 (+40)
-
-## Sergio GM (@sergonau, sergomo)
-
-* Total Bitpoints: 80/80
-* Tutorial 8: 18/18. [Github 1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/933), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/946), [Twitter 1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/933), [Twitter 2](https://twitter.com/sergonau/status/1037619088066052096), [Twitter 3](https://twitter.com/sergonau/status/1038122442928074752), [Twitter 4](https://twitter.com/sergonau/status/1038124283212587008), [Ej3](https://twitter.com/sergonau/status/1038838334745964546), [Video 3](https://twitter.com/sergonau/status/1038839499848118273), [Ej4](https://twitter.com/sergonau/status/1038843278488215553) **[Completado]**. Ejercicio libre muy bueno: **+3 Bitpoints extra**
-* Total Bitpoints: 59/62
-* Tutorial 7: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/912), [Twitter 1](https://twitter.com/sergonau/status/1037025797972918273), [Twitter 2](https://twitter.com/sergonau/status/1037030287937548290), [Twitter hilo](https://twitter.com/sergonau/status/1037022930008526848) **[Completado]**
-* Total Bitpoints: 48/51
-* Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/902), [Twitter](https://twitter.com/sergonau/status/1036577815171407873) **[Completado]**
-* Total Bitpoints: 37/40
-* Tutorial 5: 9/9. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/893), [Entrega twitter. Ej. Libre](https://twitter.com/sergonau/status/1035943502339878913), [Ej.1](https://twitter.com/sergonau/status/1035939912875421698), [Ej2.](https://twitter.com/sergonau/status/1035940865460588549), [Ej 3](https://twitter.com/sergonau/status/1035941627477544960) **[Completado]**
-* Total Bitpoints: 28/31
-* Tutorial 4: 10/10. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/885). [Entrega twitter. Ej1](https://twitter.com/sergonau/status/1035563004560072704), [Twitter Ej2](https://twitter.com/sergonau/status/1035566002107494401), [Twitter Ej3](https://twitter.com/sergonau/status/1035568937000464385), [Twitter Ej4](https://twitter.com/sergonau/status/1035573703550152706) **[Completado]**
-* Total Bitpoints: 18/21
-* Tutorial 3: 8/11. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/885).  [Entrega twitter. Ej1](https://twitter.com/sergonau/status/1034839949667909632), [Entrega twitter Ej2.](https://twitter.com/sergonau/status/1034840657569955846). [Twitter Ej3](https://twitter.com/sergonau/status/1035579847656058881). Falta entrega ej3 github. Falta ej. Libre
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Entrega twitter](https://twitter.com/sergonau/status/1034479877892829184), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/877) **[Completado]**
-* Tutorial 1: 4/4. [Entrega por twitter](https://twitter.com/sergonau/status/1033681182918144000).  ([primera entrega por github fallida](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/863)) ([Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/877)) **[Completado]**
 
 ## Manuel Andújar (Matalobo)
 
