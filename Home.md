@@ -2,6 +2,7 @@ notas
 
 ## Gut-mart 
 
+* Total Bitpoints: 410 (+405)
 * Tutorial 25: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1041), [Twitter 1](https://twitter.com/gut_mart/status/1046156993252200448), [Twitter 2](https://twitter.com/gut_mart/status/1046158662455169024), [Twitter 3](https://twitter.com/gut_mart/status/1046159934411472896), [Twitter 4](https://twitter.com/gut_mart/status/1046160497480011776), [Twitter 5](https://twitter.com/gut_mart/status/1046162750198743040) **[Completado]**
 * Total Bitpoints: 385 (+405)
 * Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1027), [Twitter 1](https://twitter.com/gut_mart/status/1044718695187193856), [Twitter 2](https://twitter.com/gut_mart/status/1044718999777480705), [Twitter 3](https://twitter.com/gut_mart/status/1044719382289633281), [Twitter 4](https://twitter.com/gut_mart/status/1044719854459244549), [Twitter 5](https://twitter.com/gut_mart/status/1044720157971681280) **[Completado]** (Me ha gustado mucho su ejercicio libre :-)
