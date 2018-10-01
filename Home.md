@@ -1,5 +1,12 @@
 notas
 
+## Ramon Juncosa (Ramonjv)
+
+* Tutorial 8: x/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1035)
+* Total Bitponts: 53/62
+* Tutorial 7: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1018). Envía fotos y vídeos por google: [Vídeo](https://photos.google.com/share/AF1QipPM0dF9yfx_3WLYkRNPuyzxvXSfvtWwr1bvVZcvnEZYvtXk-vjdF3PkFl4SSsvpsQ?key=SWtIdkVYZjFOUl80M3dWTGhLbklmT3didFFlNjl3). Falta Ej. Libre
+* Tenía: 44 Bitpoints
+
 ## Angel Millán (@angelmicelti)  
 
 * Total Bitpoints: 127/140
@@ -226,13 +233,6 @@ notas
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/995). No entregado por twitter. **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/846). No entrega por twitter. **[Completado]**
 * Tiene Alhambra II
-
-## Ramon Juncosa (Ramonjv)
-
-* Total Bitponts: 53/62
-* Tutorial 7: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1018). Envía fotos y vídeos por google: [Vídeo](https://photos.google.com/share/AF1QipPM0dF9yfx_3WLYkRNPuyzxvXSfvtWwr1bvVZcvnEZYvtXk-vjdF3PkFl4SSsvpsQ?key=SWtIdkVYZjFOUl80M3dWTGhLbklmT3didFFlNjl3). Falta Ej. Libre
-* Tenía: 44 Bitpoints
-
 
 ## Pakogil
 
