@@ -1,5 +1,16 @@
 notas
 
+## Josep Montoliu (Klarojms)
+
+* Total Bitpoints: 455 (+70) 
+* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1036) **[Completado]**
+* [Entrega de icono de bloque](https://github.com/FPGAwars/icestudio-block-icons/pull/11). **Icestudio-block-icons**. +5 Bitpoints
+* Total Bitpoints: 435 (+65)
+* [Entrega de bloque](https://github.com/FPGAwars/icestudio-blocks/pull/7). **Icestudio-blocks**. +5 Bitpoints
+* Total Bitpoints: 435 (+60)
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/917) **[Completado]**. Ejercicio libre muy bueno: +7 Bitpoints
+* Tenía: 410 (+53)
+
 ## Ramon Juncosa (Ramonjv)
 
 * Total Bitpoints: 98/124
@@ -519,16 +530,6 @@ notas
 
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Twitter](https://twitter.com/Swarkor/status/1039219172163690497). Falta Github
-
-## Josep Montoliu (Klarojms)
-
-* Total Bitpoints: 435 (+70)
-* [Entrega de icono de bloque](https://github.com/FPGAwars/icestudio-block-icons/pull/11). **Icestudio-block-icons**. +5 Bitpoints
-* Total Bitpoints: 435 (+65)
-* [Entrega de bloque](https://github.com/FPGAwars/icestudio-blocks/pull/7). **Icestudio-blocks**. +5 Bitpoints
-* Total Bitpoints: 435 (+60)
-* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/917) **[Completado]**. Ejercicio libre muy bueno: +7 Bitpoints
-* Tenía: 410 (+53)
 
 ## Ximo Catala (Ximocat)
 
