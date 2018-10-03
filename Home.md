@@ -1,5 +1,20 @@
 notas
 
+## Pakogil
+
+* Total Bitpoints: 42/51
+* Tutorial 6: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1053). Falta Ej. Libre
+* Total Bitpoints: 33/40
+* Tutorial 5: 9/9. [Pull-req fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1005), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1016) **[Completado]**
+* Total Bitpoints: 24/31
+* Tutoria 4: 8/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/999). Falta Ej. Libre
+* Total Bitpoints: 16/21
+* Tutorial 3: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/983) **[Completado]**
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/963) **[Completado]**
+* Total Bitpoints: 0/4
+* Tutorial 1: 0/0. **No entregado**. No le encuentro en twitter
+* Usa la **Alhambra II**
+
 ## Manuel Andújar (Matalobo)
 
 * Total Bitpoints: 451/455
@@ -410,20 +425,6 @@ notas
 
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1021). Entra fuera de plazo... 
-
-
-## Pakogil
-
-* Total Bitpoints: 33/40
-* Tutorial 5: 9/9. [Pull-req fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1005), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1016) **[Completado]**
-* Total Bitpoints: 24/31
-* Tutoria 4: 8/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/999). Falta Ej. Libre
-* Total Bitpoints: 16/21
-* Tutorial 3: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/983) **[Completado]**
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/963) **[Completado]**
-* Total Bitpoints: 0/4
-* Tutorial 1: 0/0. **No entregado**. No le encuentro en twitter
-* Usa la **Alhambra II**
 
 ## Andrés (@Avarez_)
 
