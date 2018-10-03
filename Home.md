@@ -1,5 +1,17 @@
 notas
 
+## Manuel Andújar (Matalobo)
+
+* Total Bitpoints: 451/455
+* Tutorial 27: 20/20.  
+* Total Bitpoints: 431/435. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1052) **[Completado]**
+* Tutorial 26: 20/25. Falta Ejercicio libre (1 punto tomado del crédito)
+* Total Bitpoints: 410 (+1)
+* Tutorial 25: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/945) **[Completado]**
+* Total Bitpoints: 385 (+6)
+* Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/935) **[Completado]**
+* Tenía: 360 (+6)
+
 ## hlas
 
 * Total Bitpoints: 133/172
@@ -605,16 +617,6 @@ notas
 * Total Bitpoints: 435 (+40)
 * Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/952), [Twitter](https://twitter.com/ximocatala/status/1039197528984571904) **[Completado]**
 * Tenía: 410 (+40)
-
-## Manuel Andújar (Matalobo)
-
-* Total Bitpoints: 431/435
-* Tutorial 26: 20/25. Falta Ejercicio libre (1 punto tomado del crédito)
-* Total Bitpoints: 410 (+1)
-* Tutorial 25: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/945) **[Completado]**
-* Total Bitpoints: 385 (+6)
-* Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/935) **[Completado]**
-* Tenía: 360 (+6)
 
 ## Luis Alonso (@luisenberlin)
 
