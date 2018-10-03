@@ -2,7 +2,8 @@ notas
 
 ## Jesús Sorroche (TechImagine3D)
 
-* Tutorial 11: x/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1050), [Twitter 1](https://twitter.com/jesussorroche/status/1046820653926617088), [Twitter 2](https://twitter.com/jesussorroche/status/1046821321898962944), [Twitter 3](https://twitter.com/jesussorroche/status/1046821837261266944), [Twitter 3](https://twitter.com/jesussorroche/status/1046821837261266944), [Twitter 4](https://twitter.com/jesussorroche/status/1046822509029548037)  **[Completado]**
+* Total Bitpoints: 124/124
+* Tutorial 11: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1050), [Twitter 1](https://twitter.com/jesussorroche/status/1046820653926617088), [Twitter 2](https://twitter.com/jesussorroche/status/1046821321898962944), [Twitter 3](https://twitter.com/jesussorroche/status/1046821837261266944), [Twitter 3](https://twitter.com/jesussorroche/status/1046821837261266944), [Twitter 4](https://twitter.com/jesussorroche/status/1046822509029548037)  **[Completado]**
 * Total Bitpoints: 110/110 (+10)
 * Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1045), [Twitter 1](https://twitter.com/jesussorroche/status/1046415253435809792), [Twitter 2](https://twitter.com/jesussorroche/status/1046415635192979456), [Twitter 3](https://twitter.com/jesussorroche/status/1046416149922156549), [Twitter 4](https://twitter.com/jesussorroche/status/1046419306660188160), [Twitter 5](https://twitter.com/jesussorroche/status/1046425564255584257), [Twitter 6](https://twitter.com/jesussorroche/status/1046426190502940673). El ejercicio del pinball es brutal! **+7 Bitpoints**! **[Completado]**
 * Total Bitpoints: 94/94 (+3)
