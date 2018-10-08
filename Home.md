@@ -2,7 +2,8 @@ notas
 
 ## Josep Plana (@JosepRPlana, xv5004)
 
-
+* Total Bitpoints: 15/62
+* Tutorial 7: 4/11. [Twitter 1](https://twitter.com/JosepRPlana/status/1048536125550350337), [Twitter 2](https://twitter.com/JosepRPlana/status/1048538710944468992). Falta Ej3. Falt Ej. libre. Faltan entregas github
 * Total Bitpoints: 11/51
 * Tutorial 6: 6/11. [Twitter 1](https://twitter.com/JosepRPlana/status/1048511749236953088), [Twitter 2](https://twitter.com/JosepRPlana/status/1048520526682095616), [Twitter 3](https://twitter.com/JosepRPlana/status/1048528036122038272). Ej. Libre no entregado. Faltan entregas Github
 * Total Bitpoints: 5/10
