@@ -423,6 +423,7 @@ notas
 
 ## Josep Plana (@JosepRPlana, xv5004)
 
+* Tutorial 3: x/11. [Twitter 1](https://twitter.com/JosepRPlana/status/1048496784144834560), 
 * Total Bitpoints: 3/10
 * Tutorial 2: 1/6. Falta github. [Twitter](https://twitter.com/JosepRPlana/status/1045249338178514945)
 * Total Bitpoints: 2/4
