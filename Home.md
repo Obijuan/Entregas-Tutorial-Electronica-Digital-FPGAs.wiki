@@ -2,7 +2,8 @@ notas
 
 ## Eduardo Álvarez (@Eduardo42, ceciliorubes)
 
-* Tutorial 8: x/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1058)
+* Total Bitpoints: 69/80
+* Tutorial 8: 15/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1058). Falta Ej. Libre
 * Total Bitpoints: 54/62
 * Tutorial 7: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1054), [Twitter 1](https://twitter.com/Eduardo42462446/status/1047178886725947393), [Twitter 2](https://twitter.com/Eduardo42462446/status/1047180180761006080), [Twitter 3](https://twitter.com/Eduardo42462446/status/1047180478661517315), [Twitter 4](https://twitter.com/Eduardo42462446/status/1047181671467036672), [Twitter 5](https://twitter.com/Eduardo42462446/status/1047185038385852418). Falta Ej. Libre
 * Total Bitpoints: 45/51
