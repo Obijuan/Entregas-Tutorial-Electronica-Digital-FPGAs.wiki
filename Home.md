@@ -1,5 +1,12 @@
 notas
 
+## Jorge Sanz (@jorgesanzs, sanchi)
+
+* Tutorial 3: x/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1056)
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1029). No encuentro entrega por twitter. **[Completado]** 
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/970), [Twitter](https://twitter.com/jorgesanzs/status/1040167595796779008)  **[Completado]**
+
 ##  Endimion-0130
 
 * Total Bitpoints: 175/195
@@ -408,12 +415,6 @@ notas
 * Tutorial 2: 1/6. Falta github. [Twitter](https://twitter.com/JosepRPlana/status/1045249338178514945)
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1031), [Twitter](https://twitter.com/JosepRPlana/status/1045234680629530624), [Twitter 2](https://twitter.com/JosepRPlana/status/1045234797222797312). Entrega fuera de plazo... Falta github
-
-## Jorge Sanz (@jorgesanzs, sanchi)
-
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1029). No encuentro entrega por twitter. **[Completado]** 
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/970), [Twitter](https://twitter.com/jorgesanzs/status/1040167595796779008)  **[Completado]**
 
 ## Jose Zancada Gonzalez (jzancada)
 
