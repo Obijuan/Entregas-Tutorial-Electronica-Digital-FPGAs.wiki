@@ -1,5 +1,16 @@
 notas
 
+## JuanRa Hortal (@JuanRaHortal, JuanRA007)
+
+* Total Bitpoints: 51/51
+* Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1057) **[Completado]**
+* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1049) **[Completado]**
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1019) **[Completado]**
+* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/995)  **[Completado]**
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/995). No entregado por twitter. **[Completado]**
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/846). No entrega por twitter. **[Completado]**
+* Tiene Alhambra II
+
 ## Jorge Sanz (@jorgesanzs, sanchi)
 
 * Total Bitpoints: 19/21
@@ -132,16 +143,6 @@ notas
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/971), [Twitter](https://twitter.com/jesussorroche/status/1039975397243449344) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/951) **[Completado]**
 * Usa Alhambra II
-
-## JuanRa Hortal (@JuanRaHortal, JuanRA007)
-
-* Total Bitpoints: 40/40
-* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1049) **[Completado]**
-* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1019) **[Completado]**
-* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/995)  **[Completado]**
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/995). No entregado por twitter. **[Completado]**
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/846). No entrega por twitter. **[Completado]**
-* Tiene Alhambra II
 
 ## Joaquín Cubillo (jcubilloarr)
 
