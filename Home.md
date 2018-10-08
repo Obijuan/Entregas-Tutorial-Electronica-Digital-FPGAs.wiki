@@ -1,5 +1,16 @@
 notas
 
+## Josep Plana (@JosepRPlana, xv5004)
+
+* Total Bitpoints: 5/10
+* Tutorial 5: 2/9. [Twitter Ej1](https://twitter.com/JosepRPlana/status/1048496784144834560) (2 bitpoints), [Twitter EJ2 Fallido](https://twitter.com/JosepRPlana/status/1048500637137350657), [Twitter Ej3 Fallido](https://twitter.com/JosepRPlana/status/1048502963466121216). Falta Ej2, Falta Ej3. Falta Libre 
+* Tutorial 4: **No entregado**
+* Tutorial 3: **No entregado**
+* Total Bitpoints: 3/10
+* Tutorial 2: 1/6. Falta github. [Twitter](https://twitter.com/JosepRPlana/status/1045249338178514945)
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1031), [Twitter](https://twitter.com/JosepRPlana/status/1045234680629530624), [Twitter 2](https://twitter.com/JosepRPlana/status/1045234797222797312). Entrega fuera de plazo... Falta github
+
 ## Daroch
 
 * Total Bitpoints: 21/21
@@ -420,14 +431,6 @@ notas
 * Tutorial 21: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036329195784364032) **[Completado]**
 * Tutorial 20: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036139232115343360) **[Completado]**
 * Tenía 280/280 (T19)
-
-## Josep Plana (@JosepRPlana, xv5004)
-
-* Tutorial 3: x/11. [Twitter 1](https://twitter.com/JosepRPlana/status/1048496784144834560), 
-* Total Bitpoints: 3/10
-* Tutorial 2: 1/6. Falta github. [Twitter](https://twitter.com/JosepRPlana/status/1045249338178514945)
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1031), [Twitter](https://twitter.com/JosepRPlana/status/1045234680629530624), [Twitter 2](https://twitter.com/JosepRPlana/status/1045234797222797312). Entrega fuera de plazo... Falta github
 
 ## Jose Zancada Gonzalez (jzancada)
 
