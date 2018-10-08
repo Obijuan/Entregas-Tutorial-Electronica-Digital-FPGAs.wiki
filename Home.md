@@ -4,21 +4,21 @@ notas
 
 * Total Bitpoints: 175/195
 * Tutorial 15: 23/23. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1055), [G+](https://plus.google.com/u/0/101832041240368547733/posts/U8mXreaTwbb) **[Completado]**. Ejercicio libre muy bueno: **+4 Bitpoints** adicionales, que cubren los tutoriales 5 y 6
-* Total Bitpoints: 148/172
+* Total Bitpoints: 152/172
 * Tutorial 14: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1043), [G+](https://plus.google.com/u/0/101832041240368547733/posts/PT3f3FmJnvH). Falta Ej. Libre
-* Total Bitpoints: 137/158
+* Total Bitpoints: 141/158
 * Tutorial 13: 15/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1043), [G+](https://plus.google.com/u/0/101832041240368547733/posts/PXFHd9S2ZMk). Falta Ej. Libre
-* Total Bitpoints: 122/140
+* Total Bitpoints: 126/140
 * Tutorial 12: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1043), [G+](https://plus.google.com/u/0/101832041240368547733/posts/1NUas8WavbC). Falta Ej. Libre
-* Total Bitpoints: 109/124
+* Total Bitpoints: 113/124
 * Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1028), [G+](https://plus.google.com/u/0/101832041240368547733/posts/cmHGbwwWkJJ). Falta Ej. Libre
-* Total Bitpoints: 98/110
+* Total Bitpoints: 102/110
 * Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1028),[G+](https://plus.google.com/u/0/101832041240368547733/posts/Y87Gkh5yaJD) **[Completado]**
-* Total Bitpoints: 82/94
+* Total Bitpoints: 86/94
 * Tutorial 9: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1028), [G+](https://plus.google.com/u/0/101832041240368547733/posts/Hjah8vnXRmd). Falta ej. Libre
-* Total Bitpoints: 71/80
+* Total Bitpoints: 75/80
 * Tutorial 8: 15/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/998), [G+](https://plus.google.com/u/0/101832041240368547733/posts/UVTWTXzy7e2). Falta Ejercicio libre
-* Total Bitpoints: 56/62
+* Total Bitpoints: 60/62
 * Tutorial 7: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/998), [G+](https://plus.google.com/u/0/101832041240368547733/posts/jjVthwQG2Nj). Falta Ejerciio libre
 * Total Bitpoints: 51/51
 * Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/998), [G+](https://plus.google.com/u/0/101832041240368547733/posts/8RaJ3MAZq5x). Ej. Libre convalidado por Tut 15. **[Completado]**
