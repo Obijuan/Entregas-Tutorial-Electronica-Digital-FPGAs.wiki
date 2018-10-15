@@ -1,5 +1,13 @@
 notas
 
+## Augusto Galilei
+
+* Total Bitpoints: 3/10
+* Tutorial 2: 3/6. [Twitter 1](https://twitter.com/AugustoGalilei/status/1051641718884438016), [Twitter 2](https://twitter.com/AugustoGalilei/status/1051641891601768454). Falta Entrega por github
+* Tutorial 1: 0/4. **No entregado**
+* Envía por primera vez (2018-15-oct). Está fuera de plazo, pero hacemos excepción
+* Tiene Alhambra II
+
 ## Héctor López (@Afuallapis)
 
 * Total Bitpoints: 140/140 (+3)
