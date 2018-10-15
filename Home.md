@@ -2,6 +2,8 @@ notas
 
 ## Daroch
 
+* Total Bitpoints: 45/51
+* Tutorial 6: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1061). Falta Ej. Libre
 * Total Bitpoints: 36/40
 * Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1061). Falta Ej. Libre
 * Total Bitpoints: 29/31
