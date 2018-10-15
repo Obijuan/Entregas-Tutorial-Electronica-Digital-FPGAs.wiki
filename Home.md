@@ -2,6 +2,8 @@ notas
 
 ## Héctor López (@Afuallapis)
 
+* Total Bitpoints: 140/140 (+3)
+* [Contribución soporte servo sg90](https://github.com/Obijuan/3D-parts/pull/2): +5 Bitpoints!
 * Total Bitpoints: 138/140
 * Tutorial 12: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1069), [Twitter 1](https://twitter.com/Afuallapis/status/1051565530996494336), [Twitter 2](https://twitter.com/Afuallapis/status/1051565836329242625), [Twitter 3](https://twitter.com/Afuallapis/status/1051566318246420480), [Twitter 4](https://twitter.com/Afuallapis/status/1051566526644580353), [Twitter 5](https://twitter.com/Afuallapis/status/1051567085762023427), [Twitter 6](https://twitter.com/Afuallapis/status/1051568438907494400) **[Completado]**
 * Total Bitpoints: 122/124
