@@ -2,6 +2,9 @@ notas
 
 ## Ximo Catala (Ximocat)
 
+* Total Bitpoints: 455 (+150)
+* [Entrega de 4 iconos](https://github.com/FPGAwars/icestudio-block-icons/pull/15): +20 Bitpoints!
+* [Entrega de bloque 10 bloques](https://github.com/FPGAwars/icestudio-blocks/pull/11): +50 Bitpoints!
 * Total Bitpoints: 455 (+80)
 * Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1066), [Twitter](https://twitter.com/ximocatala/status/1051166048207159296) **[Completado]**
 * Total Bitpoints: 435 (+80)
