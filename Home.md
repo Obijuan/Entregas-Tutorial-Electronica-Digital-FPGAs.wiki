@@ -2,7 +2,8 @@ notas
 
 ## Jose Miguel Tirado (@Josemimolon)
 
-* Tutorial 8: x/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1070), [Twitter 1](https://twitter.com/Josemimolon/status/1050449722115350528), [Twitter 2](https://twitter.com/Josemimolon/status/1050451082428735488), [Twitter 3](https://twitter.com/Josemimolon/status/1050451082428735488), [Twitter 4](https://twitter.com/Josemimolon/status/1050451430279131136), [Twitter 5](https://twitter.com/Josemimolon/status/1050457406076084225)
+* Total Bitpoints: 80/80 (+3)
+* Tutorial 8: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1070), [Twitter 1](https://twitter.com/Josemimolon/status/1050449722115350528), [Twitter 2](https://twitter.com/Josemimolon/status/1050451082428735488), [Twitter 3](https://twitter.com/Josemimolon/status/1050451082428735488), [Twitter 4](https://twitter.com/Josemimolon/status/1050451430279131136), [Twitter 5](https://twitter.com/Josemimolon/status/1050457406076084225) **[Completado]** +3 Bitpoints adicionales por su ejercicio libre
 * Total Bitpoints: 62/62
 * Tutorial 7: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1070). [Twitter 1](https://twitter.com/Josemimolon/status/1050447537826598913), [Twitter 2](https://twitter.com/Josemimolon/status/1050448182705033216), [Twitter 3](https://twitter.com/Josemimolon/status/1051851069876252674), [Twitter 4](https://twitter.com/Josemimolon/status/1051850897553313793), [Twitter 5](https://twitter.com/Josemimolon/status/1051850699154345984) **[Completado]**
 * Total Bitpoints: 51/51
