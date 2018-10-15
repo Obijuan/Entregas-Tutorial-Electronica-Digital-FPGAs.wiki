@@ -1,5 +1,16 @@
 notas
 
+## Daroch
+
+* Total Bitpoints: 29/31
+* Tutorial 4: 8/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1061). Falta Ej. Libre
+* Total Bitpoints: 21/21
+* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1059) **[Completado]**
+* Total Bitpoints: 10/10 
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/982), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1059). No encuentro nada en twitter **[Completado]**
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/956). No encuentro su entrega en Twitter o G+. **[Completado]**
+
 ## Fernando Brea (@fernando_brea)
 
 * Total Bitpoints: 172/172 (+6)
@@ -42,15 +53,6 @@ notas
 * Tutorial 2: 1/6. Falta github. [Twitter](https://twitter.com/JosepRPlana/status/1045249338178514945)
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1031), [Twitter](https://twitter.com/JosepRPlana/status/1045234680629530624), [Twitter 2](https://twitter.com/JosepRPlana/status/1045234797222797312). Entrega fuera de plazo... Falta github
-
-## Daroch
-
-* Total Bitpoints: 21/21
-* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1059) **[Completado]**
-* Total Bitpoints: 10/10 
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/982), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1059). No encuentro nada en twitter **[Completado]**
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/956). No encuentro su entrega en Twitter o G+. **[Completado]**
 
 ## Eduardo Álvarez (@Eduardo42, ceciliorubes)
 
