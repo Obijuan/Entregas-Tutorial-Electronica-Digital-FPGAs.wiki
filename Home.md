@@ -2,7 +2,6 @@ notas
 
 ## Federico Coca (@fgcoca)
 
-(**PENDIENTE**)
 * Total Bitpoints: 475 (+80)
 * Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1067), [Twitter 1](https://twitter.com/fgcoca/status/1051179070552203268), [Twitter 2](https://twitter.com/fgcoca/status/1051179074050318337), [Twitter 3](https://twitter.com/fgcoca/status/1051179077502214144), [Twitter 4](https://twitter.com/fgcoca/status/1051179081012789254) **[Completado]**. Falta Ejercicio 2: tomado de los bitpoints extras: -5 
 * Total Bitpoints: 455 (+85)
