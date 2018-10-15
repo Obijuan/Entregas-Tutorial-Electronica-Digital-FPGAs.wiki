@@ -1,5 +1,15 @@
 notas
 
+## Ximo Catala (Ximocat)
+
+* Total Bitpoints: 435 (+80)
+* [Entrega de 4 iconos](https://github.com/FPGAwars/icestudio-block-icons/pull/12): +20 Bitpoints. **Icestudio-block-icons**
+* Total Bitpoints 435 (+60)
+* [Entrega de 4 bloques](https://github.com/FPGAwars/icestudio-blocks/pull/8): +20 Bipoints. **Icestudio-blocks**
+* Total Bitpoints: 435 (+40)
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/952), [Twitter](https://twitter.com/ximocatala/status/1039197528984571904) **[Completado]**
+* Tenía: 410 (+40)
+
 ## Jose Miguel Tirado (@Josemimolon)
 
 * Total Bitpoints: 80/80 (+3)
@@ -649,16 +659,6 @@ notas
 
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Twitter](https://twitter.com/Swarkor/status/1039219172163690497). Falta Github
-
-## Ximo Catala (Ximocat)
-
-* Total Bitpoints: 435 (+80)
-* [Entrega de 4 iconos](https://github.com/FPGAwars/icestudio-block-icons/pull/12): +20 Bitpoints. **Icestudio-block-icons**
-* Total Bitpoints 435 (+60)
-* [Entrega de 4 bloques](https://github.com/FPGAwars/icestudio-blocks/pull/8): +20 Bipoints. **Icestudio-blocks**
-* Total Bitpoints: 435 (+40)
-* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/952), [Twitter](https://twitter.com/ximocatala/status/1039197528984571904) **[Completado]**
-* Tenía: 410 (+40)
 
 ## Luis Alonso (@luisenberlin)
 
