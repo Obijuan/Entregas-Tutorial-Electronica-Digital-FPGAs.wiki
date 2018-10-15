@@ -2,6 +2,7 @@ notas
 
 ## Jose Miguel Tirado (@Josemimolon)
 
+(**PENDIENTE**)
 * Tutorial 7: x/11. **Falta Github**. [Twitter 1](https://twitter.com/Josemimolon/status/1050447537826598913), [Twitter 2](https://twitter.com/Josemimolon/status/1050448182705033216) **Pendiente de asignar puntuación**
 * Total Bitpoints: 51/51
 * Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1038), [Twitter](https://twitter.com/Josemimolon/status/1046499548972150785), [Twitter 2](https://twitter.com/Josemimolon/status/1046507405662724098) **[Completado]**
