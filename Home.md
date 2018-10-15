@@ -1,5 +1,15 @@
 notas
 
+## Jorge Sanz (@jorgesanzs, sanchi)
+
+* Total Bitpoints: 29/31
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1063)
+* Total Bitpoints: 19/21
+* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1056). Falta Ej. Libre. No encuentro entregas en redes sociales
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1029). No encuentro entrega por twitter. **[Completado]** 
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/970), [Twitter](https://twitter.com/jorgesanzs/status/1040167595796779008)  **[Completado]**
+
 ## Roberto del campo (@Robertodcrsj, robertou2)
 
 * Total Bitpoints: 475/475 (+5)
@@ -116,14 +126,6 @@ notas
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/995). No entregado por twitter. **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/846). No entrega por twitter. **[Completado]**
 * Tiene Alhambra II
-
-## Jorge Sanz (@jorgesanzs, sanchi)
-
-* Total Bitpoints: 19/21
-* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1056). Falta Ej. Libre. No encuentro entregas en redes sociales
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1029). No encuentro entrega por twitter. **[Completado]** 
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/970), [Twitter](https://twitter.com/jorgesanzs/status/1040167595796779008)  **[Completado]**
 
 ##  Endimion-0130
 
