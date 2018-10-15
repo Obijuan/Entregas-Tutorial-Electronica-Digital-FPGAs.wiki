@@ -1,5 +1,14 @@
 notas
 
+## Federico Coca (@fgcoca)
+
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1067), [Twitter 1](https://twitter.com/fgcoca/status/1051179070552203268), [Twitter 2](https://twitter.com/fgcoca/status/1051179074050318337), [Twitter 3](https://twitter.com/fgcoca/status/1051179077502214144), [Twitter 4](https://twitter.com/fgcoca/status/1051179081012789254) **[Completado]**
+* Total Bitpoints: 455 (+85)
+* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1000), [Twitter 1](https://twitter.com/fgcoca/status/1042861130044121093), [Twitter 2](https://twitter.com/fgcoca/status/1043200945402859520), [Twitter 3](https://twitter.com/fgcoca/status/1043557366325755904), [Twitter 4](https://twitter.com/fgcoca/status/1043557369488330753) **[Completado]**. El ejercicio libre es muy bueno: +10 Bitpoints! (diseño de un soporte para el spiner)
+* Total Bitpoints: 435 (+75)
+* Tutorial 26: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/898), [Twitter](https://twitter.com/fgcoca/status/1036339342216708102) **[Completado]**
+* Tenía: 410 (+80)
+
 ## Ximo Catala (Ximocat)
 
 * Total Bitpoints: 455 (+150)
@@ -518,14 +527,6 @@ notas
 * Total Bitpoints: 110/110
 * Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/955) **[Completado]**
 * Tenía 94
-
-## Federico Coca (@fgcoca)
-
-* Total Bitpoints: 455 (+85)
-* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1000), [Twitter 1](https://twitter.com/fgcoca/status/1042861130044121093), [Twitter 2](https://twitter.com/fgcoca/status/1043200945402859520), [Twitter 3](https://twitter.com/fgcoca/status/1043557366325755904), [Twitter 4](https://twitter.com/fgcoca/status/1043557369488330753) **[Completado]**. El ejercicio libre es muy bueno: +10 Bitpoints! (diseño de un soporte para el spiner)
-* Total Bitpoints: 435 (+75)
-* Tutorial 26: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/898), [Twitter](https://twitter.com/fgcoca/status/1036339342216708102) **[Completado]**
-* Tenía: 410 (+80)
 
 
 ## Carlos Lloret (Charly127)
