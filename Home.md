@@ -1,5 +1,28 @@
 notas
 
+## Jesús Sorroche (TechImagine3D)
+
+* Total Bitpoints: 140/140
+* Tutorial 12: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1072), [Twitter 1](https://twitter.com/jesussorroche/status/1051904646296559624), [Twitter 2](https://twitter.com/jesussorroche/status/1051905025054789633), [Twitter 3](https://twitter.com/jesussorroche/status/1051905568754081792), [Twitter 4](https://twitter.com/jesussorroche/status/1051906063627378688)
+* Total Bitpoints: 124/124
+* Tutorial 11: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1050), [Twitter 1](https://twitter.com/jesussorroche/status/1046820653926617088), [Twitter 2](https://twitter.com/jesussorroche/status/1046821321898962944), [Twitter 3](https://twitter.com/jesussorroche/status/1046821837261266944), [Twitter 3](https://twitter.com/jesussorroche/status/1046821837261266944), [Twitter 4](https://twitter.com/jesussorroche/status/1046822509029548037)  **[Completado]**
+* Total Bitpoints: 110/110 (+10)
+* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1045), [Twitter 1](https://twitter.com/jesussorroche/status/1046415253435809792), [Twitter 2](https://twitter.com/jesussorroche/status/1046415635192979456), [Twitter 3](https://twitter.com/jesussorroche/status/1046416149922156549), [Twitter 4](https://twitter.com/jesussorroche/status/1046419306660188160), [Twitter 5](https://twitter.com/jesussorroche/status/1046425564255584257), [Twitter 6](https://twitter.com/jesussorroche/status/1046426190502940673). El ejercicio del pinball es brutal! **+7 Bitpoints**! **[Completado]**
+* Total Bitpoints: 94/94 (+3)
+* Tutorial 9: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1020), [Twitter 1](https://twitter.com/jesussorroche/status/1044661663088222208), [Twitter 2](https://twitter.com/jesussorroche/status/1044979700370747394), [Twitter 3](https://twitter.com/jesussorroche/status/1044980047122243585), [Twitter 4](https://twitter.com/jesussorroche/status/1044980453705420801), [Twitter 5](https://twitter.com/jesussorroche/status/1044980941867929602) **[Completado]**
+* Total Bitpoints: 80/80 (+3)
+* [Entrega de franky impreso](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1024): +3 Bitpoints
+* Total Bitpoints: 80/80
+* Tutorial 8: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1020), [Twitter 1](https://twitter.com/jesussorroche/status/1044326537292591104), [Twitter 2](https://twitter.com/jesussorroche/status/1044326994387902464), [Twitter 3](https://twitter.com/jesussorroche/status/1044327429903405056), [Twitter 4](https://twitter.com/jesussorroche/status/1044328013184335872) **[Completado]**
+* Tutorial 7: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/996), [Twitter](https://twitter.com/jesussorroche/status/1042135767659806720), [Twitter 2](https://twitter.com/jesussorroche/status/1042136181385908224),[Github2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1020). Le peta Icestudio en Windowws 10 al insertar el bit 0 y el inversor... **[Completado]**
+* Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/986), [Twitter 1](https://twitter.com/jesussorroche/status/1041411008168902656), [Twitter 2](https://twitter.com/jesussorroche/status/1041411726783201280), [Twitter 3](https://twitter.com/jesussorroche/status/1041412812889882624), [Twitter 4](https://twitter.com/jesussorroche/status/1041421039098621957) **[Completado]**
+* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/978), [Twitter 1](https://twitter.com/jesussorroche/status/1041057223051554817), [Twitter 2](https://twitter.com/jesussorroche/status/1041057919813513216), [Twitter 3](https://twitter.com/jesussorroche/status/1041058392469655552) **[Completado]**
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/978), [Twitter](https://twitter.com/jesussorroche/status/1040638950774398978), [Twitter 2](https://twitter.com/jesussorroche/status/1040639207692222464), [Twitter 3](https://twitter.com/jesussorroche/status/1040639514090332160), [Twitter 4](https://twitter.com/jesussorroche/status/1040639937941581824) **[Completado]**
+* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/977), [Twitter 1](https://twitter.com/jesussorroche/status/1040334885574111232), [Twitter 2](https://twitter.com/jesussorroche/status/1040335776414924800), [Twitter 3](https://twitter.com/jesussorroche/status/1040336155596808192) **[Completado]**
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/971), [Twitter](https://twitter.com/jesussorroche/status/1039975397243449344) **[Completado]**
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/951) **[Completado]**
+* Usa Alhambra II
+
 ## Antonio S (@AvlixA)
 
 * Total Bitpoints: 40/51
@@ -308,27 +331,6 @@ notas
 * Tutorial 2: 6/6. [Ejercicio 1, github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/859), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1006) **[Completado]**
 * Tutorial 1: 4/4. No le veo en redes sociales **[Completado]**
 * Tiene una **Alhambra II**
-
-## Jesús Sorroche (TechImagine3D)
-
-* Total Bitpoints: 124/124
-* Tutorial 11: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1050), [Twitter 1](https://twitter.com/jesussorroche/status/1046820653926617088), [Twitter 2](https://twitter.com/jesussorroche/status/1046821321898962944), [Twitter 3](https://twitter.com/jesussorroche/status/1046821837261266944), [Twitter 3](https://twitter.com/jesussorroche/status/1046821837261266944), [Twitter 4](https://twitter.com/jesussorroche/status/1046822509029548037)  **[Completado]**
-* Total Bitpoints: 110/110 (+10)
-* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1045), [Twitter 1](https://twitter.com/jesussorroche/status/1046415253435809792), [Twitter 2](https://twitter.com/jesussorroche/status/1046415635192979456), [Twitter 3](https://twitter.com/jesussorroche/status/1046416149922156549), [Twitter 4](https://twitter.com/jesussorroche/status/1046419306660188160), [Twitter 5](https://twitter.com/jesussorroche/status/1046425564255584257), [Twitter 6](https://twitter.com/jesussorroche/status/1046426190502940673). El ejercicio del pinball es brutal! **+7 Bitpoints**! **[Completado]**
-* Total Bitpoints: 94/94 (+3)
-* Tutorial 9: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1020), [Twitter 1](https://twitter.com/jesussorroche/status/1044661663088222208), [Twitter 2](https://twitter.com/jesussorroche/status/1044979700370747394), [Twitter 3](https://twitter.com/jesussorroche/status/1044980047122243585), [Twitter 4](https://twitter.com/jesussorroche/status/1044980453705420801), [Twitter 5](https://twitter.com/jesussorroche/status/1044980941867929602) **[Completado]**
-* Total Bitpoints: 80/80 (+3)
-* [Entrega de franky impreso](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1024): +3 Bitpoints
-* Total Bitpoints: 80/80
-* Tutorial 8: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1020), [Twitter 1](https://twitter.com/jesussorroche/status/1044326537292591104), [Twitter 2](https://twitter.com/jesussorroche/status/1044326994387902464), [Twitter 3](https://twitter.com/jesussorroche/status/1044327429903405056), [Twitter 4](https://twitter.com/jesussorroche/status/1044328013184335872) **[Completado]**
-* Tutorial 7: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/996), [Twitter](https://twitter.com/jesussorroche/status/1042135767659806720), [Twitter 2](https://twitter.com/jesussorroche/status/1042136181385908224),[Github2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1020). Le peta Icestudio en Windowws 10 al insertar el bit 0 y el inversor... **[Completado]**
-* Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/986), [Twitter 1](https://twitter.com/jesussorroche/status/1041411008168902656), [Twitter 2](https://twitter.com/jesussorroche/status/1041411726783201280), [Twitter 3](https://twitter.com/jesussorroche/status/1041412812889882624), [Twitter 4](https://twitter.com/jesussorroche/status/1041421039098621957) **[Completado]**
-* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/978), [Twitter 1](https://twitter.com/jesussorroche/status/1041057223051554817), [Twitter 2](https://twitter.com/jesussorroche/status/1041057919813513216), [Twitter 3](https://twitter.com/jesussorroche/status/1041058392469655552) **[Completado]**
-* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/978), [Twitter](https://twitter.com/jesussorroche/status/1040638950774398978), [Twitter 2](https://twitter.com/jesussorroche/status/1040639207692222464), [Twitter 3](https://twitter.com/jesussorroche/status/1040639514090332160), [Twitter 4](https://twitter.com/jesussorroche/status/1040639937941581824) **[Completado]**
-* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/977), [Twitter 1](https://twitter.com/jesussorroche/status/1040334885574111232), [Twitter 2](https://twitter.com/jesussorroche/status/1040335776414924800), [Twitter 3](https://twitter.com/jesussorroche/status/1040336155596808192) **[Completado]**
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/971), [Twitter](https://twitter.com/jesussorroche/status/1039975397243449344) **[Completado]**
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/951) **[Completado]**
-* Usa Alhambra II
 
 ## Joaquín Cubillo (jcubilloarr)
 
