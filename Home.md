@@ -2,7 +2,8 @@ notas
 
 ## Juan Carlos Marín Giraldo
 
-* Tutorial 4: x/10. [G+](https://plus.google.com/u/0/+JuanGonzalezGomez/posts/NQBYxtMXDEE). Lo ha puesto como respuestas al tutorial 28... Falta entrega por github
+* Total Bitpoints: 16/31
+* Tutorial 4: 5/10. [G+](https://plus.google.com/u/0/+JuanGonzalezGomez/posts/NQBYxtMXDEE). Lo ha puesto como respuestas al tutorial 28... Falta entrega por github
 * Total Bitpoints: 11/21
 * Tutorial 3: 8/11. [G+](https://plus.google.com/u/0/+JuanGonzalezGomez/posts/NQBYxtMXDEE). Lo ha puesto como respuestas al tutorial 28... Ha impreso 4 fundas: lo tomo como ejercicio libre. Falta entrega por github
 * Total Bitpoints: 3/10
