@@ -1,5 +1,18 @@
 notas
 
+## Antonio S (@AvlixA)
+
+* Total Bitpoints: 31/40
+* Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/975), [Twitter](https://twitter.com/AvlixA/status/1040297576535404544). Falta Ej. Libre
+* Total Bitpoints: 24/31
+* Tutorial 4: 8/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1071), [Twitter 1](https://twitter.com/AvlixA/status/1051889721545244672), [Twitter 2](https://twitter.com/AvlixA/status/1051890068250656768). Falta Ej. Libre
+* Total Bitpoints: 16/21
+* Tutorial 3: 6/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/907), [Twitter](https://twitter.com/AvlixA/status/1036713153470623745), [Twitter 2](https://twitter.com/AvlixA/status/1036713269455675392). Falta Ej3. Falta ej Libre
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6 Bitpoints. Ejercicio 2 convalidado por envío del tutorial 4: ya sintetiza **[Completado]**
+* Tutorial 1: 4/4. Entregado por github **[Completado]**
+* Tiene Alhambra II
+
 ## Augusto Galilei
 
 * Total Bitpoints: 7/31
@@ -649,16 +662,6 @@ notas
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Google+](https://plus.google.com/+JuanGonzalezGomez/posts/Ek26MwW3jEq?fscid=z13pdtlw0n30c152m23jjz0his3lzzmrz04.1536425340275929). Falta entrega por Github
 
-## Antonio S (@AvlixA)
-
-* Total Bitpoints: 19/40
-* Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/975), [Twitter](https://twitter.com/AvlixA/status/1040297576535404544). Falta Ej. Libre
-* Tutorial 4: No entregado
-* Total Bitpoints: 12/21
-* Tutorial 3: 6/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/907), [Twitter](https://twitter.com/AvlixA/status/1036713153470623745), [Twitter 2](https://twitter.com/AvlixA/status/1036713269455675392). Falta Ej3. Falta ej Libre
-* Total Bitpoints: 6/10
-* Tutorial 2: 2/6 Bitpoints. Entrega por github. Falta Ejercicio 2
-* Tutorial 1: 4/4. Entregado por github **[Completado]**
 
 ## Enrique Domínguez (@endoju)
 
