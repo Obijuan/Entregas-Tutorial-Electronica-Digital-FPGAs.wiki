@@ -1,5 +1,17 @@
 notas
 
+## Augusto Galilei
+
+* Tutorial 5: xx
+* Total Bitpoints: 8/31
+* Tutorial 4: 5/11. [Twitter 1](https://twitter.com/AugustoGalilei/status/1051792293576015872), [Twitter 2](https://twitter.com/AugustoGalilei/status/1051798435320524803), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052331487675203584). Faltan entregas Github. Falta Ej. Libre
+* Tutorial 3: 0/11. **No entregado**
+* Total Bitpoints: 3/10
+* Tutorial 2: 3/6. [Twitter 1](https://twitter.com/AugustoGalilei/status/1051641718884438016), [Twitter 2](https://twitter.com/AugustoGalilei/status/1051641891601768454). Falta Entrega por github
+* Tutorial 1: 0/4. **No entregado**
+* Envía por primera vez (2018-15-oct). Está fuera de plazo, pero hacemos excepción
+* Tiene Alhambra II
+
 ## hlas
 
 * Total Bitpoints: 136/172
@@ -82,17 +94,6 @@ notas
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6 Bitpoints. Ejercicio 2 convalidado por envío del tutorial 4: ya sintetiza **[Completado]**
 * Tutorial 1: 4/4. Entregado por github **[Completado]**
-* Tiene Alhambra II
-
-## Augusto Galilei
-
-* Total Bitpoints: 7/31
-* Tutorial 4: 4/11. [Twitter 1](https://twitter.com/AugustoGalilei/status/1051792293576015872), [Twitter 2](https://twitter.com/AugustoGalilei/status/1051798435320524803). Faltan entregas Github. Falta Ej.2. Falta Ej. Libre
-* Tutorial 3: 0/11. **No entregado**
-* Total Bitpoints: 3/10
-* Tutorial 2: 3/6. [Twitter 1](https://twitter.com/AugustoGalilei/status/1051641718884438016), [Twitter 2](https://twitter.com/AugustoGalilei/status/1051641891601768454). Falta Entrega por github
-* Tutorial 1: 0/4. **No entregado**
-* Envía por primera vez (2018-15-oct). Está fuera de plazo, pero hacemos excepción
 * Tiene Alhambra II
 
 ## Héctor López (@Afuallapis)
