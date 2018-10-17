@@ -1,6 +1,10 @@
 notas
 
+
+
 ## Juan Carlos Marín Giraldo
+
+Pendiente: https://plus.google.com/+JuanGonzalezGomez/posts/NQBYxtMXDEE
 
 * Total Bitpoints: 16/31
 * Tutorial 4: 5/10. [G+](https://plus.google.com/u/0/+JuanGonzalezGomez/posts/NQBYxtMXDEE). Lo ha puesto como respuestas al tutorial 28... Falta entrega por github
