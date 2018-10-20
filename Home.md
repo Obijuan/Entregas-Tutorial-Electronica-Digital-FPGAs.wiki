@@ -1,5 +1,16 @@
 notas
 
+## Viriato (@SrViriato)
+
+* Total Bitpoints: 475 (+125)
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1076), [Twitter 1](https://twitter.com/SrViriato/status/1053004543997485058), [Twitter 2](https://twitter.com/SrViriato/status/1053004738860601344), [Twitter 3](https://twitter.com/SrViriato/status/1053004897753403392), [Twitter 4](https://twitter.com/SrViriato/status/1053005018402566144), [Twitter 5](https://twitter.com/SrViriato/status/1053005163202572288) 
+* Total Bitpoints: 455 (+125)
+* [Entrega de 5 bloques con sus iconos](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1010): +50 Bitpoints **[Completado]**
+* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1010), [Twitter 1](https://twitter.com/SrViriato/status/1043804481861881860), [Twitter 2](https://twitter.com/SrViriato/status/1043806062388731905), [Twitter 3](https://twitter.com/SrViriato/status/1043806225836765184), [Twitter 4](https://twitter.com/SrViriato/status/1043806412231659520), [Twitter 5](https://twitter.com/SrViriato/status/1043806553579622400)
+* Total Bitpoints: 435 (+75)
+* Tutorial 26: 25/25 [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/903), [Twitter](https://twitter.com/SrViriato/status/1036609350536777729), [Twitter Ej1](https://twitter.com/SrViriato/status/1036609592363495424), [Twitter Ej2](https://twitter.com/SrViriato/status/1036609725033525249), [Twitter Ej3](https://twitter.com/SrViriato/status/1036609840607571968) **[Completado]**
+* Tenía: 410 (+70) (T25)
+
 ## hlas
 
 * Total Bitpoints: 141/172
@@ -566,15 +577,6 @@ notas
 * Total Bitpoints: 410 (+13)
 * Aportación de bloques timer: +10. [Github](https://github.com/FPGAwars/icestudio-blocks/pull/6)
 * Tenía: 410 (+3)
-
-## Viriato (@SrViriato)
-
-* Total Bitpoints: 455 (+125)
-* [Entrega de 5 bloques con sus iconos](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1010): +50 Bitpoints **[Completado]**
-* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1010), [Twitter 1](https://twitter.com/SrViriato/status/1043804481861881860), [Twitter 2](https://twitter.com/SrViriato/status/1043806062388731905), [Twitter 3](https://twitter.com/SrViriato/status/1043806225836765184), [Twitter 4](https://twitter.com/SrViriato/status/1043806412231659520), [Twitter 5](https://twitter.com/SrViriato/status/1043806553579622400)
-* Total Bitpoints: 435 (+75)
-* Tutorial 26: 25/25 [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/903), [Twitter](https://twitter.com/SrViriato/status/1036609350536777729), [Twitter Ej1](https://twitter.com/SrViriato/status/1036609592363495424), [Twitter Ej2](https://twitter.com/SrViriato/status/1036609725033525249), [Twitter Ej3](https://twitter.com/SrViriato/status/1036609840607571968) **[Completado]**
-* Tenía: 410 (+70) (T25)
 
 ## Estudio roble
 
