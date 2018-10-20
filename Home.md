@@ -3,7 +3,7 @@ notas
 ## hlas
 
 * Total Bitpoints: 141/172
-* Tutorial 15: 8/23. [Github 1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1073), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1075), [Twitter](https://twitter.com/lastrasm/status/1052148355609055234). Falta Ej3. Falta Ej. Libre
+* Tutorial 15: 8/23. [Github 1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1073), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1075), [Twitter](https://twitter.com/lastrasm/status/1052148355609055234), [Twitter 2](https://twitter.com/lastrasm/status/1052857320164782080). Falta Ej3. Falta Ej. Libre
 * Total Bitpoints: 133/172
 * Tutorial 14: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1051). Falta. Ej. Libre
 * Total Bitpoints: 122/158
