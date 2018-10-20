@@ -2,6 +2,8 @@ notas
 
 ## Augusto Galilei
 
+* Total Bitpoints: 26/80
+* Tutorial 8: 2/18. [Twitter 1](https://twitter.com/AugustoGalilei/status/1052621927305674752)
 * Total Bitpoints: 24/62
 * Tutorial 7: 6/11. [Twitter 1](https://twitter.com/AugustoGalilei/status/1052614291633971205), [Twitter 2](https://twitter.com/AugustoGalilei/status/1052615121049186304), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052620290289741824). Falta Ej. Libre. Falta Github.
 * Total Bitpoints: 18/51 
