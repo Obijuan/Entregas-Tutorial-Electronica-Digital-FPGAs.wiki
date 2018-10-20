@@ -2,8 +2,10 @@ notas
 
 ## Augusto Galilei
 
-* Total Bitpoints: 18/51
-* Tutorial 6: 6/11. [Twitter Ej1](https://twitter.com/AugustoGalilei/status/1052339805097463813), [Twitter Ej2](https://twitter.com/AugustoGalilei/status/1052354253249900545). Falta Ej. Libre. Falta Github
+* Total Bitpoints: 24/62
+* Tutorial 7: 6/11. [Twitter 1](https://twitter.com/AugustoGalilei/status/1052614291633971205), [Twitter 2](https://twitter.com/AugustoGalilei/status/1052615121049186304), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052620290289741824). Falta Ej. Libre. Falta Github.
+* Total Bitpoints: 18/51 
+* Tutorial 6: 6/11. [Twitter Ej1](https://twitter.com/AugustoGalilei/status/1052339805097463813), [Twitter Ej2](https://twitter.com/AugustoGalilei/status/1052354253249900545), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052612453203357696). Falta Ej. Libre. Falta Github
 * Total Bitpoints: 12/40
 * Tutorial 5: 4/9. [Twitter](https://twitter.com/AugustoGalilei/status/1052337419633098753), [Twitter 2](https://twitter.com/AugustoGalilei/status/1052337753948647425), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052337926011416576). Falta Ej. Libre. Falta entrega github
 * Total Bitpoints: 8/31
