@@ -1,5 +1,19 @@
 notas
 
+## Manuel Andújar (Matalobo)
+
+* Total Bitpoints: 471/475
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1082). Ej. Libre convalidado por la edición de los vídeos
+* Total Bitpoints: 451/455
+* Tutorial 27: 20/20.  
+* Total Bitpoints: 431/435. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1052) **[Completado]**
+* Tutorial 26: 20/25. Falta Ejercicio libre (1 punto tomado del crédito)
+* Total Bitpoints: 410 (+1)
+* Tutorial 25: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/945) **[Completado]**
+* Total Bitpoints: 385 (+6)
+* Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/935) **[Completado]**
+* Tenía: 360 (+6)
+
 ## Federico Coca (@fgcoca)
 
 * Total Bitpoints: 475 (+85)
@@ -388,18 +402,6 @@ notas
 * Total Bitpoints: 0/4
 * Tutorial 1: 0/0. **No entregado**. No le encuentro en twitter
 * Usa la **Alhambra II**
-
-## Manuel Andújar (Matalobo)
-
-* Total Bitpoints: 451/455
-* Tutorial 27: 20/20.  
-* Total Bitpoints: 431/435. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1052) **[Completado]**
-* Tutorial 26: 20/25. Falta Ejercicio libre (1 punto tomado del crédito)
-* Total Bitpoints: 410 (+1)
-* Tutorial 25: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/945) **[Completado]**
-* Total Bitpoints: 385 (+6)
-* Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/935) **[Completado]**
-* Tenía: 360 (+6)
 
 ## Joaquín Cubillo (jcubilloarr)
 
