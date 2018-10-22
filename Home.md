@@ -1,5 +1,16 @@
 notas
 
+## Andrés (@Avarez_)
+
+* Total Bitpoints: 475 (+13)
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1079), [Twitter](https://twitter.com/avarez_/status/1053563553783910400), [Twitter](https://twitter.com/avarez_/status/1053564124175708161), [Twitter 3](https://twitter.com/avarez_/status/1053564533992767490), [Twitter 4](https://twitter.com/avarez_/status/1053565421838876677) **[Completado]**
+* Total Bitpoints: 455 (+13)
+* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1013), [Twitter 1](https://twitter.com/avarez_/status/1043936273436676098), [Twitter 2](https://twitter.com/avarez_/status/1043936913122631682), [Twitter 3](https://twitter.com/avarez_/status/1043937449913798656), [Twitter 4](https://twitter.com/avarez_/status/1043938164874903554), [Twitter 5](https://twitter.com/avarez_/status/1043938356357451776) **[Completado]**
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/931), [Twitter 1](https://twitter.com/avarez_/status/1038108328738598912), [Twitter 2](https://twitter.com/avarez_/status/1038108671224500224), [Twitter 3](https://twitter.com/avarez_/status/1038108984434196481), [Twitter 4](https://twitter.com/avarez_/status/1038106925899153410), [Twitter 5](https://twitter.com/avarez_/status/1038107209757024256), [Twitter 6](https://twitter.com/avarez_/status/1038107907982802944) **[Completado]**
+* Total Bitpoints: 410 (+13)
+* Aportación de bloques timer: +10. [Github](https://github.com/FPGAwars/icestudio-blocks/pull/6)
+* Tenía: 410 (+3)
+
 ## Daroch
 
 (*Pendiente*) El tutorial 9 está pendiente porque no ha enviado vídeos
@@ -577,15 +588,6 @@ notas
 
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1021). Entra fuera de plazo... 
-
-## Andrés (@Avarez_)
-
-* Total Bitpoints: 455 (+13)
-* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1013), [Twitter 1](https://twitter.com/avarez_/status/1043936273436676098), [Twitter 2](https://twitter.com/avarez_/status/1043936913122631682), [Twitter 3](https://twitter.com/avarez_/status/1043937449913798656), [Twitter 4](https://twitter.com/avarez_/status/1043938164874903554), [Twitter 5](https://twitter.com/avarez_/status/1043938356357451776) **[Completado]**
-* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/931), [Twitter 1](https://twitter.com/avarez_/status/1038108328738598912), [Twitter 2](https://twitter.com/avarez_/status/1038108671224500224), [Twitter 3](https://twitter.com/avarez_/status/1038108984434196481), [Twitter 4](https://twitter.com/avarez_/status/1038106925899153410), [Twitter 5](https://twitter.com/avarez_/status/1038107209757024256), [Twitter 6](https://twitter.com/avarez_/status/1038107907982802944) **[Completado]**
-* Total Bitpoints: 410 (+13)
-* Aportación de bloques timer: +10. [Github](https://github.com/FPGAwars/icestudio-blocks/pull/6)
-* Tenía: 410 (+3)
 
 ## Estudio roble
 
