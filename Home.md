@@ -2,6 +2,9 @@ notas
 
 ## Josep Montoliu (Klarojms)
 
+* Total Bitpoints: 475 (+85)
+* [Entrega de icono](https://github.com/FPGAwars/icestudio-block-icons/pull/16): +5 Bitpoints
+* [Entrega de componente](https://github.com/FPGAwars/icestudio-blocks/pull/13): +10 Bitpoints
 * Total Bitpoints: 475 (+70)
 * Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1085)
 * Total Bitpoints: 455 (+70) 
