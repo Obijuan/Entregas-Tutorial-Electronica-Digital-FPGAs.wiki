@@ -2,7 +2,7 @@ notas
 
 ## Manuel Andújar (Matalobo)
 
-* Total Bitpoints: 471/475
+* Total Bitpoints: 475/475 (Había errata de copy paste anterior)
 * Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1082). Ej. Libre convalidado por la edición de los vídeos
 * Total Bitpoints: 451/455
 * Tutorial 27: 20/20.  
