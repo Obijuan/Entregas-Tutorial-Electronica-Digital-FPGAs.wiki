@@ -1,5 +1,14 @@
 notas
 
+## Enrique Domínguez (@endoju)
+* Total Bitpoints: 24/31
+* Tutorial 4: 5/10. [Twitter 1](https://twitter.com/endoju/status/1053579444051460096), [Twitter 2](https://twitter.com/endoju/status/1053579610850557952). Falta entregas por Github. Falta Ej. Libre
+* Total Bitpoints: 19/21
+* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/967),[Twitter Ej1,2,3](https://twitter.com/endoju/status/1038903325952016386). Falta ejercicio Libre
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/967), [Twitter](https://twitter.com/endoju/status/1038343330621534209) **[Completado]**
+* Tutorial 1: 4/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/924) **[Completado]**
+
 ## Antonio S (@AvlixA)
 
 * Total Bitpoints: 58/80
@@ -701,13 +710,6 @@ notas
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/855), [Twitter 1.1](https://twitter.com/jr_nv/status/1027283586381242368), [Twitter 1.2-1](https://twitter.com/jr_nv/status/1027284026573447168),  [Twitter 1.2-2](https://twitter.com/jr_nv/status/1027284300675379201). **[Completado]**
 * Usa Alhambra II
 
-## Enrique Domínguez (@endoju)
-
-* Total Bitpoints: 19/21
-* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/967),[Twitter Ej1,2,3](https://twitter.com/endoju/status/1038903325952016386). Falta ejercicio Libre
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/967), [Twitter](https://twitter.com/endoju/status/1038343330621534209) **[Completado]**
-* Tutorial 1: 4/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/924) **[Completado]**
 
 ## Francisco Jose Martinez Marcos (FJMM0)
 
