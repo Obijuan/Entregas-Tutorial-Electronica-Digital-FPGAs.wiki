@@ -2,6 +2,8 @@ notas
 
 ## Augusto Galilei
 
+* Total Bitpoints: 39/110
+* Tutorial 10: 4/16. [Twitter](https://twitter.com/AugustoGalilei/status/1053810868021092352). Falta Ej2. Falta Ej3. Falta Ej. Libre. Falta entregas github
 * Total Bitpoints: 34/94
 * Tutorial 9: 5/14. [Twitter 1](https://twitter.com/AugustoGalilei/status/1053736536699781122), [Twitter 2](https://twitter.com/AugustoGalilei/status/1053783674876055552), [Twitter 3](https://twitter.com/AugustoGalilei/status/1053787497656971264). Falta vídeo del Ej2 (ha enviado el mismo que el Ej1). Falta entrega github. Falta Ej. Libre
 * Total Bitpoints: 29/80
