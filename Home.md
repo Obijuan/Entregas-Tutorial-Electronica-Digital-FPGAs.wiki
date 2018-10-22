@@ -2,6 +2,8 @@ notas
 
 ## Andrés (@Avarez_)
 
+* Total Bitpoints: 475 (+23)
+* [Entrega de bloque](https://github.com/FPGAwars/icestudio-blocks/pull/12) +10 bitpoints
 * Total Bitpoints: 475 (+13)
 * Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1079), [Twitter](https://twitter.com/avarez_/status/1053563553783910400), [Twitter](https://twitter.com/avarez_/status/1053564124175708161), [Twitter 3](https://twitter.com/avarez_/status/1053564533992767490), [Twitter 4](https://twitter.com/avarez_/status/1053565421838876677) **[Completado]**
 * Total Bitpoints: 455 (+13)
