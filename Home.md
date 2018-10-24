@@ -1,5 +1,14 @@
 notas
 
+## Enrique Domínguez (@endoju)
+* Total Bitpoints: 27/31
+* Tutorial 4: 8/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1090, )[Twitter 1](https://twitter.com/endoju/status/1053579444051460096), [Twitter 2](https://twitter.com/endoju/status/1053579610850557952). Falta Ej. Libre
+* Total Bitpoints: 19/21
+* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/967),[Twitter Ej1,2,3](https://twitter.com/endoju/status/1038903325952016386). Falta ejercicio Libre
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/967), [Twitter](https://twitter.com/endoju/status/1038343330621534209) **[Completado]**
+* Tutorial 1: 4/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/924) **[Completado]**
+
 ## Santiago Ventura (@pinto_santisan, Makerventura)
 
 * Total Bitpoints: 114/124
@@ -196,15 +205,6 @@ notas
 * Total Bitpoints: 435 (+75)
 * Tutorial 26: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/898), [Twitter](https://twitter.com/fgcoca/status/1036339342216708102) **[Completado]**
 * Tenía: 410 (+80)
-
-## Enrique Domínguez (@endoju)
-* Total Bitpoints: 24/31
-* Tutorial 4: 5/10. [Twitter 1](https://twitter.com/endoju/status/1053579444051460096), [Twitter 2](https://twitter.com/endoju/status/1053579610850557952). Falta entregas por Github. Falta Ej. Libre
-* Total Bitpoints: 19/21
-* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/967),[Twitter Ej1,2,3](https://twitter.com/endoju/status/1038903325952016386). Falta ejercicio Libre
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/967), [Twitter](https://twitter.com/endoju/status/1038343330621534209) **[Completado]**
-* Tutorial 1: 4/4. [Twitter](https://twitter.com/endoju/status/1037431425576914944), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/924) **[Completado]**
 
 ## Antonio S (@AvlixA)
 
