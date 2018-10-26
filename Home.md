@@ -1,5 +1,12 @@
 notas
 
+## Antonio Lago (@AntonioLagoD)
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Twitter 1](https://twitter.com/AntonioLagoD/status/1055505843628711936), [Twitter 2](https://twitter.com/AntonioLagoD/status/1055505965880086533) **[Completado]**
+* Primera entrega: 26-oct-2018: Entrega fuera de plazo... pero se le admite
+* Tiene Alhambra II
+
 ## Gut-mart 
 
 * Total Bitpoints: 435 (+405)
