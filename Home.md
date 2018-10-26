@@ -1,7 +1,15 @@
 notas
 
-## Augusto Galilei
+## Antonio Lago (@AntonioLagoD)
 
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Twitter](https://twitter.com/AntonioLagoD/status/1055775770877067266) **[Completado]**
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Twitter 1](https://twitter.com/AntonioLagoD/status/1055505843628711936), [Twitter 2](https://twitter.com/AntonioLagoD/status/1055505965880086533) **[Completado]**
+* Primera entrega: 26-oct-2018: Entrega fuera de plazo... pero se le admite
+* Tiene Alhambra II
+
+## Augusto Galilei
 * Total Bitpoints: 45/110
 * Tutorial 10: 4/16. [Twitter](https://twitter.com/AugustoGalilei/status/1053810868021092352). Falta Ej2. Falta Ej3. Falta Ej. Libre. Falta entregas github
 * Total Bitpoints: 40/94
@@ -21,14 +29,6 @@ notas
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/commit/3e2199db3c3964179e0d5437444ef764fa1c66a0), [Twitter 1](https://twitter.com/AugustoGalilei/status/1051641718884438016), [Twitter 2](https://twitter.com/AugustoGalilei/status/1051641891601768454) **Completado** (entrega extraña en github. No me queda claro cómo lo ha hecho...)
 * Tutorial 1: 2/4. [Twitter](https://twitter.com/AugustoGalilei/status/1055509924585897985. )Falta entrega por github
 * Envía por primera vez (2018-15-oct). Está fuera de plazo, pero hacemos excepción
-* Tiene Alhambra II
-
-
-## Antonio Lago (@AntonioLagoD)
-
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Twitter 1](https://twitter.com/AntonioLagoD/status/1055505843628711936), [Twitter 2](https://twitter.com/AntonioLagoD/status/1055505965880086533) **[Completado]**
-* Primera entrega: 26-oct-2018: Entrega fuera de plazo... pero se le admite
 * Tiene Alhambra II
 
 ## Gut-mart 
