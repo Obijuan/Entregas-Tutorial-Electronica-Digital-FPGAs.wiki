@@ -2,13 +2,14 @@ notas
 
 ## Carlos Lloret (Charly127)
 
-* Total Bitpoints: 5/10
-* Tutorial 2: 1/6. [G+](https://plus.google.com/+CarlosLloretPrats/posts/KEJ1SeAESee). Falta github. Falta Ej2
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1092), [G+](https://plus.google.com/+CarlosLloretPrats/posts/KEJ1SeAESee) **[Completado]**
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/993), [G+](https://plus.google.com/+CarlosLloretPrats/posts/4Pcx6nGWJUA), [G+ 2](https://plus.google.com/+CarlosLloretPrats/posts/DtmJtNAFfhD) **[Completado]**
 * Tutorial 1: Entrega fallida por [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/989)
 * [Perfil G+](https://plus.google.com/+CarlosLloretPrats)
 * Envío de correo solicitando acceso (el Lunes-17-Sep-2018). Concecido. Apuntado como observador con 0 Bitpoints
+* Usa Alhambra II
 
 ## Augusto Galilei
 
