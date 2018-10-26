@@ -3,7 +3,7 @@ notas
 ## Carlos Lloret (Charly127)
 
 * Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1092), [G+](https://plus.google.com/+CarlosLloretPrats/posts/KEJ1SeAESee) **[Completado]**
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1092), [G+ 1](https://plus.google.com/+CarlosLloretPrats/posts/KEJ1SeAESee), [G+ 2](https://plus.google.com/+CarlosLloretPrats/posts/Uk2aGNakzhX), [G+ 3](https://plus.google.com/+CarlosLloretPrats/posts/MWjE4PGowgT) **[Completado]**
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/993), [G+](https://plus.google.com/+CarlosLloretPrats/posts/4Pcx6nGWJUA), [G+ 2](https://plus.google.com/+CarlosLloretPrats/posts/DtmJtNAFfhD) **[Completado]**
 * Tutorial 1: Entrega fallida por [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/989)
