@@ -19,7 +19,7 @@ notas
 * Tutorial 3: 0/11. **No entregado**
 * Total Bitpoints: 8/10
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/commit/3e2199db3c3964179e0d5437444ef764fa1c66a0), [Twitter 1](https://twitter.com/AugustoGalilei/status/1051641718884438016), [Twitter 2](https://twitter.com/AugustoGalilei/status/1051641891601768454) **Completado** (entrega extraña en github. No me queda claro cómo lo ha hecho...)
-* Tutorial 1: 2/4. Falta entrega por github
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/AugustoGalilei/status/1055509924585897985. )Falta entrega por github
 * Envía por primera vez (2018-15-oct). Está fuera de plazo, pero hacemos excepción
 * Tiene Alhambra II
 
