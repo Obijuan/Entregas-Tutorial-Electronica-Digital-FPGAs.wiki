@@ -5,9 +5,6 @@ notas
 
 ## Eduardo Álvarez (@Eduardo42, ceciliorubes)
 
-(Pendiente de evaluar tutorial 11: Faltan los vídeos)  
-(Avisador por tuiter el 29/Oct)
-
 * Total Bitpoints: 102/124
 * Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1099), [Twitter 1](https://twitter.com/Eduardo42462446/status/1055930870782156802), [Twitter 2](https://twitter.com/Eduardo42462446/status/1055931310563360768), [Twitter 3](https://twitter.com/Eduardo42462446/status/1055932234023297024), [Twitter 4](https://twitter.com/Eduardo42462446/status/1056958001125486592, [Twitter 5](https://twitter.com/Eduardo42462446/status/1056958460544344064). [Twitter 6](https://twitter.com/Eduardo42462446/status/1056958460544344064), [Twitter 7](https://twitter.com/Eduardo42462446/status/1056958655562739715),  Falta Ej. Libre
 * Total Bitpoints: 91/110
