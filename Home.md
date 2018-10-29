@@ -1,5 +1,16 @@
 notas
 
+## Antonio Lago (@AntonioLagoD)
+
+* Total Bitpoints: 16/21
+* Tutorial 3: 6/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Twitter 1](https://twitter.com/AntonioLagoD/status/1055786006677504000), [Twitter 2](https://twitter.com/AntonioLagoD/status/1055787981532024832). Falta Ej.3. Falta Ejercicio libre
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Twitter](https://twitter.com/AntonioLagoD/status/1055775770877067266) **[Completado]**
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Twitter 1](https://twitter.com/AntonioLagoD/status/1055505843628711936), [Twitter 2](https://twitter.com/AntonioLagoD/status/1055505965880086533) **[Completado]**
+* Primera entrega: 26-oct-2018: Entrega fuera de plazo... pero se le admite
+
+
 ## Augusto Galilei
 * Total Bitpoints: 49/110
 * Tutorial 10: 6/16. [Twitter](https://twitter.com/AugustoGalilei/status/1053810868021092352), [Twitter 2](https://twitter.com/AugustoGalilei/status/1055575282919333900).  Falta Ej3. Falta Ej. Libre. Falta entregas github
@@ -77,16 +88,6 @@ notas
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1002), [Ejercicio 1](https://twitter.com/Eduardo42462446/status/1033824530777747458), [Ej 2](https://twitter.com/Eduardo42462446/status/1043167301586087937), [Twitter](https://twitter.com/Eduardo42462446/status/1043167301586087937) **[Completado]**
 * Tutorial 1: 4/4: [Entrega Twitter](https://twitter.com/Eduardo42462446/status/1032331719456768000) **[Completado]**
 * Usa **Alhambra II**
-
-## Antonio Lago (@AntonioLagoD)
-
-* Total Bitpoints: 16/21
-* Tutorial 3: 6/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Twitter 1](https://twitter.com/AntonioLagoD/status/1055786006677504000), [Twitter 2](https://twitter.com/AntonioLagoD/status/1055787981532024832). Falta Ej.3. Falta Ejercicio libre
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Twitter](https://twitter.com/AntonioLagoD/status/1055775770877067266) **[Completado]**
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Twitter 1](https://twitter.com/AntonioLagoD/status/1055505843628711936), [Twitter 2](https://twitter.com/AntonioLagoD/status/1055505965880086533) **[Completado]**
-* Primera entrega: 26-oct-2018: Entrega fuera de plazo... pero se le admite
 
 ## Gut-mart 
 
