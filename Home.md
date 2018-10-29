@@ -2,6 +2,8 @@ notas
 
 ## Antonio Lago (@AntonioLagoD)
 
+* Total Bitpoints: 51/51
+* Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1097), [Twitter 1](https://twitter.com/AntonioLagoD/status/1056639914471837702), [Twitter 2](https://twitter.com/AntonioLagoD/status/1056640055891124225), [Twitter 3](https://twitter.com/AntonioLagoD/status/1056640274565382146), [Twitter 4](https://twitter.com/AntonioLagoD/status/1056649868226240513), [Twitter 5](https://twitter.com/AntonioLagoD/status/1056649872013750273), [Twitter 6](https://twitter.com/AntonioLagoD/status/1056649874551332864), [twitter 7](https://twitter.com/AntonioLagoD/status/1056649878439374850), [Twitter 8](https://twitter.com/AntonioLagoD/status/1056649883770372098) **[Completado]**
 * Total Bitpoints: 40/40
 * Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1097), [Twitter 1](https://twitter.com/AntonioLagoD/status/1056244222028845058), [Twitter 2](https://twitter.com/AntonioLagoD/status/1056244224511877121), [Twitter 3](https://twitter.com/AntonioLagoD/status/1056244227695411200), [Twitter 4](https://twitter.com/AntonioLagoD/status/1056244227695411200), [Twitter 5](https://twitter.com/AntonioLagoD/status/1056244229607952386) **[Completado]**
 * Total Bitpoints: 31/31
