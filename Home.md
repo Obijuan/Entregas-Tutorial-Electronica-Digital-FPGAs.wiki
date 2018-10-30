@@ -2,6 +2,18 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Carlos Lloret (Charly127)
+
+* Tutorial 3: x/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1103)
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1092), [G+ 1](https://plus.google.com/+CarlosLloretPrats/posts/KEJ1SeAESee), [G+ 2](https://plus.google.com/+CarlosLloretPrats/posts/Uk2aGNakzhX), [G+ 3](https://plus.google.com/+CarlosLloretPrats/posts/MWjE4PGowgT) **[Completado]**
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/993), [G+](https://plus.google.com/+CarlosLloretPrats/posts/4Pcx6nGWJUA), [G+ 2](https://plus.google.com/+CarlosLloretPrats/posts/DtmJtNAFfhD) **[Completado]**
+* Tutorial 1: Entrega fallida por [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/989)
+* [Perfil G+](https://plus.google.com/+CarlosLloretPrats)
+* Envío de correo solicitando acceso (el Lunes-17-Sep-2018). Concecido. Apuntado como observador con 0 Bitpoints
+* Usa Alhambra II
+
 ## llmll (@FACOMJ)
 
 * Total Bitpoints: 295/385
@@ -247,17 +259,6 @@ notas
 * Total Bitpoints: 320/320
 * Tutorial 21: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/899), [Twitter](https://twitter.com/gut_mart/status/1036351373187723269), [Twitter, Ej3](https://twitter.com/gut_mart/status/1036351647243546625), [Twitter, Ej2](https://twitter.com/gut_mart/status/1036352153424748544) **[Completado]**
 * Tenia: 300/300 (T20)
-
-## Carlos Lloret (Charly127)
-
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1092), [G+ 1](https://plus.google.com/+CarlosLloretPrats/posts/KEJ1SeAESee), [G+ 2](https://plus.google.com/+CarlosLloretPrats/posts/Uk2aGNakzhX), [G+ 3](https://plus.google.com/+CarlosLloretPrats/posts/MWjE4PGowgT) **[Completado]**
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/993), [G+](https://plus.google.com/+CarlosLloretPrats/posts/4Pcx6nGWJUA), [G+ 2](https://plus.google.com/+CarlosLloretPrats/posts/DtmJtNAFfhD) **[Completado]**
-* Tutorial 1: Entrega fallida por [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/989)
-* [Perfil G+](https://plus.google.com/+CarlosLloretPrats)
-* Envío de correo solicitando acceso (el Lunes-17-Sep-2018). Concecido. Apuntado como observador con 0 Bitpoints
-* Usa Alhambra II
 
 ## Enrique Domínguez (@endoju)
 * Total Bitpoints: 27/31
