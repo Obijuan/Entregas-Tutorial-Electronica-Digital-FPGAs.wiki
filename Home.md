@@ -2,6 +2,13 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Luis Alonso (@luisenberlin)
+
+* Total Bitpoints: 8/10
+* Tutorial 2: 4/6. [Github Ej.1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/944), [Ej-1](https://twitter.com/luisenberlin/status/1038747743840358400), [Twitter 2](https://twitter.com/luisenberlin/status/1056968252952322049). Falta Entrega github Ej2 (2)
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/936), [Twitter](https://twitter.com/luisenberlin/status/1038149841958912000) **[Completado]**
+
 ##  Manu (@mrcatacroquer)
 
 * Total Bitpoints: 5/10
@@ -793,13 +800,6 @@ notas
 
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Twitter](https://twitter.com/Swarkor/status/1039219172163690497). Falta Github
-
-## Luis Alonso (@luisenberlin)
-
-* Total Bitpoints: 6/10
-* Tutorial 2: 2/6. [Github Ej.1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/944), [Ej-1](https://twitter.com/luisenberlin/status/1038747743840358400). Falta Ej2 (2) + Entrega github Ej2 (2)
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/936), [Twitter](https://twitter.com/luisenberlin/status/1038149841958912000) **[Completado]**
 
 ##  SoJu3 (@N10_SoJu3)
 
