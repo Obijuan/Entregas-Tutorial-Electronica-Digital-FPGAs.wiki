@@ -4,7 +4,8 @@ notas
 
 ## Carlos Lloret (Charly127)
 
-* Tutorial 3: x/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1103)
+* Total Bitpoints: 16/21
+* Tutorial 3: 6/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1103), [G+ 1](https://plus.google.com/+CarlosLloretPrats/posts/2UN4EKczYdx), [G+ 2](https://plus.google.com/+CarlosLloretPrats/posts/ZF3CDNFpvv6), [G+ 3](https://plus.google.com/+CarlosLloretPrats/posts/22EWhohXFcK). Falta Ej3. Falta Ej. Libre
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1092), [G+ 1](https://plus.google.com/+CarlosLloretPrats/posts/KEJ1SeAESee), [G+ 2](https://plus.google.com/+CarlosLloretPrats/posts/Uk2aGNakzhX), [G+ 3](https://plus.google.com/+CarlosLloretPrats/posts/MWjE4PGowgT) **[Completado]**
 * Total Bitpoints: 4/4
