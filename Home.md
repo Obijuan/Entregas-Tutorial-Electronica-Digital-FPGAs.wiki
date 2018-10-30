@@ -3,6 +3,42 @@ notas
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
 
+## Fernando Brea (@fernando_brea)
+
+* Total Bitpoints: 260/260 (+25)
+* Tutorial 18: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1102), [Twitter 1](https://twitter.com/fernando_brea/status/1056246269457375239). Ejercicios muy buenos: +5 Bitponts! 
+* Total Bitpoints: 240/240 (+20)
+* Tutorial 17: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1095), [Twitter 1](https://twitter.com/fernando_brea/status/1055544225453039616) Ejercicios muy buenos: +5 Bitponts! 
+* Total Bitpoints: 220/220 (+15) 
+* Tutoril 16: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1084), [Twitter 1](https://twitter.com/fernando_brea/status/1053712194364416000). Ejercicios muy buenos: +5 Bitponts! **[Completado]**
+* Total Bitpoints: 195/195 (+10)
+* Tutorial 15: 23/23. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1064), [Twitter](https://twitter.com/fernando_brea/status/1051047320165470208). Ejercicios muy buenos: +4 Bitpoints!  **[Completado]**
+* Total Bitpoints: 172/172 (+6)
+* Tutorial 14: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1060), [Twitter](https://twitter.com/fernando_brea/status/1048906264011571200). **[Completado]**
+* Total Bitpoints: 158/158 (+6)
+* Tutorial 13: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1060), [Twitter 1](https://twitter.com/fernando_brea/status/1048647012936306688). Ej Libre. Edición del vídeo. Ejercicios muy bueno. **+3** Bitpoints! **[Completado]**
+* Total Bitpoints: 140/140 (+3)
+* Tutorial 12: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1047), [Twitter 1](https://twitter.com/fernando_brea/status/1046473101574320129) Ej Libre: Edición del vídeo **[Completado]**
+* Total Bitpoints: 124/124 (+3)
+* Tutorial 11: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1009), [Twitter 1](https://twitter.com/fernando_brea/status/1043767619566874624). Ej Libre: Edición del vídeo **[Completado]**
+* Total Bitpoints: 110/110 (+3)
+* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/990), [Twitter](https://twitter.com/fernando_brea/status/1041753138301153280), [Youtube](https://www.youtube.com/watch?v=joDgJntuCw4) **[Completado]** (+3 Bitpoints por la edición del vídeo). ¡Los ejercicios están muy bien! :-)
+* Tutorial 9: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/972), [Twitter](https://twitter.com/fernando_brea/status/1040269903285166080) **[Completado]** +2 bitpoints por la edición del vídeo
+* Total Bitpoints: 78/80
+* Tutorial 8: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/948), [Twitter](https://twitter.com/fernando_brea/status/1038860332326940673), [Vídeo](https://www.youtube.com/watch?v=ohp0dEOztYw)  **[Completado]** +2 Bitpoints adicionales por la edición del vídeo
+* Total Bitpoints: 60/62
+* Tutorial 7: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/923), [Twitter 1](https://twitter.com/fernando_brea/status/1037772988039475200), [Twitter 2](https://twitter.com/fernando_brea/status/1037772998017802240), [Twitter 3](https://twitter.com/fernando_brea/status/1037773607378800640), [Twiter 4](https://twitter.com/fernando_brea/status/1037773617659092992), [Twiter 5](https://twitter.com/fernando_brea/status/1037773826413809666), [Twitter 6](https://twitter.com/fernando_brea/status/1037773834408140801), [Twitter 7](https://twitter.com/fernando_brea/status/1037774071545704448), [Twitter 8](https://twitter.com/fernando_brea/status/1037774082274721792) **[Completado]**
+* Total Bitpoints: 49/51
+* Tutorial 6: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/923), [Twitter 1](https://twitter.com/fernando_brea/status/1037772175200137217), [Twitter 2](https://twitter.com/fernando_brea/status/1037772184792510464), [Twitter 3](https://twitter.com/fernando_brea/status/1037772440850575360), [Twitter 4](https://twitter.com/fernando_brea/status/1037772449146982401), [Twitter 5](https://twitter.com/fernando_brea/status/1037772712612118529), [Twitter 6](https://twitter.com/fernando_brea/status/1037772720388403200). Falta Ejercicio libre
+* Total Bitpoints: 40/40
+* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/913), [Twitter](https://twitter.com/fernando_brea/status/1037034897561595904) **[Completado]**
+* Total Bitpoints: 31/31 (+2) 
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/913), [Twitter](https://twitter.com/fernando_brea/status/1037034669609570305), [Twitter](https://twitter.com/fernando_brea/status/1037035354317090816) **[Completado]**
+* Tutorial 3: 11/11 Bitpoints. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/891), [Entrega twitter](https://twitter.com/fernando_brea/status/1035858019282812929), [Entrega twitter: Soporte Alhambra II](https://twitter.com/fernando_brea/status/1035858289047871488) **[Completado]**
+* Tutorial 2: 6/6. [Entrega Twitter](https://twitter.com/fernando_brea/status/1034513304058822656), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/880) **[Completado]**
+* Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/fernando_brea/status/1034040225981505536). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/867) **[Completado]**
+* Usa Alhambra II
+
 ## Antonio S (@AvlixA)
 
 * Total Bitpoints: 67/94
@@ -170,40 +206,6 @@ notas
 * Tutorial 1: 2/4. [Twitter](https://twitter.com/AugustoGalilei/status/1055509924585897985. )Falta entrega por github
 * Envía por primera vez (2018-15-oct). Está fuera de plazo, pero hacemos excepción
 * Tiene Alhambra II
-
-## Fernando Brea (@fernando_brea)
-
-* Total Bitpoints: 240/240 (+20)
-* Tutorial 17: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1095), [Twitter 1](https://twitter.com/fernando_brea/status/1055544225453039616) Ejercicios muy buenos: +5 Bitponts! 
-* Total Bitpoints: 220/220 (+15) 
-* Tutoril 16: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1084), [Twitter 1](https://twitter.com/fernando_brea/status/1053712194364416000). Ejercicios muy buenos: +5 Bitponts! **[Completado]**
-* Total Bitpoints: 195/195 (+10)
-* Tutorial 15: 23/23. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1064), [Twitter](https://twitter.com/fernando_brea/status/1051047320165470208). Ejercicios muy buenos: +4 Bitpoints!  **[Completado]**
-* Total Bitpoints: 172/172 (+6)
-* Tutorial 14: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1060), [Twitter](https://twitter.com/fernando_brea/status/1048906264011571200). **[Completado]**
-* Total Bitpoints: 158/158 (+6)
-* Tutorial 13: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1060), [Twitter 1](https://twitter.com/fernando_brea/status/1048647012936306688). Ej Libre. Edición del vídeo. Ejercicios muy bueno. **+3** Bitpoints! **[Completado]**
-* Total Bitpoints: 140/140 (+3)
-* Tutorial 12: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1047), [Twitter 1](https://twitter.com/fernando_brea/status/1046473101574320129) Ej Libre: Edición del vídeo **[Completado]**
-* Total Bitpoints: 124/124 (+3)
-* Tutorial 11: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1009), [Twitter 1](https://twitter.com/fernando_brea/status/1043767619566874624). Ej Libre: Edición del vídeo **[Completado]**
-* Total Bitpoints: 110/110 (+3)
-* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/990), [Twitter](https://twitter.com/fernando_brea/status/1041753138301153280), [Youtube](https://www.youtube.com/watch?v=joDgJntuCw4) **[Completado]** (+3 Bitpoints por la edición del vídeo). ¡Los ejercicios están muy bien! :-)
-* Tutorial 9: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/972), [Twitter](https://twitter.com/fernando_brea/status/1040269903285166080) **[Completado]** +2 bitpoints por la edición del vídeo
-* Total Bitpoints: 78/80
-* Tutorial 8: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/948), [Twitter](https://twitter.com/fernando_brea/status/1038860332326940673), [Vídeo](https://www.youtube.com/watch?v=ohp0dEOztYw)  **[Completado]** +2 Bitpoints adicionales por la edición del vídeo
-* Total Bitpoints: 60/62
-* Tutorial 7: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/923), [Twitter 1](https://twitter.com/fernando_brea/status/1037772988039475200), [Twitter 2](https://twitter.com/fernando_brea/status/1037772998017802240), [Twitter 3](https://twitter.com/fernando_brea/status/1037773607378800640), [Twiter 4](https://twitter.com/fernando_brea/status/1037773617659092992), [Twiter 5](https://twitter.com/fernando_brea/status/1037773826413809666), [Twitter 6](https://twitter.com/fernando_brea/status/1037773834408140801), [Twitter 7](https://twitter.com/fernando_brea/status/1037774071545704448), [Twitter 8](https://twitter.com/fernando_brea/status/1037774082274721792) **[Completado]**
-* Total Bitpoints: 49/51
-* Tutorial 6: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/923), [Twitter 1](https://twitter.com/fernando_brea/status/1037772175200137217), [Twitter 2](https://twitter.com/fernando_brea/status/1037772184792510464), [Twitter 3](https://twitter.com/fernando_brea/status/1037772440850575360), [Twitter 4](https://twitter.com/fernando_brea/status/1037772449146982401), [Twitter 5](https://twitter.com/fernando_brea/status/1037772712612118529), [Twitter 6](https://twitter.com/fernando_brea/status/1037772720388403200). Falta Ejercicio libre
-* Total Bitpoints: 40/40
-* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/913), [Twitter](https://twitter.com/fernando_brea/status/1037034897561595904) **[Completado]**
-* Total Bitpoints: 31/31 (+2) 
-* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/913), [Twitter](https://twitter.com/fernando_brea/status/1037034669609570305), [Twitter](https://twitter.com/fernando_brea/status/1037035354317090816) **[Completado]**
-* Tutorial 3: 11/11 Bitpoints. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/891), [Entrega twitter](https://twitter.com/fernando_brea/status/1035858019282812929), [Entrega twitter: Soporte Alhambra II](https://twitter.com/fernando_brea/status/1035858289047871488) **[Completado]**
-* Tutorial 2: 6/6. [Entrega Twitter](https://twitter.com/fernando_brea/status/1034513304058822656), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/880) **[Completado]**
-* Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/fernando_brea/status/1034040225981505536). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/867) **[Completado]**
-* Usa Alhambra II
 
 ## Gut-mart 
 
