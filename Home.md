@@ -2,6 +2,14 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+##  Manu (@mrcatacroquer)
+
+* Total Bitpoints: 5/10
+* Tutorial 2: 3/6. [Twitter](https://twitter.com/mrcatacroquer/status/1056617875576885250). Falta github.
+* Total Bitpoits: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/mrcatacroquer/status/1041815742482710528). Falta github
+* [Pidió permiso para acceder en la academia en la lista de Clonewars](https://groups.google.com/d/msg/fpga-wars-explorando-el-lado-libre/Nw-qtrgU0KA/hgCeXRAVCQAJ)
+
 ## Augusto Galilei
 
 * Total Bitpoints: 60/124
@@ -694,12 +702,6 @@ notas
 
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/997), [Twitter](https://twitter.com/ivan_eguiguren/status/1040532166399205376) **[Completado]**
-
-##  Manu (@mrcatacroquer)
-
-* Total Bitpoits: 2/4
-* Tutorial 1: 2/4. [Twitter](https://twitter.com/mrcatacroquer/status/1041815742482710528). Falta github
-* [Pidió permiso para acceder en la academia en la lista de Clonewars](https://groups.google.com/d/msg/fpga-wars-explorando-el-lado-libre/Nw-qtrgU0KA/hgCeXRAVCQAJ)
 
 ## David Arenillas (@darenillas)
 
