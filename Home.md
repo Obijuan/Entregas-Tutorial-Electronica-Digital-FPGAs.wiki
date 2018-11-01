@@ -4,8 +4,8 @@ notas
 
 ## Antonio Lago (@AntonioLagoD)
 
-* Total Bitpoints: 
-* Tutorial 8: x/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1106), [Twitter 1](https://twitter.com/AntonioLagoD/status/1057569810060660737), [Twitter 2](https://twitter.com/AntonioLagoD/status/1057569892784836608), [Twitter 3](https://twitter.com/AntonioLagoD/status/1057570061102317568), [Twitter 3](https://twitter.com/AntonioLagoD/status/1057570137950314496), [Twitter 4](https://twitter.com/AntonioLagoD/status/1057570297937838080), [Twitter 5](https://twitter.com/AntonioLagoD/status/1057570385737211906), [Twitter 6](https://twitter.com/AntonioLagoD/status/1057570474102849536)
+* Total Bitpoints: 80/80
+* Tutorial 8: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1106), [Twitter 1](https://twitter.com/AntonioLagoD/status/1057569810060660737), [Twitter 2](https://twitter.com/AntonioLagoD/status/1057569892784836608), [Twitter 3](https://twitter.com/AntonioLagoD/status/1057570061102317568), [Twitter 3](https://twitter.com/AntonioLagoD/status/1057570137950314496), [Twitter 4](https://twitter.com/AntonioLagoD/status/1057570297937838080), [Twitter 5](https://twitter.com/AntonioLagoD/status/1057570385737211906), [Twitter 6](https://twitter.com/AntonioLagoD/status/1057570474102849536) **[Completado]**
 * Total Bitpoints: 62/62
 * Tutorial 7: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1097), [Twitter 1](https://twitter.com/AntonioLagoD/status/1056649865999118336), [Twitter 2](https://twitter.com/AntonioLagoD/status/1056649868226240513), [Twitter 3](https://twitter.com/AntonioLagoD/status/1056649872013750273), [Twitter 4](https://twitter.com/AntonioLagoD/status/1056649874551332864), [Twitter 5](https://twitter.com/AntonioLagoD/status/1056649878439374850), [Twitter 6](https://twitter.com/AntonioLagoD/status/1056649881455153152), [Twitter 7](https://twitter.com/AntonioLagoD/status/1056649883770372098) **[Completado]**
 * Total Bitpoints: 51/51
