@@ -2,6 +2,15 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Jose Zancada Gonzalez (jzancada)
+
+* Total Bitpoints: 11/21
+* Tutorial 3: 6/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1022). Falta Ejerccio 3. El ejercicio libre no lo he entendido... hace preguntas (¿?)
+* Total Bitpoints: 5/10
+* Tutorial 2: 1/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1008). Falta github. Falta Ej2
+* Total bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1008). No encuentro en redes sociales
+
 ## Gut-mart 
 * Total Bitpoints: 455 (+415)
 * Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1111), [Twitter 1](https://twitter.com/gut_mart/status/1057968022655262720), [Twitter 2](https://twitter.com/gut_mart/status/1057968417628655616), [Twitter 3](https://twitter.com/gut_mart/status/1057968819585597440), [Twitter 4](https://twitter.com/gut_mart/status/1057970399634436096), [Twitter 5](https://twitter.com/gut_mart/status/1057973674135957504) **[Completado]** El ej. libre es muy bueno. **+10 bitpoints!**
@@ -680,15 +689,6 @@ notas
 * Tutorial 21: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036329195784364032) **[Completado]**
 * Tutorial 20: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/896), [Entrega twitter](https://twitter.com/Keithpmt/status/1036139232115343360) **[Completado]**
 * Tenía 280/280 (T19)
-
-## Jose Zancada Gonzalez (jzancada)
-
-* Total Bitpoints: 11/21
-* Tutorial 3: 6/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1022). Falta Ejerccio 3. El ejercicio libre no lo he entendido... hace preguntas (¿?)
-* Total Bitpoints: 5/10
-* Tutorial 2: 1/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1008). Falta github. Falta Ej2
-* Total bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1008). No encuentro en redes sociales
 
 ## Javier Adrián Liu Manzanilla (javiliu)
 
