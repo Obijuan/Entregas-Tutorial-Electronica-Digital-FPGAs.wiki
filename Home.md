@@ -4,6 +4,8 @@ notas
 
 ## Jose Zancada Gonzalez (jzancada)
 
+(Pendiente. Evaluando pull-request: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1109))
+
 * Total Bitpoints: 11/21
 * Tutorial 3: 6/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1022). Falta Ejerccio 3. El ejercicio libre no lo he entendido... hace preguntas (¿?)
 * Total Bitpoints: 5/10
