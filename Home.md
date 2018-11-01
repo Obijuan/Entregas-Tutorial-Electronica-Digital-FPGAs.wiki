@@ -2,6 +2,16 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Luis Alonso (@luisenberlin)
+
+* Total Bitpoints: 16/21
+* Tutorial 3: 6/11. [Twitter](https://twitter.com/luisenberlin/status/1056971797143400449). Faltan entregas github. Falta Ej. Libre.
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github Ej.1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/944), [Ej-1](https://twitter.com/luisenberlin/status/1038747743840358400), [Twitter 2](https://twitter.com/luisenberlin/status/1056968252952322049). Falta Entrega github Ej2 (2)
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/936), [Twitter](https://twitter.com/luisenberlin/status/1038149841958912000) **[Completado]**
+* Tiene Alhambra II
+
 ## Carlos Lloret (Charly127)
 
 * Total Bitpoints: 16/21
@@ -64,15 +74,6 @@ notas
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6 Bitpoints. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/888). [Entrega twitter](https://twitter.com/FACOMJ/status/1035174422083194881) **[Completado]**
 * Tutorial 1: 4/4. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/888).[Entrega twitter](https://twitter.com/FACOMJ/status/1034394349285638145) **[Completado]**
-
-## Luis Alonso (@luisenberlin)
-
-* Total Bitpoints: 14/21
-* Tutorial 3: 6/11. [Twitter](https://twitter.com/luisenberlin/status/1056971797143400449). Faltan entregas github. Falta Ej. Libre.
-* Total Bitpoints: 8/10
-* Tutorial 2: 4/6. [Github Ej.1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/944), [Ej-1](https://twitter.com/luisenberlin/status/1038747743840358400), [Twitter 2](https://twitter.com/luisenberlin/status/1056968252952322049). Falta Entrega github Ej2 (2)
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/936), [Twitter](https://twitter.com/luisenberlin/status/1038149841958912000) **[Completado]**
 
 ##  Manu (@mrcatacroquer)
 
