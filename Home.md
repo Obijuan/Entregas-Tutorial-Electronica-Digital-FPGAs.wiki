@@ -2,9 +2,21 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
-## Augusto Galilei
+## Antonio Lago (@AntonioLagoD)
 
-(PENDIENTE: https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110)
+* Tutorial 9: x/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1112), [Twitter 1]()
+* Total Bitpoints: 80/80
+* Tutorial 8: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1106), [Twitter 1](https://twitter.com/AntonioLagoD/status/1057569810060660737), [Twitter 2](https://twitter.com/AntonioLagoD/status/1057569892784836608), [Twitter 3](https://twitter.com/AntonioLagoD/status/1057570061102317568), [Twitter 3](https://twitter.com/AntonioLagoD/status/1057570137950314496), [Twitter 4](https://twitter.com/AntonioLagoD/status/1057570297937838080), [Twitter 5](https://twitter.com/AntonioLagoD/status/1057570385737211906), [Twitter 6](https://twitter.com/AntonioLagoD/status/1057570474102849536) **[Completado]**
+* Tutorial 7: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1097), [Twitter 1](https://twitter.com/AntonioLagoD/status/1056649865999118336), [Twitter 2](https://twitter.com/AntonioLagoD/status/1056649868226240513), [Twitter 3](https://twitter.com/AntonioLagoD/status/1056649872013750273), [Twitter 4](https://twitter.com/AntonioLagoD/status/1056649874551332864), [Twitter 5](https://twitter.com/AntonioLagoD/status/1056649878439374850), [Twitter 6](https://twitter.com/AntonioLagoD/status/1056649881455153152), [Twitter 7](https://twitter.com/AntonioLagoD/status/1056649883770372098) **[Completado]**
+* Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1097), [Twitter 1](https://twitter.com/AntonioLagoD/status/1056639914471837702), [Twitter 2](https://twitter.com/AntonioLagoD/status/1056640055891124225), [Twitter 3](https://twitter.com/AntonioLagoD/status/1056640274565382146), [Twitter 4](https://twitter.com/AntonioLagoD/status/1056649868226240513), [Twitter 5](https://twitter.com/AntonioLagoD/status/1056649872013750273), [Twitter 6](https://twitter.com/AntonioLagoD/status/1056649874551332864), [twitter 7](https://twitter.com/AntonioLagoD/status/1056649878439374850), [Twitter 8](https://twitter.com/AntonioLagoD/status/1056649883770372098) **[Completado]**
+* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1097), [Twitter 1](https://twitter.com/AntonioLagoD/status/1056244222028845058), [Twitter 2](https://twitter.com/AntonioLagoD/status/1056244224511877121), [Twitter 3](https://twitter.com/AntonioLagoD/status/1056244227695411200), [Twitter 4](https://twitter.com/AntonioLagoD/status/1056244227695411200), [Twitter 5](https://twitter.com/AntonioLagoD/status/1056244229607952386) **[Completado]**
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1097), [Twitter 1](https://twitter.com/AntonioLagoD/status/1056158409098256385), [Twitter 2](https://twitter.com/AntonioLagoD/status/1056158413787488256) **[Completado]**
+* Tutorial 3: 11/11. [Github 1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1097), [Twitter 1](https://twitter.com/AntonioLagoD/status/1055786006677504000), [Twitter 2](https://twitter.com/AntonioLagoD/status/1055787981532024832), [Twitter 3](https://twitter.com/AntonioLagoD/status/1055787981532024832), [Twitter 4](https://twitter.com/AntonioLagoD/status/1055841450829795328) **[Completado]**
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Twitter](https://twitter.com/AntonioLagoD/status/1055775770877067266) **[Completado]**
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Twitter 1](https://twitter.com/AntonioLagoD/status/1055505843628711936), [Twitter 2](https://twitter.com/AntonioLagoD/status/1055505965880086533) **[Completado]**
+* Primera entrega: 26-oct-2018: Entrega fuera de plazo... pero se le admite
+
+## Augusto Galilei
 
 * Total Bitpoints: 81/124
 * Tutorial 11: 8/14. [Twitter 1](https://twitter.com/AugustoGalilei/status/1056505849601028096), [Twitter 2](https://twitter.com/AugustoGalilei/status/1056506132926226433), [Twitter 3](https://twitter.com/AugustoGalilei/status/1056506338753294336). Falta Ej. Libre. Falta entrega Github
@@ -94,19 +106,6 @@ notas
 * Tutorial 2: 6/6 Bitpoints. Ejercicio 2 convalidado por envío del tutorial 4: ya sintetiza **[Completado]**
 * Tutorial 1: 4/4. Entregado por github **[Completado]**
 * Tiene Alhambra II
-
-## Antonio Lago (@AntonioLagoD)
-
-* Total Bitpoints: 80/80
-* Tutorial 8: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1106), [Twitter 1](https://twitter.com/AntonioLagoD/status/1057569810060660737), [Twitter 2](https://twitter.com/AntonioLagoD/status/1057569892784836608), [Twitter 3](https://twitter.com/AntonioLagoD/status/1057570061102317568), [Twitter 3](https://twitter.com/AntonioLagoD/status/1057570137950314496), [Twitter 4](https://twitter.com/AntonioLagoD/status/1057570297937838080), [Twitter 5](https://twitter.com/AntonioLagoD/status/1057570385737211906), [Twitter 6](https://twitter.com/AntonioLagoD/status/1057570474102849536) **[Completado]**
-* Tutorial 7: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1097), [Twitter 1](https://twitter.com/AntonioLagoD/status/1056649865999118336), [Twitter 2](https://twitter.com/AntonioLagoD/status/1056649868226240513), [Twitter 3](https://twitter.com/AntonioLagoD/status/1056649872013750273), [Twitter 4](https://twitter.com/AntonioLagoD/status/1056649874551332864), [Twitter 5](https://twitter.com/AntonioLagoD/status/1056649878439374850), [Twitter 6](https://twitter.com/AntonioLagoD/status/1056649881455153152), [Twitter 7](https://twitter.com/AntonioLagoD/status/1056649883770372098) **[Completado]**
-* Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1097), [Twitter 1](https://twitter.com/AntonioLagoD/status/1056639914471837702), [Twitter 2](https://twitter.com/AntonioLagoD/status/1056640055891124225), [Twitter 3](https://twitter.com/AntonioLagoD/status/1056640274565382146), [Twitter 4](https://twitter.com/AntonioLagoD/status/1056649868226240513), [Twitter 5](https://twitter.com/AntonioLagoD/status/1056649872013750273), [Twitter 6](https://twitter.com/AntonioLagoD/status/1056649874551332864), [twitter 7](https://twitter.com/AntonioLagoD/status/1056649878439374850), [Twitter 8](https://twitter.com/AntonioLagoD/status/1056649883770372098) **[Completado]**
-* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1097), [Twitter 1](https://twitter.com/AntonioLagoD/status/1056244222028845058), [Twitter 2](https://twitter.com/AntonioLagoD/status/1056244224511877121), [Twitter 3](https://twitter.com/AntonioLagoD/status/1056244227695411200), [Twitter 4](https://twitter.com/AntonioLagoD/status/1056244227695411200), [Twitter 5](https://twitter.com/AntonioLagoD/status/1056244229607952386) **[Completado]**
-* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1097), [Twitter 1](https://twitter.com/AntonioLagoD/status/1056158409098256385), [Twitter 2](https://twitter.com/AntonioLagoD/status/1056158413787488256) **[Completado]**
-* Tutorial 3: 11/11. [Github 1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1097), [Twitter 1](https://twitter.com/AntonioLagoD/status/1055786006677504000), [Twitter 2](https://twitter.com/AntonioLagoD/status/1055787981532024832), [Twitter 3](https://twitter.com/AntonioLagoD/status/1055787981532024832), [Twitter 4](https://twitter.com/AntonioLagoD/status/1055841450829795328) **[Completado]**
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Twitter](https://twitter.com/AntonioLagoD/status/1055775770877067266) **[Completado]**
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Twitter 1](https://twitter.com/AntonioLagoD/status/1055505843628711936), [Twitter 2](https://twitter.com/AntonioLagoD/status/1055505965880086533) **[Completado]**
-* Primera entrega: 26-oct-2018: Entrega fuera de plazo... pero se le admite
 
 ## Luis Alonso (@luisenberlin)
 
