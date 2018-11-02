@@ -6,7 +6,6 @@ notas
 
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/991), [Twitter](https://twitter.com/darenillas/status/1041770581618774017) **[Completado]**
-* Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/954), [Twitter](https://twitter.com/darenillas/status/1038053300812369920) **[Completado]**
 * Tiene Alhambra-II
 
