@@ -12,6 +12,7 @@ notas
 * Tutorial 2: 1/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1008). Falta github. Falta Ej2
 * Total bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1008). No encuentro en redes sociales
+* Usa Alhambra-II
 
 ## Gut-mart 
 * Total Bitpoints: 455 (+415)
