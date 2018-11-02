@@ -6,16 +6,16 @@ notas
 
 (PENDIENTE: https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110)
 
-* Total Bitpoints: 70/124
+* Total Bitpoints: 73/124
 * Tutorial 11: 8/14. [Twitter 1](https://twitter.com/AugustoGalilei/status/1056505849601028096), [Twitter 2](https://twitter.com/AugustoGalilei/status/1056506132926226433), [Twitter 3](https://twitter.com/AugustoGalilei/status/1056506338753294336). Falta Ej. Libre
-* Total Bitpoints: 62/110
+* Total Bitpoints: 65/110
 * Tutorial 10: 10/16. [Twitter](https://twitter.com/AugustoGalilei/status/1053810868021092352), [Twitter 2](https://twitter.com/AugustoGalilei/status/1055575282919333900), [Twitter 3](https://twitter.com/AugustoGalilei/status/1056505647980785664). Falta Ej. Libre. Falta entregas github
-* Total Bitpoints: 52/94
+* Total Bitpoints: 55/94
 * Tutorial 9: 6/14. [Twitter 1](https://twitter.com/AugustoGalilei/status/1053736536699781122), [Twitter 2](https://twitter.com/AugustoGalilei/status/1053783674876055552), [Twitter 3](https://twitter.com/AugustoGalilei/status/1053787497656971264), [Twitter 4](https://twitter.com/AugustoGalilei/status/1054525797892059136). Falta entrega github. Falta Ej. Libre
-* Total Bitpoints: 46/80
+* Total Bitpoints: 49/80
 * Tutorial 8: 5/18. [Twitter 1](https://twitter.com/AugustoGalilei/status/1052621927305674752), [Twitter 2](https://twitter.com/AugustoGalilei/status/1053723905880416258). Falta Ej.3. Falta ej. Libre
-* Total Bitpoints: 41/62
-* Tutorial 7: 6/11. [Twitter 1](https://twitter.com/AugustoGalilei/status/1052614291633971205), [Twitter 2](https://twitter.com/AugustoGalilei/status/1052615121049186304), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052620290289741824). Falta Ej. Libre. Falta Github.
+* Total Bitpoints: 44/62
+* Tutorial 7: 9/11. [Twitter 1](https://twitter.com/AugustoGalilei/status/1052614291633971205), [Twitter 2](https://twitter.com/AugustoGalilei/status/1052615121049186304), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052620290289741824). Falta Ej. Libre. Falta Github.
 * Total Bitpoints: 35/51 
 * Tutorial 6: 9/11. [Twitter Ej1](https://twitter.com/AugustoGalilei/status/1052339805097463813), [Twitter Ej2](https://twitter.com/AugustoGalilei/status/1052354253249900545), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052612453203357696). Falta Ej. Libre. Falta Github
 * Total Bitpoints: 26/40
