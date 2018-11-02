@@ -4,6 +4,8 @@ notas
 
 ## Jose Zancada Gonzalez (jzancada)
 
+* Total Bitpoints: 44/62
+* Tutorial 7: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1109)a. Falta Ej. Libre
 * Total Bitpoints: 35/51 
 * Tutorial 6: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1109)a. Falta Ej. Libre
 * Total Bitpoints: 26/40
