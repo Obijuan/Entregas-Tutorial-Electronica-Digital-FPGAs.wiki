@@ -2,6 +2,24 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Josep Montoliu (Klarojms)
+
+* Total Bitpoints: 495 (+80)
+* Tutorial 29: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1117). Tomados 5 Bitpoints del crédito, por el ejercicio libre
+* Total Bitpoints: 475 (+85)
+* [Entrega de icono](https://github.com/FPGAwars/icestudio-block-icons/pull/16): +5 Bitpoints
+* [Entrega de componente](https://github.com/FPGAwars/icestudio-blocks/pull/13): +10 Bitpoints
+* Total Bitpoints: 475 (+70)
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1085) **[Completado]**
+* Total Bitpoints: 455 (+70) 
+* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1036) **[Completado]**
+* [Entrega de icono de bloque](https://github.com/FPGAwars/icestudio-block-icons/pull/11). **Icestudio-block-icons**. +5 Bitpoints
+* Total Bitpoints: 435 (+65)
+* [Entrega de bloque](https://github.com/FPGAwars/icestudio-blocks/pull/7). **Icestudio-blocks**. +5 Bitpoints
+* Total Bitpoints: 435 (+60)
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/917) **[Completado]**. Ejercicio libre muy bueno: +7 Bitpoints
+* Tenía: 410 (+53)
+
 ## David Arenillas (@darenillas)
 
 * Total Bitpoints: 21/21
@@ -375,22 +393,6 @@ notas
 * Tutorial 2: 1/6. [G+](https://plus.google.com/u/0/photos/photo/105911752790638040983/6600308302985320210?icm=true&iso=false&ftu=false). Falta entrega por github. Falta Ej2. No se como ha enviado esa foto... no puedo poner comentarios ni decirle la puntuación...
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Google+](https://plus.google.com/+JuanGonzalezGomez/posts/Ek26MwW3jEq?fscid=z13pdtlw0n30c152m23jjz0his3lzzmrz04.1536425340275929). Falta entrega por Github
-
-## Josep Montoliu (Klarojms)
-
-* Total Bitpoints: 475 (+85)
-* [Entrega de icono](https://github.com/FPGAwars/icestudio-block-icons/pull/16): +5 Bitpoints
-* [Entrega de componente](https://github.com/FPGAwars/icestudio-blocks/pull/13): +10 Bitpoints
-* Total Bitpoints: 475 (+70)
-* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1085)
-* Total Bitpoints: 455 (+70) 
-* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1036) **[Completado]**
-* [Entrega de icono de bloque](https://github.com/FPGAwars/icestudio-block-icons/pull/11). **Icestudio-block-icons**. +5 Bitpoints
-* Total Bitpoints: 435 (+65)
-* [Entrega de bloque](https://github.com/FPGAwars/icestudio-blocks/pull/7). **Icestudio-blocks**. +5 Bitpoints
-* Total Bitpoints: 435 (+60)
-* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/917) **[Completado]**. Ejercicio libre muy bueno: +7 Bitpoints
-* Tenía: 410 (+53)
 
 
 ## Manuel Andújar (Matalobo)
