@@ -2,6 +2,32 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Augusto Galilei
+
+* Total Bitpoints: 81/124
+* Tutorial 11: 8/14. [Twitter 1](https://twitter.com/AugustoGalilei/status/1056505849601028096), [Twitter 2](https://twitter.com/AugustoGalilei/status/1056506132926226433), [Twitter 3](https://twitter.com/AugustoGalilei/status/1056506338753294336). Falta Ej. Libre. Falta entrega Github
+* Total Bitpoints: 73/110
+* Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110),[Twitter](https://twitter.com/AugustoGalilei/status/1053810868021092352), [Twitter 2](https://twitter.com/AugustoGalilei/status/1055575282919333900), [Twitter 3](https://twitter.com/AugustoGalilei/status/1056505647980785664). Falta Ej. Libre
+* Total Bitpoints: 60/94
+* Tutorial 9: 9/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110),[Twitter 1](https://twitter.com/AugustoGalilei/status/1053736536699781122), [Twitter 2](https://twitter.com/AugustoGalilei/status/1053783674876055552), [Twitter 3](https://twitter.com/AugustoGalilei/status/1053787497656971264), [Twitter 4](https://twitter.com/AugustoGalilei/status/1054525797892059136). Falta Ej. Libre
+* Total Bitpoints: 51/80
+* Tutorial 8: 7/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110),[Twitter 1](https://twitter.com/AugustoGalilei/status/1052621927305674752), [Twitter 2](https://twitter.com/AugustoGalilei/status/1053723905880416258). Falta Ej.3. Falta ej. Libre
+* Total Bitpoints: 44/62
+* Tutorial 7: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110),[Twitter 1](https://twitter.com/AugustoGalilei/status/1052614291633971205), [Twitter 2](https://twitter.com/AugustoGalilei/status/1052615121049186304), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052620290289741824). Falta Ej. Libre.
+* Total Bitpoints: 35/51 
+* Tutorial 6: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110),[Twitter Ej1](https://twitter.com/AugustoGalilei/status/1052339805097463813), [Twitter Ej2](https://twitter.com/AugustoGalilei/status/1052354253249900545), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052612453203357696). Falta Ej. Libre. 
+* Total Bitpoints: 26/40
+* Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110),[Twitter](https://twitter.com/AugustoGalilei/status/1052337419633098753), [Twitter 2](https://twitter.com/AugustoGalilei/status/1052337753948647425), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052337926011416576). Falta Ej. Libre.
+* Total Bitpoints: 19/31
+* Tutorial 4: 8/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110), [Twitter 1](https://twitter.com/AugustoGalilei/status/1051792293576015872), [Twitter 2](https://twitter.com/AugustoGalilei/status/1051798435320524803), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052331487675203584). Falta Ej. Libre
+* Total Bitpoins: 11/21
+* Tutorial 3: 3/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110), [Twitter](https://twitter.com/AugustoGalilei/status/1055565856984449024). Flata Ej1. Falta Ej3. Falta Ej. libre
+* Total Bitpoints: 8/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/commit/3e2199db3c3964179e0d5437444ef764fa1c66a0), [Twitter 1](https://twitter.com/AugustoGalilei/status/1051641718884438016), [Twitter 2](https://twitter.com/AugustoGalilei/status/1051641891601768454) **Completado** (entrega extraña en github. No me queda claro cómo lo ha hecho...)
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/AugustoGalilei/status/1055509924585897985. ). Falta entrega por github
+* Envía por primera vez (2018-15-oct). Está fuera de plazo, pero hacemos excepción
+* Tiene Alhambra II
+
 ## Eduardo Álvarez (@Eduardo42, ceciliorubes)
 
 * Total Bitpoints: 118/140
@@ -101,32 +127,6 @@ notas
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Twitter](https://twitter.com/AntonioLagoD/status/1055775770877067266) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1094), [Twitter 1](https://twitter.com/AntonioLagoD/status/1055505843628711936), [Twitter 2](https://twitter.com/AntonioLagoD/status/1055505965880086533) **[Completado]**
 * Primera entrega: 26-oct-2018: Entrega fuera de plazo... pero se le admite
-
-## Augusto Galilei
-
-* Total Bitpoints: 81/124
-* Tutorial 11: 8/14. [Twitter 1](https://twitter.com/AugustoGalilei/status/1056505849601028096), [Twitter 2](https://twitter.com/AugustoGalilei/status/1056506132926226433), [Twitter 3](https://twitter.com/AugustoGalilei/status/1056506338753294336). Falta Ej. Libre. Falta entrega Github
-* Total Bitpoints: 73/110
-* Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110),[Twitter](https://twitter.com/AugustoGalilei/status/1053810868021092352), [Twitter 2](https://twitter.com/AugustoGalilei/status/1055575282919333900), [Twitter 3](https://twitter.com/AugustoGalilei/status/1056505647980785664). Falta Ej. Libre
-* Total Bitpoints: 60/94
-* Tutorial 9: 9/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110),[Twitter 1](https://twitter.com/AugustoGalilei/status/1053736536699781122), [Twitter 2](https://twitter.com/AugustoGalilei/status/1053783674876055552), [Twitter 3](https://twitter.com/AugustoGalilei/status/1053787497656971264), [Twitter 4](https://twitter.com/AugustoGalilei/status/1054525797892059136). Falta Ej. Libre
-* Total Bitpoints: 51/80
-* Tutorial 8: 7/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110),[Twitter 1](https://twitter.com/AugustoGalilei/status/1052621927305674752), [Twitter 2](https://twitter.com/AugustoGalilei/status/1053723905880416258). Falta Ej.3. Falta ej. Libre
-* Total Bitpoints: 44/62
-* Tutorial 7: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110),[Twitter 1](https://twitter.com/AugustoGalilei/status/1052614291633971205), [Twitter 2](https://twitter.com/AugustoGalilei/status/1052615121049186304), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052620290289741824). Falta Ej. Libre.
-* Total Bitpoints: 35/51 
-* Tutorial 6: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110),[Twitter Ej1](https://twitter.com/AugustoGalilei/status/1052339805097463813), [Twitter Ej2](https://twitter.com/AugustoGalilei/status/1052354253249900545), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052612453203357696). Falta Ej. Libre. 
-* Total Bitpoints: 26/40
-* Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110),[Twitter](https://twitter.com/AugustoGalilei/status/1052337419633098753), [Twitter 2](https://twitter.com/AugustoGalilei/status/1052337753948647425), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052337926011416576). Falta Ej. Libre.
-* Total Bitpoints: 19/31
-* Tutorial 4: 8/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110), [Twitter 1](https://twitter.com/AugustoGalilei/status/1051792293576015872), [Twitter 2](https://twitter.com/AugustoGalilei/status/1051798435320524803), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052331487675203584). Falta Ej. Libre
-* Total Bitpoins: 11/21
-* Tutorial 3: 3/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110), [Twitter](https://twitter.com/AugustoGalilei/status/1055565856984449024). Flata Ej1. Falta Ej3. Falta Ej. libre
-* Total Bitpoints: 8/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/commit/3e2199db3c3964179e0d5437444ef764fa1c66a0), [Twitter 1](https://twitter.com/AugustoGalilei/status/1051641718884438016), [Twitter 2](https://twitter.com/AugustoGalilei/status/1051641891601768454) **Completado** (entrega extraña en github. No me queda claro cómo lo ha hecho...)
-* Tutorial 1: 2/4. [Twitter](https://twitter.com/AugustoGalilei/status/1055509924585897985. ). Falta entrega por github
-* Envía por primera vez (2018-15-oct). Está fuera de plazo, pero hacemos excepción
-* Tiene Alhambra II
 
 ## Jose Zancada Gonzalez (jzancada)
 
