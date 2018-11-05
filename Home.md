@@ -5,7 +5,7 @@ notas
 ## Talud08 (@javivicen)
 
 * Total Bitpoints: 455/455 (+30)
-* Tutorial 27: x/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1119), [twitter](https://twitter.com/javivicen/status/1059060592424693760), [Twitter 2](https://twitter.com/javivicen/status/1059060597587935233), [Twitter 3](https://twitter.com/javivicen/status/1059060600716869633), [Twitter 4](https://twitter.com/javivicen/status/1059060606479859713), [Twitter 5](https://twitter.com/javivicen/status/1059060611626254336) **[Completado]**
+* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1119), [twitter](https://twitter.com/javivicen/status/1059060592424693760), [Twitter 2](https://twitter.com/javivicen/status/1059060597587935233), [Twitter 3](https://twitter.com/javivicen/status/1059060600716869633), [Twitter 4](https://twitter.com/javivicen/status/1059060606479859713), [Twitter 5](https://twitter.com/javivicen/status/1059060611626254336) **[Completado]**
 * Total Bitpoints: 435 (+30)
 * Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1065), [Twitter 1](https://twitter.com/javivicen/status/1050794771365679105), [Twitter 2](https://twitter.com/javivicen/status/1051117959178047488), [Twitter 3](https://twitter.com/javivicen/status/1051117961971425280), [Twitter 4](https://twitter.com/javivicen/status/1051117970334908416), [Twitter 5](https://twitter.com/javivicen/status/1051117973509992449), [Twitter 6](https://twitter.com/javivicen/status/1051117976244707329) **[Completado]**
 * Total Bipoints: 410 (+30)
