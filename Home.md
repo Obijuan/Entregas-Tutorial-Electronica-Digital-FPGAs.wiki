@@ -2,6 +2,20 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Talud08 (@javivicen)
+
+* Total Bitpoints: 455/455 (+30)
+* Tutorial 27: x/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1119), [twitter](https://twitter.com/javivicen/status/1059060592424693760), [Twitter 2](https://twitter.com/javivicen/status/1059060597587935233), [Twitter 3](https://twitter.com/javivicen/status/1059060600716869633), [Twitter 4](https://twitter.com/javivicen/status/1059060606479859713), [Twitter 5](https://twitter.com/javivicen/status/1059060611626254336) **[Completado]**
+* Total Bitpoints: 435 (+30)
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1065), [Twitter 1](https://twitter.com/javivicen/status/1050794771365679105), [Twitter 2](https://twitter.com/javivicen/status/1051117959178047488), [Twitter 3](https://twitter.com/javivicen/status/1051117961971425280), [Twitter 4](https://twitter.com/javivicen/status/1051117970334908416), [Twitter 5](https://twitter.com/javivicen/status/1051117973509992449), [Twitter 6](https://twitter.com/javivicen/status/1051117976244707329) **[Completado]**
+* Total Bipoints: 410 (+30)
+* Tutorial 25: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1042), [Twitter 1](https://twitter.com/javivicen/status/1046273614121750529), [Twitter 2](https://twitter.com/javivicen/status/1046273616311128064), [Twitter 3](https://twitter.com/javivicen/status/1046273618739646464), [Twitter 4](https://twitter.com/javivicen/status/1046273621239500805), [Twitter 5](https://twitter.com/javivicen/status/1046273623915409409), [Twitter 6](https://twitter.com/javivicen/status/1046273630336897024) **[Completado]**
+* Total Bitpoints: 385 (+30)
+* [Entrega de 3 iconos](https://github.com/FPGAwars/icestudio-block-icons/pull/13): +15 Bitpoints
+* Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/968), [Twitter 1](https://twitter.com/javivicen/status/1040125811033030657), [Twitter 2](https://twitter.com/javivicen/status/1040125816720556032), [Twitter 3](https://twitter.com/javivicen/status/1040125818922577920), [Twitter 4](https://twitter.com/javivicen/status/1040125821279784965), [twitter 5](https://twitter.com/javivicen/status/1040125823641112576), [Twitter 6](https://twitter.com/javivicen/status/1040125826010886144) **[Completado]**
+* Tutorial 23: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/973), [Entrega twitter](https://twitter.com/javivicen/status/1035931786793164801), [Ejercicio 4](https://twitter.com/javivicen/status/1035931793155928064) **[Completado]**
+* Tenía: 340 (+15) por la entrega del tutorial 22 
+
 ## Josep Montoliu (Klarojms)
 
 * Total Bitpoints: 495 (+80)
@@ -533,18 +547,6 @@ notas
 * Total Bitpoints: 435 (+40)
 * Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/952), [Twitter](https://twitter.com/ximocatala/status/1039197528984571904) **[Completado]**
 * Tenía: 410 (+40)
-
-## Talud08 (@javivicen)
-
-* Total Bitpoints: 435 (+30)
-* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1065), [Twitter 1](https://twitter.com/javivicen/status/1050794771365679105), [Twitter 2](https://twitter.com/javivicen/status/1051117959178047488), [Twitter 3](https://twitter.com/javivicen/status/1051117961971425280), [Twitter 4](https://twitter.com/javivicen/status/1051117970334908416), [Twitter 5](https://twitter.com/javivicen/status/1051117973509992449), [Twitter 6](https://twitter.com/javivicen/status/1051117976244707329) **[Completado]**
-* Total Bipoints: 410 (+30)
-* Tutorial 25: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1042), [Twitter 1](https://twitter.com/javivicen/status/1046273614121750529), [Twitter 2](https://twitter.com/javivicen/status/1046273616311128064), [Twitter 3](https://twitter.com/javivicen/status/1046273618739646464), [Twitter 4](https://twitter.com/javivicen/status/1046273621239500805), [Twitter 5](https://twitter.com/javivicen/status/1046273623915409409), [Twitter 6](https://twitter.com/javivicen/status/1046273630336897024) **[Completado]**
-* Total Bitpoints: 385 (+30)
-* [Entrega de 3 iconos](https://github.com/FPGAwars/icestudio-block-icons/pull/13): +15 Bitpoints
-* Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/968), [Twitter 1](https://twitter.com/javivicen/status/1040125811033030657), [Twitter 2](https://twitter.com/javivicen/status/1040125816720556032), [Twitter 3](https://twitter.com/javivicen/status/1040125818922577920), [Twitter 4](https://twitter.com/javivicen/status/1040125821279784965), [twitter 5](https://twitter.com/javivicen/status/1040125823641112576), [Twitter 6](https://twitter.com/javivicen/status/1040125826010886144) **[Completado]**
-* Tutorial 23: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/973), [Entrega twitter](https://twitter.com/javivicen/status/1035931786793164801), [Ejercicio 4](https://twitter.com/javivicen/status/1035931793155928064) **[Completado]**
-* Tenía: 340 (+15) por la entrega del tutorial 22 
 
 ## Jorge Sanz (@jorgesanzs, sanchi)
 
