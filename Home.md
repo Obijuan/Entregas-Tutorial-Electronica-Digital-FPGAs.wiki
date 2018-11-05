@@ -4,8 +4,8 @@ notas
 
 ## Augusto Galilei
 
-* Total Bitpoints: 83/124
-* Tutorial 11: 8/14. [Twitter 1](https://twitter.com/AugustoGalilei/status/1056505849601028096), [Twitter 2](https://twitter.com/AugustoGalilei/status/1056506132926226433), [Twitter 3](https://twitter.com/AugustoGalilei/status/1056506338753294336). Falta Ej. Libre. Falta entrega Github
+* Total Bitpoints: 86/124
+* Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1116), [Twitter 1](https://twitter.com/AugustoGalilei/status/1056505849601028096), [Twitter 2](https://twitter.com/AugustoGalilei/status/1056506132926226433), [Twitter 3](https://twitter.com/AugustoGalilei/status/1056506338753294336). Falta Ej. Libre
 * Total Bitpoints: 75/110
 * Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110),[Twitter](https://twitter.com/AugustoGalilei/status/1053810868021092352), [Twitter 2](https://twitter.com/AugustoGalilei/status/1055575282919333900), [Twitter 3](https://twitter.com/AugustoGalilei/status/1056505647980785664). Falta Ej. Libre
 * Total Bitpoints: 62/94
@@ -24,7 +24,7 @@ notas
 * Tutorial 3: 3/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110), [Twitter](https://twitter.com/AugustoGalilei/status/1055565856984449024). Flata Ej1. Falta Ej3. Falta Ej. libre
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/commit/3e2199db3c3964179e0d5437444ef764fa1c66a0), [Twitter 1](https://twitter.com/AugustoGalilei/status/1051641718884438016), [Twitter 2](https://twitter.com/AugustoGalilei/status/1051641891601768454) **Completado** (entrega extraña en github. No me queda claro cómo lo ha hecho...)
-* Tutorial 1: 4/4. [Twitter](https://twitter.com/AugustoGalilei/status/1055509924585897985) **Completado**
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1116), [Twitter](https://twitter.com/AugustoGalilei/status/1055509924585897985) **Completado**
 * Envía por primera vez (2018-15-oct). Está fuera de plazo, pero hacemos excepción
 * Tiene Alhambra II
 
