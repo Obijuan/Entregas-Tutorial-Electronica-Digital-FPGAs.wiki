@@ -4,7 +4,8 @@ notas
 
 ## Maximiliano Rodríguez (MNihil)
 
-* Total Bitponts: 4/4
+* Total Bitponts: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1124), [Twitter](https://twitter.com/M_Nihil/status/1059276857131089920) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1124), [Twitter 1](https://twitter.com/M_Nihil/status/1059270529746698240) **[Completado]**
 * Tiene Alhambra II
 * Entra fuera de plazo (6-Nov-2018). Pero hacemos una excepción
