@@ -2,6 +2,12 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Maximiliano Rodríguez (MNihil)
+
+* Total Bitponts: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1124), [Twitter 1](https://twitter.com/M_Nihil/status/1059270529746698240) **[Completado]**
+* Entra fuera de plazo (6-Nov-2018). Pero hacemos una excepción
+
 ## llmll (@FACOMJ)
 
 * Total Bitpoints: 335/435
