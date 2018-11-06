@@ -4,6 +4,8 @@ notas
 
 ## Daroch
 
+(**Pendiente**). El tutorial 10 está pendiente porque no ha enviado los vídeos
+* Tutorial 10: x/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1122)
 (*Pendiente*) El tutorial 9 está pendiente porque no ha enviado vídeos
 * Tutorial 9: x/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1078). Falta Ej. Libre
 * Total Bitpoints: 66/94
