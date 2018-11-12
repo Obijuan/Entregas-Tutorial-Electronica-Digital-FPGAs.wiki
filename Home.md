@@ -4,6 +4,8 @@ notas
 
 ## David Arenillas (@darenillas)
 
+* Total Bipoints: 40/40
+* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1127), [Twitter](https://twitter.com/darenillas/status/1060998158287863810)
 * Total Bitpoints: 31/31
 * Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1127), [Twitter](https://twitter.com/darenillas/status/1060076652573745152) **[Completado]**
 * Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1118), [Twitter](https://twitter.com/darenillas/status/1059003684724576256) **[Completado]**
