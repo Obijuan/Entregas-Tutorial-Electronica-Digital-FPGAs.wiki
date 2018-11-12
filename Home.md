@@ -2,6 +2,18 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Luis Alonso (@luisenberlin)
+
+* Total Bitpoints: 27/31
+* Tutorial 4: 8/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1126), [Twitter](https://twitter.com/luisenberlin/status/1060080464621383680), [Twitter 2](https://twitter.com/luisenberlin/status/1060080468111036416), [Twitter 3](https://twitter.com/luisenberlin/status/1060080470493405185), [Twitter 4](https://twitter.com/luisenberlin/status/1060080472846491653)
+* Total Bitpoints: 19/21
+* Tutorial 3: 9/11. [Twitter](https://twitter.com/luisenberlin/status/1056971797143400449). Falta Ej. Libre.
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github Ej.1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/944), [Ej-1](https://twitter.com/luisenberlin/status/1038747743840358400), [Twitter 2](https://twitter.com/luisenberlin/status/1056968252952322049) **[Completado]**
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/936), [Twitter](https://twitter.com/luisenberlin/status/1038149841958912000) **[Completado]**
+* Tiene Alhambra II
+
 ## David Arenillas (@darenillas)
 
 * Total Bipoints: 40/40
@@ -297,16 +309,6 @@ notas
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6 Bitpoints. Ejercicio 2 convalidado por envío del tutorial 4: ya sintetiza **[Completado]**
 * Tutorial 1: 4/4. Entregado por github **[Completado]**
-* Tiene Alhambra II
-
-## Luis Alonso (@luisenberlin)
-
-* Total Bitpoints: 19/21
-* Tutorial 3: 9/11. [Twitter](https://twitter.com/luisenberlin/status/1056971797143400449). Falta Ej. Libre.
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github Ej.1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/944), [Ej-1](https://twitter.com/luisenberlin/status/1038747743840358400), [Twitter 2](https://twitter.com/luisenberlin/status/1056968252952322049) **[Completado]**
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/936), [Twitter](https://twitter.com/luisenberlin/status/1038149841958912000) **[Completado]**
 * Tiene Alhambra II
 
 ## Carlos Lloret (Charly127)
