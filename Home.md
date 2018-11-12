@@ -5,7 +5,9 @@ notas
 ## Daroch
 
 * Tutorial 10: x/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1122). (**Pendiente**). El tutorial 10 está pendiente porque no ha enviado los vídeos  
-* Tutorial 9: x/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1078). (**Pendiente**) El tutorial 9 está pendiente porque no ha enviado vídeos
+
+* Total Bitpoints: 80/94
+* Tutorial 9: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1078), [G+ 1](https://plus.google.com/u/0/115469270709788461384/posts/cm5MCd3FKs8), [G+ 2](https://plus.google.com/u/0/115469270709788461384/posts/GWEKYeUmcCi), [G+ 3](https://plus.google.com/u/0/115469270709788461384/posts/KjQGKiwZzXk), [G+ 4](https://plus.google.com/u/0/115469270709788461384/posts/R56BgCNLMhL), [G+ 5](https://plus.google.com/u/0/115469270709788461384/posts/EKvGrTQNkJZ), [G+ 6](https://plus.google.com/u/0/115469270709788461384/posts/fPsajX7qfxX), [G+ 7](https://plus.google.com/u/0/115469270709788461384/posts/EKvGrTQNkJZ), [G+ 8](https://plus.google.com/u/0/115469270709788461384/posts/PK7d37ECWVg)
 * Total Bitpoints: 66/94
 * Tutorial 8: 12/18. [Github](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos). Falta Ej. Libre. Imprime 2 PCBprints
 * Total Bitpoints: 54/62
@@ -22,6 +24,8 @@ notas
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/982), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1059). No encuentro nada en twitter **[Completado]**
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/956). No encuentro su entrega en Twitter o G+. **[Completado]**
+* Hace entregas por G+
+* Usa Alhambra-II
 
 ## Maximiliano Rodríguez (MNihil)
 
