@@ -4,8 +4,7 @@ notas
 
 ## Daroch
 
-* Tutorial 10: x/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1122). (**Pendiente**). El tutorial 10 está pendiente porque no ha enviado los vídeos  
-
+* Tutorial 10: x/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1122), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1122), [G+ 1](https://plus.google.com/u/0/115469270709788461384/posts/TvKtMqQinA7), [G+ 2](https://plus.google.com/u/0/115469270709788461384/posts/4MZwsTFZFTu), [G+ 3](https://plus.google.com/u/0/115469270709788461384/posts/gqFxNT2ugpm), [G+ 4](https://plus.google.com/u/0/115469270709788461384/posts/fwkaT4vfDgG), [G+ 5](https://plus.google.com/u/0/115469270709788461384/posts/KpwNTZyR2Lo), [G+ 6](https://plus.google.com/u/0/115469270709788461384/posts/2QxRia6rf8s)
 * Total Bitpoints: 80/94
 * Tutorial 9: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1078), [G+ 1](https://plus.google.com/u/0/115469270709788461384/posts/cm5MCd3FKs8), [G+ 2](https://plus.google.com/u/0/115469270709788461384/posts/GWEKYeUmcCi), [G+ 3](https://plus.google.com/u/0/115469270709788461384/posts/KjQGKiwZzXk), [G+ 4](https://plus.google.com/u/0/115469270709788461384/posts/R56BgCNLMhL), [G+ 5](https://plus.google.com/u/0/115469270709788461384/posts/EKvGrTQNkJZ), [G+ 6](https://plus.google.com/u/0/115469270709788461384/posts/fPsajX7qfxX), [G+ 7](https://plus.google.com/u/0/115469270709788461384/posts/EKvGrTQNkJZ), [G+ 8](https://plus.google.com/u/0/115469270709788461384/posts/PK7d37ECWVg)
 * Total Bitpoints: 66/94
