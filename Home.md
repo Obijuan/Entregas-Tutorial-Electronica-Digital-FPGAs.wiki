@@ -12,7 +12,6 @@ notas
 * Tutorial 3: 9/11. [Twitter](https://twitter.com/luisenberlin/status/1056971797143400449). Falta Ej. Libre.
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6. [Github Ej.1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/944), [Ej-1](https://twitter.com/luisenberlin/status/1038747743840358400), [Twitter 2](https://twitter.com/luisenberlin/status/1056968252952322049) **[Completado]**
-* Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/936), [Twitter](https://twitter.com/luisenberlin/status/1038149841958912000) **[Completado]**
 * Tiene Alhambra II
 
