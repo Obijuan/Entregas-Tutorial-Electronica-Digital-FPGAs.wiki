@@ -3,8 +3,9 @@ notas
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
 ##  Endimion-0130
-(PENDIENTE Tutorial 19)
-* Tutorial 19: x/20. [Github](), [G +]() 
+
+* Total Bitpoints: 250/280
+* Tutorial 19: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1135), [G +](https://plus.google.com/101832041240368547733/posts/aeg1taWsnNY). Falta Ej. Libre 
 * Total Bitpoints: 235/260
 * Tutorial 18: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1132), [G+](https://plus.google.com/101832041240368547733/posts/MDGM2fAw8yK). Falta Ej. Libre
 * Total Bitpoints: 220/240
