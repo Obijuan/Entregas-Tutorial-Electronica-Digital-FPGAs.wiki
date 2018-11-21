@@ -7,7 +7,7 @@ notas
 * Total Bitpoints: 280/280 (+30)
 * Tutorial 19: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1136), [Twitter]() **[Completado]**
 * Total Bitpoints: 260/260 (+30) 
-* [Issue enviada, sobre tutorial 19](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/issues/11). **+5 Bitpoints!**
+* [Issue enviada, sobre tutorial 19](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/issues/11). Ejercicios muy buenos: **+5 Bitpoints!**
 * Total Bitpoints: 260/260 (+25)
 * Tutorial 18: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1102), [Twitter 1](https://twitter.com/fernando_brea/status/1056246269457375239). Ejercicios muy buenos: +5 Bitponts! **[Completado]**
 * Total Bitpoints: 240/240 (+20)
