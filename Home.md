@@ -2,6 +2,23 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Ximo Catala (Ximocat)
+
+* Total Bitpoints: 475 (+150)
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1139), [Twitter](https://twitter.com/ximocatala/status/1063878792777801731) **[Completado]**
+* Total Bitpoints: 455 (+150)
+* [Entrega de 4 iconos](https://github.com/FPGAwars/icestudio-block-icons/pull/15): +20 Bitpoints!
+* [Entrega de bloque 10 bloques](https://github.com/FPGAwars/icestudio-blocks/pull/11): +50 Bitpoints!
+* Total Bitpoints: 455 (+80)
+* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1066), [Twitter](https://twitter.com/ximocatala/status/1051166048207159296) **[Completado]**
+* Total Bitpoints: 435 (+80)
+* [Entrega de 4 iconos](https://github.com/FPGAwars/icestudio-block-icons/pull/12): +20 Bitpoints. **Icestudio-block-icons**
+* Total Bitpoints 435 (+60)
+* [Entrega de 4 bloques](https://github.com/FPGAwars/icestudio-blocks/pull/8): +20 Bipoints. **Icestudio-blocks**
+* Total Bitpoints: 435 (+40)
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/952), [Twitter](https://twitter.com/ximocatala/status/1039197528984571904) **[Completado]**
+* Tenía: 410 (+40)
+
 ## fcojfdezrios
 
 * Total Bipoints: 7/10
@@ -594,21 +611,6 @@ notas
 * Total Bitpoints: 108/110
 * Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/928), [Twitter 1](https://twitter.com/Afuallapis/status/1038086971976048640), [Twitter 2](https://twitter.com/Afuallapis/status/1038087329943089152), [Twitter 3](https://twitter.com/Afuallapis/status/1038087548550164480), [Twitter 4](https://twitter.com/Afuallapis/status/1038087766779867136), [Twitter 5](https://twitter.com/Afuallapis/status/1038087929468477440) **[Completado]**
 * Tenía: 92
-
-## Ximo Catala (Ximocat)
-
-* Total Bitpoints: 455 (+150)
-* [Entrega de 4 iconos](https://github.com/FPGAwars/icestudio-block-icons/pull/15): +20 Bitpoints!
-* [Entrega de bloque 10 bloques](https://github.com/FPGAwars/icestudio-blocks/pull/11): +50 Bitpoints!
-* Total Bitpoints: 455 (+80)
-* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1066), [Twitter](https://twitter.com/ximocatala/status/1051166048207159296) **[Completado]**
-* Total Bitpoints: 435 (+80)
-* [Entrega de 4 iconos](https://github.com/FPGAwars/icestudio-block-icons/pull/12): +20 Bitpoints. **Icestudio-block-icons**
-* Total Bitpoints 435 (+60)
-* [Entrega de 4 bloques](https://github.com/FPGAwars/icestudio-blocks/pull/8): +20 Bipoints. **Icestudio-blocks**
-* Total Bitpoints: 435 (+40)
-* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/952), [Twitter](https://twitter.com/ximocatala/status/1039197528984571904) **[Completado]**
-* Tenía: 410 (+40)
 
 ## Jorge Sanz (@jorgesanzs, sanchi)
 
