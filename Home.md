@@ -2,6 +2,14 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## fcojfdezrios
+
+* Total Bipoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1141), [Twitter](https://twitter.com/fcojfdezrios/status/1063544656288460805) **[Completado]**
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/981). No recibido nada por twitter
+* [Envío fallido en github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/976). No tengo su usuario de redes sociales
+
 ## Ximo Catala (Ximocat)
 
 * Total Bitponits: 495/495 (+270)
@@ -22,14 +30,6 @@ notas
 * Total Bitpoints: 435 (+40)
 * Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/952), [Twitter](https://twitter.com/ximocatala/status/1039197528984571904) **[Completado]**
 * Tenía: 410 (+40)
-
-## fcojfdezrios
-
-* Total Bipoints: 7/10
-* Tutorial 2: 3/6. [Twitter](https://twitter.com/fcojfdezrios/status/1063544656288460805). Falta entrega por github
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/981). No recibido nada por twitter
-* [Envío fallido en github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/976). No tengo su usuario de redes sociales
 
 
 ## Santiago Ventura (@pinto_santisan, Makerventura)
