@@ -6,6 +6,8 @@ notas
 
 (pendiente tutorial 19)
 
+* Total Bitpoints: 
+* Tutorial 19: x/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1136)
 * Total Bitpoints: 260/260 (+30)
 * [Issue enviada, sobre tutorial 19](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/issues/11). **+5 Bitpoints!**
 * Total Bitpoints: 260/260 (+25)
