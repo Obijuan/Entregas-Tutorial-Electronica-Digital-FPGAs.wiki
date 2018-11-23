@@ -4,8 +4,8 @@ notas
 
 ## Juan Carlos Marín Giraldo
 
-* Total Bitpoints: x/62
-* Tutorial 7: x/11. [G+](https://plus.google.com/105911752790638040983/posts/NsQkigonDd9). Falta Ej. libre
+* Total Bitpoints: 36/62
+* Tutorial 7: 6/11. [G+](https://plus.google.com/105911752790638040983/posts/NsQkigonDd9). Falta Ej. libre
 * Total Bitpoints: 30/51
 * Tutorial 6: 8/11. [G+](https://plus.google.com/u/0/+JuanGonzalezGomez/posts/NQBYxtMXDEE). Idem. Respuesta al post del tutorial 28... falta entrega por github. 
 * Total Bitpoints: 22/40
