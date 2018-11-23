@@ -4,6 +4,7 @@ notas
 
 ## Ramon Juncosa (Ramonjv)
 
+(Tutorial 12: Pendiente) Las URLs con los vídeos no son correctas, y no puedo verlos
 * Total Bitpoints: x/140
 * Tutorial 12: x/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1140). Falta Ej. Libre
 * Total Bitpoints: 98/124
