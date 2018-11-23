@@ -5,7 +5,7 @@ notas
 ## Ramon Juncosa (Ramonjv)
 
 * Total Bitpoints: x/140
-* Tutorial 12: x/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1140)
+* Tutorial 12: x/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1140). Falta Ej. Libre
 * Total Bitpoints: 98/124
 * Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1035), [Vídeo 1](https://photos.app.goo.gl/RnvoUza4mbKcH8BHA), [Vídeo 2](https://photos.app.goo.gl/xHBYjs9ueTUVQkkFA), [Vídeo 3](https://photos.app.goo.gl/iY7v21BqMdb3fBDs8). Falta Ej. Libre
 * Total Bitpoints: 87/110
