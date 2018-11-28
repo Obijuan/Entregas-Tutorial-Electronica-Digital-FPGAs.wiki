@@ -6,7 +6,21 @@ Pendientes: Vídeos de ramonv
 
 https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1140#issuecomment-442411725
 
+## Ramon Juncosa (Ramonjv)
 
+* Total Bitpoints: 111/140
+* Tutorial 12: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1140), [Vídeo 1](https://photos.google.com/share/AF1QipP5rc2kNi4VNXlDpMnWNAEpzs-7zrUDj_E7Tf87Qadpmk49Pv2axW73fugqjexRSQ?key=aVBkZy04RFoyNmFaRWRIbDdub2JpZ0dxbWp2dU1n), [Vídeo 2](https://photos.app.goo.gl/XZuk8XhwECeaw7Ga9), [Vídeo 3](https://photos.app.goo.gl/doTh9Xf2iyoguyG19). Falta Ej. Libre
+* Total Bitpoints: 98/124
+* Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1035), [Vídeo 1](https://photos.app.goo.gl/RnvoUza4mbKcH8BHA), [Vídeo 2](https://photos.app.goo.gl/xHBYjs9ueTUVQkkFA), [Vídeo 3](https://photos.app.goo.gl/iY7v21BqMdb3fBDs8). Falta Ej. Libre
+* Total Bitpoints: 87/110
+* Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1035), [Vídeo 1](https://photos.app.goo.gl/rN4sPhqktvUpKUM2A), [Vídeo 2](https://photos.app.goo.gl/Ut1BGN8DFQbRrvwU6),[Vídeo 3](https://photos.app.goo.gl/kdfkuxus6JCQWTuR8). Falta ej. Libre
+* Total Bitpoints: 74/94
+* Tutorial 9: 9/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1035), [Vídeo 1](https://photos.app.goo.gl/KYEZ6mR7nVa8D21U6), [Vídeo 2](https://photos.app.goo.gl/ofsLGpXStz6cnByZ9), [Vídeo 3](https://photos.app.goo.gl/gAbdme3sp5fQpmSs8). Falta ej. Libre
+* Total Bitpoints: 65/80
+* Tutorial 8: 12/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1035), [Vídeo 1 G+](https://photos.app.goo.gl/Mkn3XgaD4tBpzG5Q6), [Vídeo 2 G+](https://photos.app.goo.gl/ffLePfpxc5qs7cN87), [Vídeo 3 G+](https://photos.app.goo.gl/1nqqDSaEqcHVBmX7A). Falta ej. Libre. Faltan 3 PCBprints para llegar a la máxima puntuación
+* Total Bitponts: 53/62
+* Tutorial 7: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1018). Envía fotos y vídeos por google: [Vídeo](https://photos.google.com/share/AF1QipPM0dF9yfx_3WLYkRNPuyzxvXSfvtWwr1bvVZcvnEZYvtXk-vjdF3PkFl4SSsvpsQ?key=SWtIdkVYZjFOUl80M3dWTGhLbklmT3didFFlNjl3). Falta Ej. Libre
+* Tenía: 44 Bitpoints
 
 ##  Manu (@mrcatacroquer)
 
@@ -97,24 +111,6 @@ https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1140
 * Tutorial 2: 1/6. [G+](https://plus.google.com/u/0/photos/photo/105911752790638040983/6600308302985320210?icm=true&iso=false&ftu=false). Falta entrega por github. Falta Ej2. No se como ha enviado esa foto... no puedo poner comentarios ni decirle la puntuación...
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Google+](https://plus.google.com/+JuanGonzalezGomez/posts/Ek26MwW3jEq?fscid=z13pdtlw0n30c152m23jjz0his3lzzmrz04.1536425340275929). Falta entrega por Github
-
-## Ramon Juncosa (Ramonjv)
-
-(Tutorial 12: Pendiente) Las URLs con los vídeos no son correctas, y no puedo verlos
-  * Segundo intento en github: pero las URLs tampoco van: https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1143
-* Total Bitpoints: x/140
-* Tutorial 12: x/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1140). Falta Ej. Libre
-* Total Bitpoints: 98/124
-* Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1035), [Vídeo 1](https://photos.app.goo.gl/RnvoUza4mbKcH8BHA), [Vídeo 2](https://photos.app.goo.gl/xHBYjs9ueTUVQkkFA), [Vídeo 3](https://photos.app.goo.gl/iY7v21BqMdb3fBDs8). Falta Ej. Libre
-* Total Bitpoints: 87/110
-* Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1035), [Vídeo 1](https://photos.app.goo.gl/rN4sPhqktvUpKUM2A), [Vídeo 2](https://photos.app.goo.gl/Ut1BGN8DFQbRrvwU6),[Vídeo 3](https://photos.app.goo.gl/kdfkuxus6JCQWTuR8). Falta ej. Libre
-* Total Bitpoints: 74/94
-* Tutorial 9: 9/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1035), [Vídeo 1](https://photos.app.goo.gl/KYEZ6mR7nVa8D21U6), [Vídeo 2](https://photos.app.goo.gl/ofsLGpXStz6cnByZ9), [Vídeo 3](https://photos.app.goo.gl/gAbdme3sp5fQpmSs8). Falta ej. Libre
-* Total Bitpoints: 65/80
-* Tutorial 8: 12/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1035), [Vídeo 1 G+](https://photos.app.goo.gl/Mkn3XgaD4tBpzG5Q6), [Vídeo 2 G+](https://photos.app.goo.gl/ffLePfpxc5qs7cN87), [Vídeo 3 G+](https://photos.app.goo.gl/1nqqDSaEqcHVBmX7A). Falta ej. Libre. Faltan 3 PCBprints para llegar a la máxima puntuación
-* Total Bitponts: 53/62
-* Tutorial 7: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1018). Envía fotos y vídeos por google: [Vídeo](https://photos.google.com/share/AF1QipPM0dF9yfx_3WLYkRNPuyzxvXSfvtWwr1bvVZcvnEZYvtXk-vjdF3PkFl4SSsvpsQ?key=SWtIdkVYZjFOUl80M3dWTGhLbklmT3didFFlNjl3). Falta Ej. Libre
-* Tenía: 44 Bitpoints
 
 ## fcojfdezrios
 
