@@ -2,6 +2,16 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+##  Manu (@mrcatacroquer)
+
+* Total Bitpoints: 14/21
+* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1146), [Twitter 1](https://twitter.com/mrcatacroquer/status/1066791029813243904). Falta Ej. Libre
+* Total Bitpoints: 5/10
+* Tutorial 2: 3/6. [Twitter](https://twitter.com/mrcatacroquer/status/1056617875576885250). Falta github.
+* Total Bitpoits: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/mrcatacroquer/status/1041815742482710528). Falta github
+* [Pidió permiso para acceder en la academia en la lista de Clonewars](https://groups.google.com/d/msg/fpga-wars-explorando-el-lado-libre/Nw-qtrgU0KA/hgCeXRAVCQAJ)
+
 ## Federico Coca (@fgcoca)
 
 * Total Bitpoints: 495 (+85)
@@ -524,14 +534,6 @@ notas
 * [Perfil G+](https://plus.google.com/+CarlosLloretPrats)
 * Envío de correo solicitando acceso (el Lunes-17-Sep-2018). Concecido. Apuntado como observador con 0 Bitpoints
 * Usa Alhambra II
-
-##  Manu (@mrcatacroquer)
-
-* Total Bitpoints: 5/10
-* Tutorial 2: 3/6. [Twitter](https://twitter.com/mrcatacroquer/status/1056617875576885250). Falta github.
-* Total Bitpoits: 2/4
-* Tutorial 1: 2/4. [Twitter](https://twitter.com/mrcatacroquer/status/1041815742482710528). Falta github
-* [Pidió permiso para acceder en la academia en la lista de Clonewars](https://groups.google.com/d/msg/fpga-wars-explorando-el-lado-libre/Nw-qtrgU0KA/hgCeXRAVCQAJ)
 
 ## Enrique Domínguez (@endoju)
 * Total Bitpoints: 27/31
