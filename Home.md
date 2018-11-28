@@ -4,7 +4,8 @@ notas
 
 ## Augusto Galilei
 
-* Tutorial 15: x/23. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1144), [Twitter 1](https://twitter.com/AugustoGalilei/status/1066316343627128833), [Twitter 2](https://twitter.com/AugustoGalilei/status/1066483373844111360), [Twitter 3](https://twitter.com/AugustoGalilei/status/1066674053862297600), [Twitter 4](https://twitter.com/AugustoGalilei/status/1066713503933886464)
+* Total Bitpoints: 160/195
+* Tutorial 15: 23/23. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1144), [Twitter 1](https://twitter.com/AugustoGalilei/status/1066316343627128833), [Twitter 2](https://twitter.com/AugustoGalilei/status/1066483373844111360), [Twitter 3](https://twitter.com/AugustoGalilei/status/1066674053862297600), [Twitter 4](https://twitter.com/AugustoGalilei/status/1066713503933886464)  **[Completado]**
 * Total Bitpoints: 137/172
 * Tutorial 14: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1133), [Twitter](https://twitter.com/AugustoGalilei/status/1062768159852318720). Ejercicio libre convalidado por creatividad en Ej. 1,2 y 3  **[Completado]**
 * Total Bitpoints: 123/158
