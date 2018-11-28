@@ -4,6 +4,8 @@ notas
 
 ## Augusto Galilei
 
+* Total Bitpoints: 170/220
+* Tutorial 16: 10/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1144), [Twitter 1](https://twitter.com/AugustoGalilei/status/1066756088614277120), [Twitter 2](https://twitter.com/AugustoGalilei/status/1066756088614277120). Falta Ej. 3. Falta Ej-Libre
 * Total Bitpoints: 160/195
 * Tutorial 15: 23/23. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1144), [Twitter 1](https://twitter.com/AugustoGalilei/status/1066316343627128833), [Twitter 2](https://twitter.com/AugustoGalilei/status/1066483373844111360), [Twitter 3](https://twitter.com/AugustoGalilei/status/1066674053862297600), [Twitter 4](https://twitter.com/AugustoGalilei/status/1066713503933886464)  **[Completado]**
 * Total Bitpoints: 137/172
