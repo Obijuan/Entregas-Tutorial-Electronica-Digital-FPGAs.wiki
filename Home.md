@@ -2,10 +2,6 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
-Pendientes: Vídeos de ramonv
-
-https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1140#issuecomment-442411725
-
 ## Ramon Juncosa (Ramonjv)
 
 * Total Bitpoints: 111/140
