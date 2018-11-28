@@ -5,8 +5,8 @@ notas
 ##  Manu (@mrcatacroquer)
 
 * Tutorial 10: x/x. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1146)
-* Total Bitpoints: x/x
-* Tutorial 9: x/x. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1146)
+* Total Bitpoints: 75/94
+* Tutorial 9: 9/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1146)
 * Total Bitpoints: 66/80
 * Tutorial 8: 15/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1146), [Twitter](https://twitter.com/mrcatacroquer/status/1067041707886342145). Falta ej-libre
 * Total Bitpoints: 51/62
