@@ -8,6 +8,8 @@ notas
 
 ## Fernando Brea (@fernando_brea)
 
+* Total Bitpoints: 320/320 (+50)
+* [Aportación de icono](https://github.com/FPGAwars/icestudio-block-icons/pull/18) +5 Bitpoints
 * Total Bitpoints: 320/320 (+45)
 * Tutorial 21: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1148), [Twitter 1](https://twitter.com/fernando_brea/status/1068476125385551872), [Twitter 2](https://twitter.com/fernando_brea/status/1068476279580749824) +5 Bitpoints! **[Completado]** 
 * Total Bitpoints: 300/300 (+40)
