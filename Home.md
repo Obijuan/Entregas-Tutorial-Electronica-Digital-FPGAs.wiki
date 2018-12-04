@@ -452,6 +452,8 @@ notas
 
 ## Talud08 (@javivicen)
 
+* Total Bitpoints: 455/455 (+40)
+* [Aportación: soporte spiner](https://github.com/talud08/PCbPrints/tree/master/PCbPrint_Spinner_Holder): +10 Bitpoints
 * Total Bitpoints: 455/455 (+30)
 * Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1119), [twitter](https://twitter.com/javivicen/status/1059060592424693760), [Twitter 2](https://twitter.com/javivicen/status/1059060597587935233), [Twitter 3](https://twitter.com/javivicen/status/1059060600716869633), [Twitter 4](https://twitter.com/javivicen/status/1059060606479859713), [Twitter 5](https://twitter.com/javivicen/status/1059060611626254336) **[Completado]**
 * Total Bitpoints: 435 (+30)
