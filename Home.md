@@ -2,6 +2,8 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+(Pendiente: Aportación de Fernando Brea: https://github.com/FPGAwars/icestudio-block-icons/pull/18)
+
 ## Ximo Catala (Ximocat)
 
 * Total Bitponits: 495/495 (+465)
