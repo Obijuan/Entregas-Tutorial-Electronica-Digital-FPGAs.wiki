@@ -2,10 +2,6 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
-(Pendiente: Aportación de Fernando Brea: https://github.com/FPGAwars/icestudio-block-icons/pull/18)
-
-
-
 ## Fernando Brea (@fernando_brea)
 
 * Total Bitpoints: 320/320 (+50)
