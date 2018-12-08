@@ -4,6 +4,8 @@ notas
 
 ## Luis Alonso (@luisenberlin)
 
+(Pendientes de corrección: tutoriales 9 y 10)
+
 * Total Bitpoints: 74/80
 * Tutorial 8: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1151), [Twitter 1](https://twitter.com/luisenberlin/status/1070262851606990848), [Twitter 2](https://twitter.com/luisenberlin/status/1070262859744100352), [Twitter 3](https://twitter.com/luisenberlin/status/1070262868812201984), [Twitter 4](https://twitter.com/luisenberlin/status/1070262875544084480) **[Completado]**
 * Total Bitpoints: 56/62
