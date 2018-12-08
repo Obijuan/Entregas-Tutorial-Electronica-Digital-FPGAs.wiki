@@ -7,7 +7,7 @@ notas
 ## Gerardo Gómez (clonehazard,chetosvsgeez )
 
 * Total Bitpoints: 78/110
-* Tutorial 10: 2/16. [Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665).Falta entrega por github Ej1. Falta Vídeo Ej1. Falta Ej2. Falta Ej3. Falta ej. Libre
+* Tutorial 10: 4/16. [Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665).Falta entrega por github Ej1. Falta Ej2. Falta Ej3. Falta ej. Libre
 * Tenía 76 Bitpoints
 
 ## Luis Alonso (@luisenberlin)
