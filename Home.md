@@ -4,16 +4,11 @@ notas
 
 (Pendiente Luis Alonso)
 
-## Gerardo Gómez (clonehazard,chetosvsgeez )
-
-* Total Bitpoints: 82/110
-* Tutorial 10: 6/16. [Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665).Falta entrega por github Ej1. Falta entrega github Ej2. Falta Ej3. Falta ej. Libre
-* Tenía 76 Bitpoints
-
 ## Luis Alonso (@luisenberlin)
 
 (Pendientes de corrección: tutoriales 9 y 10)
 
+* Tutorial 9: x/14. [Github]()
 * Total Bitpoints: 74/80
 * Tutorial 8: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1151), [Twitter 1](https://twitter.com/luisenberlin/status/1070262851606990848), [Twitter 2](https://twitter.com/luisenberlin/status/1070262859744100352), [Twitter 3](https://twitter.com/luisenberlin/status/1070262868812201984), [Twitter 4](https://twitter.com/luisenberlin/status/1070262875544084480) **[Completado]**
 * Total Bitpoints: 56/62
@@ -31,6 +26,11 @@ notas
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/936), [Twitter](https://twitter.com/luisenberlin/status/1038149841958912000) **[Completado]**
 * Tiene Alhambra II
 
+## Gerardo Gómez (clonehazard,chetosvsgeez )
+
+* Total Bitpoints: 82/110
+* Tutorial 10: 6/16. [Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665).Falta entrega por github Ej1. Falta entrega github Ej2. Falta Ej3. Falta ej. Libre
+* Tenía 76 Bitpoints
 
 ## Talud08 (@javivicen)
 
