@@ -2,6 +2,12 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Gerardo Gómez (clonehazard,chetosvsgeez )
+
+* Total Bitpoints: 82/110
+* Tutorial 10: 6/16. [Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665).Falta entrega por github Ej1. Falta entrega github Ej2. Falta Ej3. Falta ej. Libre
+* Tenía 76 Bitpoints
+
 ## Gut-mart 
 
 * Total Bitpoints: 475 (+420)
@@ -90,12 +96,6 @@ notas
 * Tutorial 2: 6/6. [Github Ej.1](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/944), [Ej-1](https://twitter.com/luisenberlin/status/1038747743840358400), [Twitter 2](https://twitter.com/luisenberlin/status/1056968252952322049) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/936), [Twitter](https://twitter.com/luisenberlin/status/1038149841958912000) **[Completado]**
 * Tiene Alhambra II
-
-## Gerardo Gómez (clonehazard,chetosvsgeez )
-
-* Total Bitpoints: 82/110
-* Tutorial 10: 6/16. [Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665).Falta entrega por github Ej1. Falta entrega github Ej2. Falta Ej3. Falta ej. Libre
-* Tenía 76 Bitpoints
 
 ## Talud08 (@javivicen)
 
