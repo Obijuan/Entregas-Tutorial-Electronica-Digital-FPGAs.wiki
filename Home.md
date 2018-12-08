@@ -4,8 +4,8 @@ notas
 
 ## Gut-mart 
 
-* Total Bitpoints: 475 (+415)
-* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1154), [Twitter 1](https://twitter.com/gut_mart/status/1071378242702065664), [Twitter 2](https://twitter.com/gut_mart/status/1071378615114313729), [Twitter 3](https://twitter.com/gut_mart/status/1071378853430464512), [Twitter 4](https://twitter.com/gut_mart/status/1071379174437335045), [Twitter 5](https://twitter.com/gut_mart/status/1071379383330451461) **[Completado]**
+* Total Bitpoints: 475 (+420)
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1154), [Twitter 1](https://twitter.com/gut_mart/status/1071378242702065664), [Twitter 2](https://twitter.com/gut_mart/status/1071378615114313729), [Twitter 3](https://twitter.com/gut_mart/status/1071378853430464512), [Twitter 4](https://twitter.com/gut_mart/status/1071379174437335045), [Twitter 5](https://twitter.com/gut_mart/status/1071379383330451461) +5 Bitpoints por el nivel del circuit scramble! **[Completado]**
 * Total Bitpoints: 455 (+415)
 * Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1111), [Twitter 1](https://twitter.com/gut_mart/status/1057968022655262720), [Twitter 2](https://twitter.com/gut_mart/status/1057968417628655616), [Twitter 3](https://twitter.com/gut_mart/status/1057968819585597440), [Twitter 4](https://twitter.com/gut_mart/status/1057970399634436096), [Twitter 5](https://twitter.com/gut_mart/status/1057973674135957504) **[Completado]** El ej. libre es muy bueno. **+10 bitpoints!**
 * Total Bitpoints: 435 (+405)
