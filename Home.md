@@ -78,6 +78,8 @@ https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1155
 
 ## Gut-mart 
 
+* Total Bitpoints: 475 (+480)
+* [Aportación de bloques](https://github.com/FPGAwars/icestudio-blocks/pull/15/commits/43e5d7529a5092a3948c79f006c17957fd22ea4c): 10 bloques + 2 SVGs: 12 * 5 = 60
 * Total Bitpoints: 475 (+420)
 * Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1154), [Twitter 1](https://twitter.com/gut_mart/status/1071378242702065664), [Twitter 2](https://twitter.com/gut_mart/status/1071378615114313729), [Twitter 3](https://twitter.com/gut_mart/status/1071378853430464512), [Twitter 4](https://twitter.com/gut_mart/status/1071379174437335045), [Twitter 5](https://twitter.com/gut_mart/status/1071379383330451461) +5 Bitpoints por el nivel del circuit scramble! **[Completado]**
 * Total Bitpoints: 455 (+415)
