@@ -2,6 +2,8 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+(Pendiente: https://plus.google.com/+JuanGonzalezGomez/posts/cyGtD381YVn)
+
 ## Gut-mart 
 
 * Total Bitpoints: 475 (+480)
