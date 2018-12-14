@@ -6,7 +6,7 @@ notas
 
 ## Gerardo Gómez (clonehazard,chetosvsgeez )
 
-* Total Bitpoints: 87/110
+* Total Bitpoints: 89/110
 * Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1155),[Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665), [Twitter 2](https://twitter.com/clonehazard/status/1072427405955002368). Falta ej. Libre
 * Tenía 76 Bitpoints
 
