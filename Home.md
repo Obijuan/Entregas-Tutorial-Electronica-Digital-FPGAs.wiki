@@ -4,6 +4,15 @@ notas
 
 (Pendiente: https://plus.google.com/+JuanGonzalezGomez/posts/cyGtD381YVn)
 
+## Gerardo Gómez (clonehazard,chetosvsgeez )
+
+(Pendiente de procesar su pull-request):
+https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1155
+
+* Total Bitpoints: 87/110
+* Tutorial 10: 11/16. [Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665). Falta vídeo Ej3 (2 bitpoints) Falta ej. Libre
+* Tenía 76 Bitpoints
+
 ## Augusto Galilei
 
 * Total Bitpoints: 265/300
@@ -118,15 +127,6 @@ notas
 * Total Bitpoints: 435 (+60)
 * Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/917) **[Completado]**. Ejercicio libre muy bueno: +7 Bitpoints
 * Tenía: 410 (+53)
-
-## Gerardo Gómez (clonehazard,chetosvsgeez )
-
-(Pendiente de procesar su pull-request):
-https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1155
-
-* Total Bitpoints: 87/110
-* Tutorial 10: 11/16. [Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665). Falta vídeo Ej3 (2 bitpoints) Falta ej. Libre
-* Tenía 76 Bitpoints
 
 ## Talud08 (@javivicen)
 
