@@ -7,7 +7,7 @@ notas
 ##  Endimion-0130
 
 * Total Bitpoints: 272/300
-* Tutorial 20: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1159), [G+](https://plus.google.com/101832041240368547733/posts/PAfQQRZqU4Q).
+* Tutorial 20: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1159), [G+](https://plus.google.com/101832041240368547733/posts/PAfQQRZqU4Q). **[Completado]** +2 Bitpoints por entregar dos ejercicios libres. Convalidado el del tutorial 7
 * Total Bitpoints: 252/280
 * Tutorial 19: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1135), [G +](https://plus.google.com/101832041240368547733/posts/aeg1taWsnNY). Falta Ej. Libre 
 * Total Bitpoints: 237/260
