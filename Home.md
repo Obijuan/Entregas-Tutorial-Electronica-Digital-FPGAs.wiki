@@ -2,7 +2,26 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
-(Pendiente: https://plus.google.com/+JuanGonzalezGomez/posts/cyGtD381YVn)
+## Juan Carlos Marín Giraldo
+
+* Total Bitpoints: 54/94
+* Tutorial 9: 6/14. [G+](https://plus.google.com/105911752790638040983/posts/fdW86EfNrah), [G+ 2](https://plus.google.com/105911752790638040983/posts/VvsRnuLLw4i), [G+ 3](https://plus.google.com/105911752790638040983/posts/dHjQtWN7KQN), [G+ 4](https://plus.google.com/105911752790638040983/posts/6y63wbvR9Km), [G+ 5](https://plus.google.com/105911752790638040983/posts/fiGfHT2u7yc), [G+ 6](https://plus.google.com/105911752790638040983/posts/9fwogfiZrZ7). Falta Ej. libre. Falta entrega github
+* Total Bitpoints: 48/80
+* Tutorial 8: 12/18. [G+](https://plus.google.com/105911752790638040983/posts/UM24XJgt1ju), [G+ 2](https://plus.google.com/105911752790638040983/posts/YvxtbH6yqZf), [G+ 3](https://plus.google.com/105911752790638040983/posts/bF9LZdauaP7), [G+ 4](https://plus.google.com/105911752790638040983/posts/jbFHmBviiyd), [G+ 5](https://plus.google.com/105911752790638040983/posts/2jUDrsB2QTo), [G+ 6](https://plus.google.com/105911752790638040983/posts/b27hKrUfnbD), [G+ 7](https://plus.google.com/105911752790638040983/posts/TqzCAntBem4), [G+ 8](https://plus.google.com/105911752790638040983/posts/Wg5MS5Zr3eN). Falta Ej. Libre. Falta engrega por github
+* Total Bitpoints: 36/62
+* Tutorial 7: 6/11. [G+](https://plus.google.com/105911752790638040983/posts/NsQkigonDd9). Falta Ej. libre
+* Total Bitpoints: 30/51
+* Tutorial 6: 8/11. [G+](https://plus.google.com/u/0/+JuanGonzalezGomez/posts/NQBYxtMXDEE). Idem. Respuesta al post del tutorial 28... falta entrega por github. 
+* Total Bitpoints: 22/40
+* Tutorial 5: 6/9. [G+](https://plus.google.com/u/0/+JuanGonzalezGomez/posts/NQBYxtMXDEE). Idem. Respuesta al post del tutorial 28... falta entrega por github. 
+* Total Bitpoints: 16/31
+* Tutorial 4: 5/10. [G+](https://plus.google.com/u/0/+JuanGonzalezGomez/posts/NQBYxtMXDEE). Lo ha puesto como respuestas al tutorial 28... Falta entrega por github
+* Total Bitpoints: 11/21
+* Tutorial 3: 8/11. [G+](https://plus.google.com/u/0/+JuanGonzalezGomez/posts/NQBYxtMXDEE). Lo ha puesto como respuestas al tutorial 28... Ha impreso 4 fundas: lo tomo como ejercicio libre. Falta entrega por github
+* Total Bitpoints: 3/10
+* Tutorial 2: 1/6. [G+](https://plus.google.com/u/0/photos/photo/105911752790638040983/6600308302985320210?icm=true&iso=false&ftu=false). Falta entrega por github. Falta Ej2. No se como ha enviado esa foto... no puedo poner comentarios ni decirle la puntuación...
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Google+](https://plus.google.com/+JuanGonzalezGomez/posts/Ek26MwW3jEq?fscid=z13pdtlw0n30c152m23jjz0his3lzzmrz04.1536425340275929). Falta entrega por Github
 
 ## Federico Coca (@fgcoca)
 
@@ -340,23 +359,6 @@ notas
 * Total Bitpoits: 2/4
 * Tutorial 1: 2/4. [Twitter](https://twitter.com/mrcatacroquer/status/1041815742482710528). Falta github
 * [Pidió permiso para acceder en la academia en la lista de Clonewars](https://groups.google.com/d/msg/fpga-wars-explorando-el-lado-libre/Nw-qtrgU0KA/hgCeXRAVCQAJ)
-
-## Juan Carlos Marín Giraldo
-
-* Total Bitpoints: 36/62
-* Tutorial 7: 6/11. [G+](https://plus.google.com/105911752790638040983/posts/NsQkigonDd9). Falta Ej. libre
-* Total Bitpoints: 30/51
-* Tutorial 6: 8/11. [G+](https://plus.google.com/u/0/+JuanGonzalezGomez/posts/NQBYxtMXDEE). Idem. Respuesta al post del tutorial 28... falta entrega por github. 
-* Total Bitpoints: 22/40
-* Tutorial 5: 6/9. [G+](https://plus.google.com/u/0/+JuanGonzalezGomez/posts/NQBYxtMXDEE). Idem. Respuesta al post del tutorial 28... falta entrega por github. 
-* Total Bitpoints: 16/31
-* Tutorial 4: 5/10. [G+](https://plus.google.com/u/0/+JuanGonzalezGomez/posts/NQBYxtMXDEE). Lo ha puesto como respuestas al tutorial 28... Falta entrega por github
-* Total Bitpoints: 11/21
-* Tutorial 3: 8/11. [G+](https://plus.google.com/u/0/+JuanGonzalezGomez/posts/NQBYxtMXDEE). Lo ha puesto como respuestas al tutorial 28... Ha impreso 4 fundas: lo tomo como ejercicio libre. Falta entrega por github
-* Total Bitpoints: 3/10
-* Tutorial 2: 1/6. [G+](https://plus.google.com/u/0/photos/photo/105911752790638040983/6600308302985320210?icm=true&iso=false&ftu=false). Falta entrega por github. Falta Ej2. No se como ha enviado esa foto... no puedo poner comentarios ni decirle la puntuación...
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Google+](https://plus.google.com/+JuanGonzalezGomez/posts/Ek26MwW3jEq?fscid=z13pdtlw0n30c152m23jjz0his3lzzmrz04.1536425340275929). Falta entrega por Github
 
 ## fcojfdezrios
 
