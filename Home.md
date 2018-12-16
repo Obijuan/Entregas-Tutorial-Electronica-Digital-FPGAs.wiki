@@ -4,6 +4,43 @@ notas
 
 (Pendiente: https://plus.google.com/+JuanGonzalezGomez/posts/cyGtD381YVn)
 
+##  Endimion-0130
+
+* Total Bitpoints: 250/280
+* Tutorial 19: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1135), [G +](https://plus.google.com/101832041240368547733/posts/aeg1taWsnNY). Falta Ej. Libre 
+* Total Bitpoints: 235/260
+* Tutorial 18: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1132), [G+](https://plus.google.com/101832041240368547733/posts/MDGM2fAw8yK). Falta Ej. Libre
+* Total Bitpoints: 220/240
+* Tutorial 17: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1098), [G+](https://plus.google.com/101832041240368547733/posts/YFFwrKKryiq) **[Completado]**
+* Total Bipoints: 200/220
+* Tutorial 16: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1087), [G+](https://plus.google.com/u/0/101832041240368547733/posts/5XuME98WuP3) **[Completado]**
+* Total Bitpoints: 175/195
+* Tutorial 15: 23/23. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1055), [G+](https://plus.google.com/u/0/101832041240368547733/posts/U8mXreaTwbb) **[Completado]**. Ejercicio libre muy bueno: **+4 Bitpoints** adicionales, que cubren los tutoriales 5 y 6
+* Total Bitpoints: 152/172
+* Tutorial 14: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1043), [G+](https://plus.google.com/u/0/101832041240368547733/posts/PT3f3FmJnvH). Falta Ej. Libre
+* Total Bitpoints: 141/158
+* Tutorial 13: 15/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1043), [G+](https://plus.google.com/u/0/101832041240368547733/posts/PXFHd9S2ZMk). Falta Ej. Libre
+* Total Bitpoints: 126/140
+* Tutorial 12: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1043), [G+](https://plus.google.com/u/0/101832041240368547733/posts/1NUas8WavbC). Falta Ej. Libre
+* Total Bitpoints: 113/124
+* Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1028), [G+](https://plus.google.com/u/0/101832041240368547733/posts/cmHGbwwWkJJ). Falta Ej. Libre
+* Total Bitpoints: 102/110
+* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1028),[G+](https://plus.google.com/u/0/101832041240368547733/posts/Y87Gkh5yaJD) **[Completado]**
+* Total Bitpoints: 86/94
+* Tutorial 9: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1028), [G+](https://plus.google.com/u/0/101832041240368547733/posts/Hjah8vnXRmd). Falta ej. Libre
+* Total Bitpoints: 75/80
+* Tutorial 8: 15/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/998), [G+](https://plus.google.com/u/0/101832041240368547733/posts/UVTWTXzy7e2). Falta Ejercicio libre
+* Total Bitpoints: 60/62
+* Tutorial 7: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/998), [G+](https://plus.google.com/u/0/101832041240368547733/posts/jjVthwQG2Nj). Falta Ejerciio libre
+* Total Bitpoints: 51/51
+* Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/998), [G+](https://plus.google.com/u/0/101832041240368547733/posts/8RaJ3MAZq5x). Ej. Libre convalidado por Tut 15. **[Completado]**
+* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/966). Ej. libre: Convalidado por Tut 15. **[Completado]**
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/966) Ej. libre le vale el del 3 **[Completado]**.
+* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/966) **[Completado]**.
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/932) **[Completado]**.
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/926) (No encuentro envío por redes sociales) **[Completado]**.
+* [Usuario en G+](https://plus.google.com/u/0/101832041240368547733)
+
 ## Manuel Andújar (Matalobo)
 
 * Total Bitpoints: 520 
@@ -405,44 +442,6 @@ notas
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6 Bitpoints. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/888). [Entrega twitter](https://twitter.com/FACOMJ/status/1035174422083194881) **[Completado]**
 * Tutorial 1: 4/4. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/888).[Entrega twitter](https://twitter.com/FACOMJ/status/1034394349285638145) **[Completado]**
-
-##  Endimion-0130
-
-* Total Bitpoints: 250/280
-* Tutorial 19: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1135), [G +](https://plus.google.com/101832041240368547733/posts/aeg1taWsnNY). Falta Ej. Libre 
-* Total Bitpoints: 235/260
-* Tutorial 18: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1132), [G+](https://plus.google.com/101832041240368547733/posts/MDGM2fAw8yK). Falta Ej. Libre
-* Total Bitpoints: 220/240
-* Tutorial 17: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1098), [G+](https://plus.google.com/101832041240368547733/posts/YFFwrKKryiq) **[Completado]**
-* Total Bipoints: 200/220
-* Tutorial 16: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1087), [G+](https://plus.google.com/u/0/101832041240368547733/posts/5XuME98WuP3) **[Completado]**
-* Total Bitpoints: 175/195
-* Tutorial 15: 23/23. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1055), [G+](https://plus.google.com/u/0/101832041240368547733/posts/U8mXreaTwbb) **[Completado]**. Ejercicio libre muy bueno: **+4 Bitpoints** adicionales, que cubren los tutoriales 5 y 6
-* Total Bitpoints: 152/172
-* Tutorial 14: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1043), [G+](https://plus.google.com/u/0/101832041240368547733/posts/PT3f3FmJnvH). Falta Ej. Libre
-* Total Bitpoints: 141/158
-* Tutorial 13: 15/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1043), [G+](https://plus.google.com/u/0/101832041240368547733/posts/PXFHd9S2ZMk). Falta Ej. Libre
-* Total Bitpoints: 126/140
-* Tutorial 12: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1043), [G+](https://plus.google.com/u/0/101832041240368547733/posts/1NUas8WavbC). Falta Ej. Libre
-* Total Bitpoints: 113/124
-* Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1028), [G+](https://plus.google.com/u/0/101832041240368547733/posts/cmHGbwwWkJJ). Falta Ej. Libre
-* Total Bitpoints: 102/110
-* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1028),[G+](https://plus.google.com/u/0/101832041240368547733/posts/Y87Gkh5yaJD) **[Completado]**
-* Total Bitpoints: 86/94
-* Tutorial 9: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1028), [G+](https://plus.google.com/u/0/101832041240368547733/posts/Hjah8vnXRmd). Falta ej. Libre
-* Total Bitpoints: 75/80
-* Tutorial 8: 15/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/998), [G+](https://plus.google.com/u/0/101832041240368547733/posts/UVTWTXzy7e2). Falta Ejercicio libre
-* Total Bitpoints: 60/62
-* Tutorial 7: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/998), [G+](https://plus.google.com/u/0/101832041240368547733/posts/jjVthwQG2Nj). Falta Ejerciio libre
-* Total Bitpoints: 51/51
-* Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/998), [G+](https://plus.google.com/u/0/101832041240368547733/posts/8RaJ3MAZq5x). Ej. Libre convalidado por Tut 15. **[Completado]**
-* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/966). Ej. libre: Convalidado por Tut 15. **[Completado]**
-* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/966) Ej. libre le vale el del 3 **[Completado]**.
-* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/966) **[Completado]**.
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/932) **[Completado]**.
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/926) (No encuentro envío por redes sociales) **[Completado]**.
-* [Usuario en G+](https://plus.google.com/u/0/101832041240368547733)
-
 
 ## Eduardo Álvarez (@Eduardo42, ceciliorubes)
 
