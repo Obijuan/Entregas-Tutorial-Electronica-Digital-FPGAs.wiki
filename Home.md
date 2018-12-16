@@ -4,6 +4,20 @@ notas
 
 (Pendiente: https://plus.google.com/+JuanGonzalezGomez/posts/cyGtD381YVn)
 
+## Federico Coca (@fgcoca)
+
+* Total Bitpints: 520 (+85)
+* Tutorial 30: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1163), [Twitter 1](https://twitter.com/fgcoca/status/1073615883623387136), [Twitter 2](https://twitter.com/fgcoca/status/1073618081535135744), [Twitter 3](https://twitter.com/fgcoca/status/1073618084429250560), [Twitter 4](https://twitter.com/fgcoca/status/1073618087432413184) **[Completado]**
+* Total Bitpoints: 495 (+85)
+* Tutorial 29: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1145), [Twitter 1](https://twitter.com/fgcoca/status/1066405170467221505), [Twitter 2](https://twitter.com/fgcoca/status/1066405173587783680), [Twitter 3](https://twitter.com/fgcoca/status/1066405176217673729), [Twitter 4](https://twitter.com/fgcoca/status/1066405176217673729), [Twitter 5](https://twitter.com/fgcoca/status/1066405178604179456), [Twitter 6](https://twitter.com/fgcoca/status/1066405180722298881) **[Completado]**
+* Total Bitpoints: 475 (+85)
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1067), [Twitter 1](https://twitter.com/fgcoca/status/1051179070552203268), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1081), [Twitter 2](https://twitter.com/fgcoca/status/1051179074050318337), [Twitter 3](https://twitter.com/fgcoca/status/1051179077502214144), [Twitter 4](https://twitter.com/fgcoca/status/1051179081012789254) **[Completado]**
+* Total Bitpoints: 455 (+85)
+* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1000), [Twitter 1](https://twitter.com/fgcoca/status/1042861130044121093), [Twitter 2](https://twitter.com/fgcoca/status/1043200945402859520), [Twitter 3](https://twitter.com/fgcoca/status/1043557366325755904), [Twitter 4](https://twitter.com/fgcoca/status/1043557369488330753) **[Completado]**. El ejercicio libre es muy bueno: +10 Bitpoints! (diseño de un soporte para el spiner)
+* Total Bitpoints: 435 (+75)
+* Tutorial 26: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/898), [Twitter](https://twitter.com/fgcoca/status/1036339342216708102) **[Completado]**
+* Tenía: 410 (+80)
+
 ## Ximo Catala (Ximocat)
 
 * Total Bitpoints: 520/520 (+465)
@@ -326,19 +340,6 @@ notas
 * Total Bitpoits: 2/4
 * Tutorial 1: 2/4. [Twitter](https://twitter.com/mrcatacroquer/status/1041815742482710528). Falta github
 * [Pidió permiso para acceder en la academia en la lista de Clonewars](https://groups.google.com/d/msg/fpga-wars-explorando-el-lado-libre/Nw-qtrgU0KA/hgCeXRAVCQAJ)
-
-## Federico Coca (@fgcoca)
-
-* Total Bitpoints: 495 (+85)
-* Tutorial 29: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1145), [Twitter 1](https://twitter.com/fgcoca/status/1066405170467221505), [Twitter 2](https://twitter.com/fgcoca/status/1066405173587783680), [Twitter 3](https://twitter.com/fgcoca/status/1066405176217673729), [Twitter 4](https://twitter.com/fgcoca/status/1066405176217673729), [Twitter 5](https://twitter.com/fgcoca/status/1066405178604179456), [Twitter 6](https://twitter.com/fgcoca/status/1066405180722298881) **[Completado]**
-* Total Bitpoints: 475 (+85)
-* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1067), [Twitter 1](https://twitter.com/fgcoca/status/1051179070552203268), [Github 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1081), [Twitter 2](https://twitter.com/fgcoca/status/1051179074050318337), [Twitter 3](https://twitter.com/fgcoca/status/1051179077502214144), [Twitter 4](https://twitter.com/fgcoca/status/1051179081012789254) **[Completado]**
-* Total Bitpoints: 455 (+85)
-* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1000), [Twitter 1](https://twitter.com/fgcoca/status/1042861130044121093), [Twitter 2](https://twitter.com/fgcoca/status/1043200945402859520), [Twitter 3](https://twitter.com/fgcoca/status/1043557366325755904), [Twitter 4](https://twitter.com/fgcoca/status/1043557369488330753) **[Completado]**. El ejercicio libre es muy bueno: +10 Bitpoints! (diseño de un soporte para el spiner)
-* Total Bitpoints: 435 (+75)
-* Tutorial 26: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/898), [Twitter](https://twitter.com/fgcoca/status/1036339342216708102) **[Completado]**
-* Tenía: 410 (+80)
-
 
 ## Juan Carlos Marín Giraldo
 
