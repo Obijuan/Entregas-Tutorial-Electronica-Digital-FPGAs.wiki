@@ -4,8 +4,10 @@ notas
 
 ## Santiago Ventura (@pinto_santisan, Makerventura)
 
-* Total Bitpoints: x/172
-* Tutorial 14: x/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1164), [Twitter 1](https://twitter.com/pinto_santisan/status/1073887919428067328), [Twitter 2](https://twitter.com/pinto_santisan/status/1073887921692991490), [Twitter 3](https://twitter.com/pinto_santisan/status/1073887924725391361), [Twitter 4](https://twitter.com/pinto_santisan/status/1073887926768025600), [Twitter 5](https://twitter.com/pinto_santisan/status/1073887928919736320), [Twitter 6](https://twitter.com/pinto_santisan/status/1073887930966372352). Falta ej. Libre
+(Pendientes ejercicios 14-21 en github)
+
+* Total Bitpoints: 172/172 (+14)
+* Tutorial 14: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1164), [Twitter 1](https://twitter.com/pinto_santisan/status/1073887919428067328), [Twitter 2](https://twitter.com/pinto_santisan/status/1073887921692991490), [Twitter 3](https://twitter.com/pinto_santisan/status/1073887924725391361), [Twitter 4](https://twitter.com/pinto_santisan/status/1073887926768025600), [Twitter 5](https://twitter.com/pinto_santisan/status/1073887928919736320), [Twitter 6](https://twitter.com/pinto_santisan/status/1073887930966372352). Falta ej. Libre: Tomados 3 bitpoints del crédito: **[Completado]**
 * Total Bitpoints: 158/158 (+17)
 * Tutorial 13: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1138), [Twitter 1](https://twitter.com/pinto_santisan/status/1063900109589700609), [Twitter 2](https://twitter.com/pinto_santisan/status/1063900111657406464), [Twitter 3](https://twitter.com/pinto_santisan/status/1063900113872044032), [Twitter 4](https://twitter.com/pinto_santisan/status/1063900116547977217), [Twitter 5](https://twitter.com/pinto_santisan/status/1063900119630778368), [Twitter 6](https://twitter.com/pinto_santisan/status/1063900122478768128). Falta Ejercicio libre. Tomamos del crédito **[Completado]**
 * Total Bitpoints: 140/140 (+20)
