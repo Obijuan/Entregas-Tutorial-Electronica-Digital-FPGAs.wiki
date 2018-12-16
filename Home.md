@@ -4,6 +4,8 @@ notas
 
 ## Juan Carlos Marín Giraldo
 
+* Total Bitpoints: 67/110
+* Tutorial 10: 13/16. [G+ 1](https://plus.google.com/105911752790638040983/posts/Kzov2yfZwnp), [G+ 2](https://plus.google.com/105911752790638040983/posts/JrB1V3taCUD), [G+ 3](https://plus.google.com/105911752790638040983/posts/9rjB8W63mwu), [G+ 4](https://plus.google.com/105911752790638040983/posts/HWwyKR3LtjK), [G+ 5](https://plus.google.com/105911752790638040983/posts/G4EtW7kyFcX), [G+ 6](https://plus.google.com/105911752790638040983/posts/Rb65Qc9oHPm), [G+ 7](https://plus.google.com/105911752790638040983/posts/gEQn94b2oh7). Falta Entrega por github.
 * Total Bitpoints: 54/94
 * Tutorial 9: 6/14. [G+](https://plus.google.com/105911752790638040983/posts/fdW86EfNrah), [G+ 2](https://plus.google.com/105911752790638040983/posts/VvsRnuLLw4i), [G+ 3](https://plus.google.com/105911752790638040983/posts/dHjQtWN7KQN), [G+ 4](https://plus.google.com/105911752790638040983/posts/6y63wbvR9Km), [G+ 5](https://plus.google.com/105911752790638040983/posts/fiGfHT2u7yc), [G+ 6](https://plus.google.com/105911752790638040983/posts/9fwogfiZrZ7). Falta Ej. libre. Falta entrega github
 * Total Bitpoints: 48/80
