@@ -2,6 +2,32 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Santiago Ventura (@pinto_santisan, Makerventura)
+
+* Total Bitpoints: x/172
+* Tutorial 14: x/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1164), [Twitter 1](https://twitter.com/pinto_santisan/status/1073887919428067328), [Twitter 2](https://twitter.com/pinto_santisan/status/1073887921692991490), [Twitter 3](https://twitter.com/pinto_santisan/status/1073887924725391361), [Twitter 4](https://twitter.com/pinto_santisan/status/1073887926768025600), [Twitter 5](https://twitter.com/pinto_santisan/status/1073887928919736320), [Twitter 6](https://twitter.com/pinto_santisan/status/1073887930966372352). Falta ej. Libre
+* Total Bitpoints: 158/158 (+17)
+* Tutorial 13: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1138), [Twitter 1](https://twitter.com/pinto_santisan/status/1063900109589700609), [Twitter 2](https://twitter.com/pinto_santisan/status/1063900111657406464), [Twitter 3](https://twitter.com/pinto_santisan/status/1063900113872044032), [Twitter 4](https://twitter.com/pinto_santisan/status/1063900116547977217), [Twitter 5](https://twitter.com/pinto_santisan/status/1063900119630778368), [Twitter 6](https://twitter.com/pinto_santisan/status/1063900122478768128). Falta Ejercicio libre. Tomamos del crédito **[Completado]**
+* Total Bitpoints: 140/140 (+20)
+* Tutorial 12: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1138), [Twitter 1](https://twitter.com/pinto_santisan/status/1063501841303044098), [Twitter 2](https://twitter.com/pinto_santisan/status/1063501843756658688), [Twitter 3](https://twitter.com/pinto_santisan/status/1063501849582624768), [Twitter 4](https://twitter.com/pinto_santisan/status/1063501849582624768), [Twitter 5](https://twitter.com/pinto_santisan/status/1063501851977547777), [Twitter 6](https://twitter.com/pinto_santisan/status/1063501857887277058), [Twitter 7](https://twitter.com/pinto_santisan/status/1063501860554842112), [Twitter 8](https://twitter.com/pinto_santisan/status/1063501863142739968) **[Completado]** Ejercicio libre muy bueno. Ha hecho muchas piezas: +30 Bitpoins!
+* Total Bitpoints: 114/124
+* Tutorial 11: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1089), [Twitter 1](https://twitter.com/pinto_santisan/status/1054864685097459712), [Twitter 2](https://twitter.com/pinto_santisan/status/1054864687291162624), [Twitter 3](https://twitter.com/pinto_santisan/status/1054864690147459073), [Twitter 4](https://twitter.com/pinto_santisan/status/1054864692726902786), [Twitter 5](https://twitter.com/pinto_santisan/status/1054864697655259137), [Twitter 6](https://twitter.com/pinto_santisan/status/1054864699874033664), [Twitter 7](https://twitter.com/pinto_santisan/status/1054864704265510912) **[Completado]**. Ejercicio libre muy bueno: **+6 Bitpoints** --> Se convalidan los libres de los tutoriales 4,5 y 6
+* Total Bitpoints: 100/110
+* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1086), [Twitter 1](https://twitter.com/pinto_santisan/status/1053988698998665216), [Twitter 2](https://twitter.com/pinto_santisan/status/1053988702349856768), [Twitter 3](https://twitter.com/pinto_santisan/status/1053988704837099521), [Twitter 4](https://twitter.com/pinto_santisan/status/1053988707529908224), [Twitter 5](https://twitter.com/pinto_santisan/status/1053988710080004096), [Twitter 6](https://twitter.com/pinto_santisan/status/1053988713045344257), [Twitter 7](https://twitter.com/pinto_santisan/status/1053988715511590912) **[Completado]**
+* Total Bitpoints: 84/94
+* Tutorial 9: 9/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1040), [Twitter](https://twitter.com/pinto_santisan/status/1046143437203013633)
+* Total Bitpoints: 75/80
+* Tutorial 8: 15/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1040), [Twitter hilo](https://twitter.com/pinto_santisan/status/1046049969709469696). Falta Ej. Libre
+* Total Bitpoints: 60/62
+* Tutorial 7: 9/11. [Twitter Ej1](https://twitter.com/pinto_santisan/status/1039022842971676672), [Vídeo 1](https://twitter.com/pinto_santisan/status/1039022845672742912), [Ej 2](https://twitter.com/pinto_santisan/status/1039023188817182720), [Vídeo 2](https://twitter.com/pinto_santisan/status/1039023191459602432), [Ej3](https://twitter.com/pinto_santisan/status/1039024131159846912), [Vídeo 3](https://twitter.com/pinto_santisan/status/1039024133273780226). [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1012). Falta ejercicio Libre
+* Total Bitpoints: 51/51
+* Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/942), [Ej1](https://twitter.com/pinto_santisan/status/1038711243052384258), [Video-1](https://twitter.com/pinto_santisan/status/1038711245661249537), [Ej2](https://twitter.com/pinto_santisan/status/1038722252169244672) , [Video-2](https://twitter.com/pinto_santisan/status/1038722254698373120), [Ej3](https://twitter.com/pinto_santisan/status/1038727349209112576), [Video-3](https://twitter.com/pinto_santisan/status/1038727351562108928). Ej. libre convalidado  **[Completado]** 
+* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/938), [Twitter 1](https://twitter.com/pinto_santisan/status/1038490414708338689). Ej. libre convalidado  **[Completado]** 
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/938), [Twitter 1](https://twitter.com/pinto_santisan/status/1038371517313241088). Ej. libre convalidado  **[Completado]** 
+* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/937), [Twitter](https://twitter.com/pinto_santisan/status/1038350187515858944) **[Completado]**
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/929), [Twitter](https://twitter.com/pinto_santisan/status/1038107799564238854) **[Completado]**
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/929), [Entrega twitter](https://twitter.com/pinto_santisan/status/1036335960970145794) **[Completado]**
+
 ## Juan Carlos Marín Giraldo
 
 * Total Bitpoints: 67/110
@@ -369,30 +395,6 @@ notas
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/981). No recibido nada por twitter
 * [Envío fallido en github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/976). No tengo su usuario de redes sociales
-
-## Santiago Ventura (@pinto_santisan, Makerventura)
-
-* Total Bitpoints: 158/158 (+17)
-* Tutorial 13: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1138), [Twitter 1](https://twitter.com/pinto_santisan/status/1063900109589700609), [Twitter 2](https://twitter.com/pinto_santisan/status/1063900111657406464), [Twitter 3](https://twitter.com/pinto_santisan/status/1063900113872044032), [Twitter 4](https://twitter.com/pinto_santisan/status/1063900116547977217), [Twitter 5](https://twitter.com/pinto_santisan/status/1063900119630778368), [Twitter 6](https://twitter.com/pinto_santisan/status/1063900122478768128). Falta Ejercicio libre. Tomamos del crédito **[Completado]**
-* Total Bitpoints: 140/140 (+20)
-* Tutorial 12: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1138), [Twitter 1](https://twitter.com/pinto_santisan/status/1063501841303044098), [Twitter 2](https://twitter.com/pinto_santisan/status/1063501843756658688), [Twitter 3](https://twitter.com/pinto_santisan/status/1063501849582624768), [Twitter 4](https://twitter.com/pinto_santisan/status/1063501849582624768), [Twitter 5](https://twitter.com/pinto_santisan/status/1063501851977547777), [Twitter 6](https://twitter.com/pinto_santisan/status/1063501857887277058), [Twitter 7](https://twitter.com/pinto_santisan/status/1063501860554842112), [Twitter 8](https://twitter.com/pinto_santisan/status/1063501863142739968) **[Completado]** Ejercicio libre muy bueno. Ha hecho muchas piezas: +30 Bitpoins!
-* Total Bitpoints: 114/124
-* Tutorial 11: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1089), [Twitter 1](https://twitter.com/pinto_santisan/status/1054864685097459712), [Twitter 2](https://twitter.com/pinto_santisan/status/1054864687291162624), [Twitter 3](https://twitter.com/pinto_santisan/status/1054864690147459073), [Twitter 4](https://twitter.com/pinto_santisan/status/1054864692726902786), [Twitter 5](https://twitter.com/pinto_santisan/status/1054864697655259137), [Twitter 6](https://twitter.com/pinto_santisan/status/1054864699874033664), [Twitter 7](https://twitter.com/pinto_santisan/status/1054864704265510912) **[Completado]**. Ejercicio libre muy bueno: **+6 Bitpoints** --> Se convalidan los libres de los tutoriales 4,5 y 6
-* Total Bitpoints: 100/110
-* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1086), [Twitter 1](https://twitter.com/pinto_santisan/status/1053988698998665216), [Twitter 2](https://twitter.com/pinto_santisan/status/1053988702349856768), [Twitter 3](https://twitter.com/pinto_santisan/status/1053988704837099521), [Twitter 4](https://twitter.com/pinto_santisan/status/1053988707529908224), [Twitter 5](https://twitter.com/pinto_santisan/status/1053988710080004096), [Twitter 6](https://twitter.com/pinto_santisan/status/1053988713045344257), [Twitter 7](https://twitter.com/pinto_santisan/status/1053988715511590912) **[Completado]**
-* Total Bitpoints: 84/94
-* Tutorial 9: 9/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1040), [Twitter](https://twitter.com/pinto_santisan/status/1046143437203013633)
-* Total Bitpoints: 75/80
-* Tutorial 8: 15/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1040), [Twitter hilo](https://twitter.com/pinto_santisan/status/1046049969709469696). Falta Ej. Libre
-* Total Bitpoints: 60/62
-* Tutorial 7: 9/11. [Twitter Ej1](https://twitter.com/pinto_santisan/status/1039022842971676672), [Vídeo 1](https://twitter.com/pinto_santisan/status/1039022845672742912), [Ej 2](https://twitter.com/pinto_santisan/status/1039023188817182720), [Vídeo 2](https://twitter.com/pinto_santisan/status/1039023191459602432), [Ej3](https://twitter.com/pinto_santisan/status/1039024131159846912), [Vídeo 3](https://twitter.com/pinto_santisan/status/1039024133273780226). [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1012). Falta ejercicio Libre
-* Total Bitpoints: 51/51
-* Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/942), [Ej1](https://twitter.com/pinto_santisan/status/1038711243052384258), [Video-1](https://twitter.com/pinto_santisan/status/1038711245661249537), [Ej2](https://twitter.com/pinto_santisan/status/1038722252169244672) , [Video-2](https://twitter.com/pinto_santisan/status/1038722254698373120), [Ej3](https://twitter.com/pinto_santisan/status/1038727349209112576), [Video-3](https://twitter.com/pinto_santisan/status/1038727351562108928). Ej. libre convalidado  **[Completado]** 
-* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/938), [Twitter 1](https://twitter.com/pinto_santisan/status/1038490414708338689). Ej. libre convalidado  **[Completado]** 
-* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/938), [Twitter 1](https://twitter.com/pinto_santisan/status/1038371517313241088). Ej. libre convalidado  **[Completado]** 
-* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/937), [Twitter](https://twitter.com/pinto_santisan/status/1038350187515858944) **[Completado]**
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/929), [Twitter](https://twitter.com/pinto_santisan/status/1038107799564238854) **[Completado]**
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/929), [Entrega twitter](https://twitter.com/pinto_santisan/status/1036335960970145794) **[Completado]**
 
 ## llmll (@FACOMJ)
 
