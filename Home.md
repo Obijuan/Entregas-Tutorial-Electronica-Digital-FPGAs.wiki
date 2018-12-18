@@ -2,9 +2,15 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
-## Santiago Ventura (@pinto_santisan, Makerventura)
+## Gerardo Gómez (clonehazard,chetosvsgeez )
 
-(Pendientes ejercicios 20-21 en github)
+* Total Bitpoints: 93/124
+* Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1165), [Twitter 1](https://twitter.com/clonehazard/status/1074205528887361536), [Twitter 2](https://twitter.com/clonehazard/status/1074206036809183233), [Twitter 3](https://twitter.com/clonehazard/status/1074209270412034048), [Twitter 4](https://twitter.com/clonehazard/status/1074247598205227008), [Twitter 5](https://twitter.com/clonehazard/status/1074250671531180032)
+* Total Bitpoints: 89/110
+* Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1155),[Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665), [Twitter 2](https://twitter.com/clonehazard/status/1072427405955002368). Falta ej. Libre
+* Tenía 76 Bitpoints
+
+## Santiago Ventura (@pinto_santisan, Makerventura)
 
 * Total Bitpoints: 299/320
 * Tutorial 21: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1164), [Twitter 1](https://twitter.com/pinto_santisan/status/1074270470957137920), [Twitter 2](https://twitter.com/pinto_santisan/status/1074270474581041152), [Twitter 3](https://twitter.com/pinto_santisan/status/1074270478066421760), [Twitter 4](https://twitter.com/pinto_santisan/status/1074270480629141504). Falta Ej. Libre
@@ -180,12 +186,6 @@ notas
 * Total Bitpoints: 410 (+13)
 * Aportación de bloques timer: +10. [Github](https://github.com/FPGAwars/icestudio-blocks/pull/6)
 * Tenía: 410 (+3)
-
-## Gerardo Gómez (clonehazard,chetosvsgeez )
-
-* Total Bitpoints: 89/110
-* Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1155),[Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665), [Twitter 2](https://twitter.com/clonehazard/status/1072427405955002368). Falta ej. Libre
-* Tenía 76 Bitpoints
 
 ## Augusto Galilei
 
