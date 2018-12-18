@@ -6,6 +6,8 @@ notas
 
 (Pendientes ejercicios 14-21 en github)
 
+* Total Bitpoints: 239/240
+* Tutorial 17: 19/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1164), [Twitter 1](https://twitter.com/pinto_santisan/status/1073890527903387648), [Twitter 2](https://twitter.com/pinto_santisan/status/1073890529929244672), [Twitter 3](https://twitter.com/pinto_santisan/status/1073890532055760896), [Twitter 4](https://twitter.com/pinto_santisan/status/1073890534069030913), [Twitter 5](https://twitter.com/pinto_santisan/status/1073890537340579842), [Twitter 6](https://twitter.com/pinto_santisan/status/1073890540922593280). Falta Ej. Libre. Tomados 4 Bitpoints del crédito
 * Total Bitpoints: 220/220 (+4)
 * Tutorial 16: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1164), [Twitter 1](https://twitter.com/pinto_santisan/status/1073889655416868865), [Twitter 2](https://twitter.com/pinto_santisan/status/1073889659657351169), [Twitter 3](https://twitter.com/pinto_santisan/status/1073889665495769089), [Twitter 5](https://twitter.com/pinto_santisan/status/1073890534069030913), [Twitter 6](https://twitter.com/pinto_santisan/status/1073890529929244672), [Twitter 7](https://twitter.com/pinto_santisan/status/1073889667383259136) Falta Ej. libre: Tomados 5 puntos del crédito **[Completado]** 
 * Total Bitpoints: 195/195 (+9)
