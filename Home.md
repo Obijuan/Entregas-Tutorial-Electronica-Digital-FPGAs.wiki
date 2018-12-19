@@ -2,6 +2,16 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Joaquín Cubillo (jcubilloarr)
+
+* Total Bitpoints: 475 (+10)
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1166), [Twitter 1](https://twitter.com/joaquin_cubillo/status/1075113603022422016) **[Completado]**
+* Total Bitpoints: 455 (+10)
+* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1048), [Twitter](https://twitter.com/joaquin_cubillo/status/1046784563438120960) **[Completado]**
+* Total Bitpoints: 435 (+10)
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/979), [Twitter](https://twitter.com/joaquin_cubillo/status/1041250101862297602) **[Completado]**
+* Tenía 410 (+10)
+
 ## Ximo Catala (Ximocat)
 
 * Total Bitpoints: 520/520 (+545)
@@ -807,14 +817,6 @@ notas
 * Total Bitpoints: 0/4
 * Tutorial 1: 0/0. **No entregado**. No le encuentro en twitter
 * Usa la **Alhambra II**
-
-## Joaquín Cubillo (jcubilloarr)
-
-* Total Bitpoints: 455 (+10)
-* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1048), [Twitter](https://twitter.com/joaquin_cubillo/status/1046784563438120960) **[Completado]**
-* Total Bitpoints: 435 (+10)
-* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/979), [Twitter](https://twitter.com/joaquin_cubillo/status/1041250101862297602) **[Completado]**
-* Tenía 410 (+10)
 
 ## Sergio GM (@sergonau, sergomo)
  
