@@ -4,6 +4,8 @@ notas
 
 ## Eduardo Álvarez (@Eduardo42, ceciliorubes)
 
+* Total Bitpoints: x/172
+* Tutorial 14: x/14. Pendiente
 * Total Bitpoints: 136/158
 * Tutorial 13: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1128), [Twitter 1](https://twitter.com/Eduardo42462446/status/106028482458911536128), [Twitter 2](https://twitter.com/Eduardo42462446/status/1060285306329616384), [Twitter 3](https://twitter.com/Eduardo42462446/status/1060285406292467714), [Twitter 4](https://twitter.com/Eduardo42462446/status/1060285993113321473), [Twitter 5](https://twitter.com/Eduardo42462446/status/1060286092841226240), [Twitter 6](https://twitter.com/Eduardo42462446/status/1060286453685608449), [Twitter 7](https://twitter.com/Eduardo42462446/status/1060289321465462790), [Twitter 8](https://twitter.com/Eduardo42462446/status/1060289915546681345) **[Completado]**
 * Total Bitpoints: 118/140
