@@ -4,6 +4,8 @@ notas
 
 ## Augusto Galilei
 
+(Pendiente entrega de iconos)
+
 * Total Bitpoints: 280/340
 * Tutorial 21: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1168), [Twitter](https://twitter.com/AugustoGalilei/status/1075602175995338753), [Twitter 2](https://twitter.com/AugustoGalilei/status/1075602853509648384). Falta Ej. Libre
 * Total Bitpoints: 265/300
