@@ -44,8 +44,8 @@ notas
 * Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110),[Twitter](https://twitter.com/AugustoGalilei/status/1052337419633098753), [Twitter 2](https://twitter.com/AugustoGalilei/status/1052337753948647425), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052337926011416576). Falta Ej. Libre.
 * Total Bitpoints: 26/31
 * Tutorial 4: 8/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110), [Twitter 1](https://twitter.com/AugustoGalilei/status/1051792293576015872), [Twitter 2](https://twitter.com/AugustoGalilei/status/1051798435320524803), [Twitter 3](https://twitter.com/AugustoGalilei/status/1052331487675203584). Falta Ej. Libre
-* Total Bitpoins: 18/21
-* Tutorial 3: 8/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110), [Twitter](https://twitter.com/AugustoGalilei/status/1055565856984449024). Ejercicios 2 y 3 convalidados. Falta Ej. libre
+* Total Bitpoins: 21/21
+* Tutorial 3: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1110), [Twitter](https://twitter.com/AugustoGalilei/status/1055565856984449024). Ejercicios 2 y 3 convalidados. Ej. Libre convalidado **Completado**
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/commit/3e2199db3c3964179e0d5437444ef764fa1c66a0), [Twitter 1](https://twitter.com/AugustoGalilei/status/1051641718884438016), [Twitter 2](https://twitter.com/AugustoGalilei/status/1051641891601768454) **Completado** (entrega extraña en github. No me queda claro cómo lo ha hecho...)
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1116), [Twitter](https://twitter.com/AugustoGalilei/status/1055509924585897985) **Completado**
