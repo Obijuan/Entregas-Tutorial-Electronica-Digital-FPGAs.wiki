@@ -4,7 +4,7 @@ notas
 
 ## Augusto Galilei
 
-(Pendiente asignar bitpoints en el rango)
+(Revisar, parece que hay un error con los puntos máximos...)
 
 * Total Bitpoints: 335/340
 * [Entrega de 11 iconos](https://github.com/FPGAwars/icestudio-block-icons/pull/20). [Twitter](https://twitter.com/AugustoGalilei/status/1075606611224338432) +55 Bitpoints! Usados para convalidar ejercicios libres anteriores
