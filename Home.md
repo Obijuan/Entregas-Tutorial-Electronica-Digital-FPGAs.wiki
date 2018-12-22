@@ -2,6 +2,32 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Josep Montoliu (Klarojms)
+
+* **[Curso Completado]**
+* Total Bitpoints: 600 (+20)
+* **Es el segundo en completar el curso!**
+* **Es el primero en alcanzar el rango de Jedi N3**
+* Total Bitpoints: 520 (+100)
+* Tutorial 30: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1152) **[Completado]**
+* Total Bipoints: 495 (+100)
+* [Ejercicio libre T29](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1129). +20 Bitpoints! Es una pasada!!
+* Total Bitpoints: 495 (+80)
+* Tutorial 29: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1117). Tomados 5 Bitpoints del crédito, por el ejercicio libre
+* Total Bitpoints: 475 (+85)
+* [Entrega de icono](https://github.com/FPGAwars/icestudio-block-icons/pull/16): +5 Bitpoints
+* [Entrega de componente](https://github.com/FPGAwars/icestudio-blocks/pull/13): +10 Bitpoints
+* Total Bitpoints: 475 (+70)
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1085) **[Completado]**
+* Total Bitpoints: 455 (+70) 
+* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1036) **[Completado]**
+* [Entrega de icono de bloque](https://github.com/FPGAwars/icestudio-block-icons/pull/11). **Icestudio-block-icons**. +5 Bitpoints
+* Total Bitpoints: 435 (+65)
+* [Entrega de bloque](https://github.com/FPGAwars/icestudio-blocks/pull/7). **Icestudio-blocks**. +5 Bitpoints
+* Total Bitpoints: 435 (+60)
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/917) **[Completado]**. Ejercicio libre muy bueno: +7 Bitpoints
+* Tenía: 410 (+53)
+
 ## Luis Alonso (@luisenberlin)
 
 (Pendiente: Recibir la entrega github del tutorial 12)
@@ -317,29 +343,6 @@ notas
 * Total Bitpoints: 320/320
 * Tutorial 21: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/899), [Twitter](https://twitter.com/gut_mart/status/1036351373187723269), [Twitter, Ej3](https://twitter.com/gut_mart/status/1036351647243546625), [Twitter, Ej2](https://twitter.com/gut_mart/status/1036352153424748544) **[Completado]**
 * Tenia: 300/300 (T20)
-
-## Josep Montoliu (Klarojms)
-
-* **Es el primero en alcanzar el rango de Jedi N3**
-* Total Bitpoints: 520 (+100)
-* Tutorial 30: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1152) **[Completado]**
-* Total Bipoints: 495 (+100)
-* [Ejercicio libre T29](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1129). +20 Bitpoints! Es una pasada!!
-* Total Bitpoints: 495 (+80)
-* Tutorial 29: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1117). Tomados 5 Bitpoints del crédito, por el ejercicio libre
-* Total Bitpoints: 475 (+85)
-* [Entrega de icono](https://github.com/FPGAwars/icestudio-block-icons/pull/16): +5 Bitpoints
-* [Entrega de componente](https://github.com/FPGAwars/icestudio-blocks/pull/13): +10 Bitpoints
-* Total Bitpoints: 475 (+70)
-* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1085) **[Completado]**
-* Total Bitpoints: 455 (+70) 
-* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1036) **[Completado]**
-* [Entrega de icono de bloque](https://github.com/FPGAwars/icestudio-block-icons/pull/11). **Icestudio-block-icons**. +5 Bitpoints
-* Total Bitpoints: 435 (+65)
-* [Entrega de bloque](https://github.com/FPGAwars/icestudio-blocks/pull/7). **Icestudio-blocks**. +5 Bitpoints
-* Total Bitpoints: 435 (+60)
-* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/917) **[Completado]**. Ejercicio libre muy bueno: +7 Bitpoints
-* Tenía: 410 (+53)
 
 ## Talud08 (@javivicen)
 
