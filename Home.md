@@ -28,7 +28,7 @@ notas
 * [Aportación de 13 iconos](https://github.com/FPGAwars/icestudio-block-icons/pull/19) +65 
 * [Aportación de 3 bloques](https://github.com/FPGAwars/icestudio-blocks/pull/16). +15 Bitpoints! ¡Gracias!
 * Total Bitpoints: 520/520 (+465)
-* Tutorial 30: 25/25, [Github](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie), [Twitter 1](https://twitter.com/ximocatala/status/1072970721171832836) **[Completado]**
+* Tutorial 30: 25/25, [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1162), [Twitter 1](https://twitter.com/ximocatala/status/1072970721171832836) **[Completado]**
 * Total Bitponits: 495/495 (+465)
 * [Aportación de 24 iconos para bloques](https://github.com/FPGAwars/icestudio-block-icons/pull/17)
 * Total Bitponits: 495/495 (+270)
