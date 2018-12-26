@@ -4,8 +4,8 @@ notas
 
 ## Roberto del campo (@Robertodcrsj, robertou2)
 
-* Total Bitpoints: 495/495 (+5)
-* Tutorial 29: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1175), [Twitter 1](https://twitter.com/Robertodcrsj/status/1076929436182855680) **[Completado]**
+* Total Bitpoints: 495/495 (+20)
+* Tutorial 29: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1175), [Twitter 1](https://twitter.com/Robertodcrsj/status/1076929436182855680). Ejercicio libre muy bueno +15 Bitpoints! **[Completado]**
 * Total Bitpoints: 475/475 (+5)
 * Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1062), [Twitter 1](https://twitter.com/Robertodcrsj/status/1050497502091337737), [Twitter 2](https://twitter.com/Robertodcrsj/status/1050715410750951424) **[Completado]** El ej. Libre está muy bien: Un contador de cuenta atrás. +5 Bitpoints!
 * Total Bitpoints: 455/455
