@@ -2,6 +2,37 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Roberto del campo (@Robertodcrsj, robertou2)
+
+* Total Bitpoints: 495/495 (+5)
+* Tutorial 29: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1175), [Twitter 1](https://twitter.com/Robertodcrsj/status/1076929436182855680) **[Completado]**
+* Total Bitpoints: 475/475 (+5)
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1062), [Twitter 1](https://twitter.com/Robertodcrsj/status/1050497502091337737), [Twitter 2](https://twitter.com/Robertodcrsj/status/1050715410750951424) **[Completado]** El ej. Libre está muy bien: Un contador de cuenta atrás. +5 Bitpoints!
+* Total Bitpoints: 455/455
+* [Ejercicio libre adicional, twiter](https://twitter.com/Robertodcrsj/status/1046303727500570624) +5 Bitpoints!
+* Total Bitpoints: 450/455
+* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1037), [Twitter](https://twitter.com/Robertodcrsj/status/1045956612026978304) **[Completado]** 
+* Total Bitpoints: 430/435
+* [Entrega de 3 bloques](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/974): +30 Bitpoints
+* Total Bitpoints: 400/435
+* Tutorial 26: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/947), [Twitter](https://twitter.com/Robertodcrsj/status/1038856544090300418). Falta Ej. Libre
+* Total Bitpoints: 380/410
+* Tutorial 25: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/941), [Twitter](https://twitter.com/Robertodcrsj/status/1038702037775601666). Falta Ej. Libre
+* Total Bitpoints: 360/385
+* Tutorial 24: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/920), [Twitter 1](https://twitter.com/Robertodcrsj/status/1037410072811511815). Falta Ej. Libre
+* Total Bitpoints: 340/360
+* Tutorial 23: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/906), [Twitter](https://twitter.com/Robertodcrsj/status/1036672251385585666). Falta ejercicio libre
+* Total Bitpoints: 325/340
+* Tutorial 22: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/895), [Entrega twitter](https://twitter.com/Robertodcrsj/status/1036173277998264320), [Ejercicio libre](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/960) +15 Bitpoints! Convalidado por los ejercicios libres de los tutoriales 22, 21 y 20 **[Completado]** 
+* Tutorial 21: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/895), [Entrega twitter](https://twitter.com/Robertodcrsj/status/1036172694285414401) **[Completado]** 
+* Tutorial 20: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/890), [Entrega twitter](https://twitter.com/Robertodcrsj/status/1035571326436732932)  **[Completado]**
+* Total Bitpoints: 265/280
+* Tutorial 19: 15/20. [Entrega twiter](https://twitter.com/Robertodcrsj/status/1035571008852447232). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/890). Falta ejercicio libre
+* Total Bitpoints: 250
+* Premio por **veteranía** y **constancia**: +30 bitpoints (los correspondientes a todos los ejercicios libres del primer curso de la Academia Jedi de Hardware)
+* Tenía: 220
+
+
 ## Augusto Galilei
 
 * Total Bitpoints: 360/360 (+15)
@@ -763,35 +794,6 @@ notas
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1029). No encuentro entrega por twitter. **[Completado]** 
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/970), [Twitter](https://twitter.com/jorgesanzs/status/1040167595796779008)  **[Completado]**
-
-## Roberto del campo (@Robertodcrsj, robertou2)
-
-* Total Bitpoints: 475/475 (+5)
-* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1062), [Twitter 1](https://twitter.com/Robertodcrsj/status/1050497502091337737), [Twitter 2](https://twitter.com/Robertodcrsj/status/1050715410750951424) **[Completado]** El ej. Libre está muy bien: Un contador de cuenta atrás. +5 Bitpoints!
-* Total Bitpoints: 455/455
-* [Ejercicio libre adicional, twiter](https://twitter.com/Robertodcrsj/status/1046303727500570624) +5 Bitpoints!
-* Total Bitpoints: 450/455
-* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1037), [Twitter](https://twitter.com/Robertodcrsj/status/1045956612026978304) **[Completado]** 
-* Total Bitpoints: 430/435
-* [Entrega de 3 bloques](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/974): +30 Bitpoints
-* Total Bitpoints: 400/435
-* Tutorial 26: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/947), [Twitter](https://twitter.com/Robertodcrsj/status/1038856544090300418). Falta Ej. Libre
-* Total Bitpoints: 380/410
-* Tutorial 25: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/941), [Twitter](https://twitter.com/Robertodcrsj/status/1038702037775601666). Falta Ej. Libre
-* Total Bitpoints: 360/385
-* Tutorial 24: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/920), [Twitter 1](https://twitter.com/Robertodcrsj/status/1037410072811511815). Falta Ej. Libre
-* Total Bitpoints: 340/360
-* Tutorial 23: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/906), [Twitter](https://twitter.com/Robertodcrsj/status/1036672251385585666). Falta ejercicio libre
-* Total Bitpoints: 325/340
-* Tutorial 22: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/895), [Entrega twitter](https://twitter.com/Robertodcrsj/status/1036173277998264320), [Ejercicio libre](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/960) +15 Bitpoints! Convalidado por los ejercicios libres de los tutoriales 22, 21 y 20 **[Completado]** 
-* Tutorial 21: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/895), [Entrega twitter](https://twitter.com/Robertodcrsj/status/1036172694285414401) **[Completado]** 
-* Tutorial 20: 20/20. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/890), [Entrega twitter](https://twitter.com/Robertodcrsj/status/1035571326436732932)  **[Completado]**
-* Total Bitpoints: 265/280
-* Tutorial 19: 15/20. [Entrega twiter](https://twitter.com/Robertodcrsj/status/1035571008852447232). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/890). Falta ejercicio libre
-* Total Bitpoints: 250
-* Premio por **veteranía** y **constancia**: +30 bitpoints (los correspondientes a todos los ejercicios libres del primer curso de la Academia Jedi de Hardware)
-* Tenía: 220
-
 
 ## Josep Plana (@JosepRPlana, xv5004)
 
