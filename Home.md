@@ -5,8 +5,8 @@ notas
 
 ## Santiago Ventura (@pinto_santisan, Makerventura)
 
-* Total Bitpoints: 374/385
-* Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1178), [Twitter 1](https://twitter.com/pinto_santisan/status/1078015819685249024), [Twitter 2](https://twitter.com/pinto_santisan/status/1078015821820186626), [Twitter 3](https://twitter.com/pinto_santisan/status/1078015826207354880), [Twitter 4](https://twitter.com/pinto_santisan/status/1078015828401053696), [Twitter 5](https://twitter.com/pinto_santisan/status/1078015833933340673), [Twitter 6](https://twitter.com/pinto_santisan/status/1078015836416290817), [Twitter 7](https://twitter.com/pinto_santisan/status/1078015839780118529), [Twitter 8](https://twitter.com/pinto_santisan/status/1078015844926537729). El Ej. libre es muy bueno! +10 bitpoints por el bloque. +10 Bitpoints adicionales por el Ej libre **[Completado]**
+* Total Bitpoints: 385/385
+* Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1178), [Twitter 1](https://twitter.com/pinto_santisan/status/1078015819685249024), [Twitter 2](https://twitter.com/pinto_santisan/status/1078015821820186626), [Twitter 3](https://twitter.com/pinto_santisan/status/1078015826207354880), [Twitter 4](https://twitter.com/pinto_santisan/status/1078015828401053696), [Twitter 5](https://twitter.com/pinto_santisan/status/1078015833933340673), [Twitter 6](https://twitter.com/pinto_santisan/status/1078015836416290817), [Twitter 7](https://twitter.com/pinto_santisan/status/1078015839780118529), [Twitter 8](https://twitter.com/pinto_santisan/status/1078015844926537729). El Ej. libre es muy bueno! +10 bitpoints por el bloque. +20 Bitpoints adicionales por el Ej libre. +1 Bitpoints para alcanzar la máxima puntuación, que se la merece por el trabajo **[Completado]**
 * Total Bitpoints: 329/360
 * Tutorial 23: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1173). No encuentro entregas por twitter. Falta Ej. Libre
 * Total Bitpoints: 314/340
