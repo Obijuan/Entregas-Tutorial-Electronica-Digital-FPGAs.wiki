@@ -4,8 +4,8 @@ notas
 
 ## Fernando Brea (@fernando_brea)
 
-* Total Bitpoints: x/360
-* Tutorial 23: x/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1177), [Twitter 1](https://twitter.com/fernando_brea/status/1077862643027927040)
+* Total Bitpoints: 360/360 (+55)
+* Tutorial 23: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1177), [Twitter 1](https://twitter.com/fernando_brea/status/1077862643027927040). Ej. Libre convalidad por la edición de los vídeos **[Completado]**
 * Total Bitpoints: 340/340 (+55)
 * Tutorial 22: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1172), [Twitter 1](https://twitter.com/fernando_brea/status/1076419030242811905). Ej. Libre convalidado por la edición de los vídeos. Ejercicios muy buenos. +5 Bitpoints! **[Completado]** 
 * Total Bitpoints: 320/320 (+50)
