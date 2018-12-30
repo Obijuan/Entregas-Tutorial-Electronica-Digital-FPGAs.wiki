@@ -4,6 +4,8 @@ notas
 
 ## Augusto Galilei
 
+* Total Bitpoints: x/385
+* Tutorial 24: x/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1179), [Twitter 1](https://twitter.com/AugustoGalilei/status/1078057689664622592), [Twitter 2](https://twitter.com/AugustoGalilei/status/1078062392154693632), [Twitter 3](https://twitter.com/AugustoGalilei/status/1078652508107694080)
 * Total Bitpoints: 360/360 (+15)
 * Tutorial 23: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1174), [Twitter 1](https://twitter.com/AugustoGalilei/status/1077543072458858496), [Twitter 2](https://twitter.com/AugustoGalilei/status/1077546225254256641). Ej. Libre convalidado (tomados 5 Bitpoints del crédito) **[Completado]**
 * Total Bitpoints: 340/340 (+20)
