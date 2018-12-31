@@ -4,8 +4,8 @@ notas
 
 ## Luis Alonso (@luisenberlin)
 
-* Total Bitpoints: 172/172
-* Tutorial 14: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1185), [Twitter 1](https://twitter.com/luisenberlin/status/1079711925066448898), [Twitter 2](https://twitter.com/luisenberlin/status/1079711930070257666), [Twitter 3](https://twitter.com/luisenberlin/status/1079711935254462464), [Twitter 4](https://twitter.com/luisenberlin/status/1079711937485828096)  **[Completado]**
+* Total Bitpoints: 172/172 (+5)
+* Tutorial 14: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1185), [Twitter 1](https://twitter.com/luisenberlin/status/1079711925066448898), [Twitter 2](https://twitter.com/luisenberlin/status/1079711930070257666), [Twitter 3](https://twitter.com/luisenberlin/status/1079711935254462464), [Twitter 4](https://twitter.com/luisenberlin/status/1079711937485828096). Ej libre muy bueno: +5 Bitpoints  **[Completado]**
 * Total Bitpoints: 158/158
 * Tutorial 13: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1170), [Twitter 1](https://twitter.com/luisenberlin/status/1076045351608553473), [Twitter 2](https://twitter.com/luisenberlin/status/1076045346445422592), [Twitter 3](https://twitter.com/luisenberlin/status/1076045348873924608), [Twitter 4](https://twitter.com/luisenberlin/status/1076045351608553473) **[Completado]**
 * Total Bitpoints: 140/140. 
