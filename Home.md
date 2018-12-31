@@ -455,6 +455,7 @@ notas
 
 ## Andrés (@Avarez_)
 
+* Tutorial 31: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1182)
 * Total Bitpoints: 520 (+40)
 * Tutorial 30: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1160), [Twitter 1](https://twitter.com/avarez_/status/1072837937241444354), [Twitter 2](https://twitter.com/avarez_/status/1072838115771981824), [Twitter 3](https://twitter.com/avarez_/status/1072838312199680000), [Twitter 4](https://twitter.com/avarez_/status/1072839815501107200) **[Completado]** Ejercicio libre muy bueno! +22 Bitpoints!
 * Total Bitpoints: 495 (+18)
