@@ -4,8 +4,8 @@ notas
 
 ## Augusto Galilei
 
-* Total Bitpoints: x/410
-* Tutorial 25: x/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1184), [Twitter 1](https://twitter.com/AugustoGalilei/status/1079587864420204550), [Twitter 2](https://twitter.com/AugustoGalilei/status/1079588574146768896)
+* Total Bitpoints: 410/410 (+30)
+* Tutorial 25: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1184), [Twitter 1](https://twitter.com/AugustoGalilei/status/1079587864420204550), [Twitter 2](https://twitter.com/AugustoGalilei/status/1079588574146768896)
 * Total Bitpoints: 385/385 (+30)
 * Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1179), [Twitter 1](https://twitter.com/AugustoGalilei/status/1078057689664622592), [Twitter 2](https://twitter.com/AugustoGalilei/status/1078062392154693632), [Twitter 3](https://twitter.com/AugustoGalilei/status/1078652508107694080). Dos Ej. libres. +5 Por el segundo ej libre. +10 Por el nuevo bloque  **[Completado]**
 * Total Bitpoints: 360/360 (+15)
