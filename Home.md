@@ -4,6 +4,9 @@ notas
 
 ## Augusto Galilei
 
+* Total Bitpoints: 410/410 (+40)
+* [Entregado icono](https://github.com/FPGAwars/icestudio-block-icons/pull/21)
+* [Entregado bloque](https://github.com/FPGAwars/icestudio-blocks/pull/18). +5 Bitpoints!
 * Total Bitpoints: 410/410 (+30)
 * Tutorial 25: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1184), [Twitter 1](https://twitter.com/AugustoGalilei/status/1079587864420204550), [Twitter 2](https://twitter.com/AugustoGalilei/status/1079588574146768896)
 * Total Bitpoints: 385/385 (+30)
