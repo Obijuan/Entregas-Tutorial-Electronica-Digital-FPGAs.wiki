@@ -4,8 +4,8 @@ notas
 
 ## llmll (@FACOMJ)
 
-* Total Bitpoints: x/495
-* Tutorial 29: x/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1183), [Twitter 1](https://twitter.com/FACOMJ/status/1079517057207549952), [Twitter 2](https://twitter.com/FACOMJ/status/1079518656378343424), [Twitter 3](https://twitter.com/FACOMJ/status/1079518850041954306). Falta Ej. Libre
+* Total Bitpoints: 380/495
+* Tutorial 29: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1183), [Twitter 1](https://twitter.com/FACOMJ/status/1079517057207549952), [Twitter 2](https://twitter.com/FACOMJ/status/1079518656378343424), [Twitter 3](https://twitter.com/FACOMJ/status/1079518850041954306). Falta Ej. Libre
 * Total Bitpoints: 365/475
 * Tutorial 28: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1137), [Twitter 1](https://twitter.com/FACOMJ/status/1063454633753001985), [Twitter 2](https://twitter.com/FACOMJ/status/1063455656819200001). Falta Ej. Libre
 * Total Bitpoints: 350/455
