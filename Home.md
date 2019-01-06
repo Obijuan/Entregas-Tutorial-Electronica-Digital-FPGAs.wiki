@@ -4,8 +4,8 @@ notas
 
 ## Augusto Galilei
 
-* Total Bitpoints: x/435
-* Tutorial 26: x/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1186), [Twitter 1](https://twitter.com/AugustoGalilei/status/1080129089447649281), [Twitter 2](https://twitter.com/AugustoGalilei/status/1080130417620148226), [Twitter 3](https://twitter.com/AugustoGalilei/status/1080175023388852224)
+* Total Bitpoints: 435/435 (+35)
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1186), [Twitter 1](https://twitter.com/AugustoGalilei/status/1080129089447649281), [Twitter 2](https://twitter.com/AugustoGalilei/status/1080130417620148226), [Twitter 3](https://twitter.com/AugustoGalilei/status/1080175023388852224) **[Completado]**
 * Total Bitpoints: 410/410 (+40)
 * [Entregado icono](https://github.com/FPGAwars/icestudio-block-icons/pull/21)
 * [Entregado bloque](https://github.com/FPGAwars/icestudio-blocks/pull/18). +5 Bitpoints!
