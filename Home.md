@@ -1,6 +1,7 @@
 notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
+(Dar bitpoints a chuxman: https://twitter.com/MrChuxMan/status/1082156409763041280)
 
 ## Gerardo Gómez (clonehazard,chetosvsgeez )
 
