@@ -6,7 +6,7 @@ notas
 ## Jorge Lobo (Lobotic)
 
 * Total Bitpoints: 280/280 (+5)
-* Tutorial 19: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1191), [Twitter](https://twitter.com/lobo_tic/status/1081628210394214401), [twitter 2](https://twitter.com/lobo_tic/status/1081630078780563458) **[Completado]**
+* Tutorial 19: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1191), [Twitter](https://twitter.com/lobo_tic/status/1081628210394214401), [twitter 2](https://twitter.com/lobo_tic/status/1081630078780563458). Ej. Libre MUY BUENO! +5 Bitpoints! Escudo de la Universidad de Hardware Libre **[Completado]**
 * Tenía 260 Bitpoints. Ultima entrega: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/822)
 
 ##  Manu (@mrcatacroquer)
