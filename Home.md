@@ -5,7 +5,7 @@ notas
 
 ## ChuxMan
 
-* Total Bitpoints: 3/10
+* Total Bitpoints: 4/10
 * Tutorial 2: 3/6. [Twitter](https://twitter.com/MrChuxMan/status/1082156409763041280). Falta Entrega github
 * Tutorial 1: no
 * Pantallazo en Twitter. 
