@@ -5,10 +5,10 @@ notas
 
 ## Santiago Ventura (@pinto_santisan, Makerventura)
 
-* Total Bitpoints: 435/435 (+20)
+* Total Bitpoints: 435/435 (+30)
 * [Entrega de bloque + SVG](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1195): +10 Bitpoints
-* Total Bitpoints: 435/435 (+10)
-* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1195), [Twitter 1](https://twitter.com/pinto_santisan/status/1082221287261593601), [Twitter 2](https://twitter.com/pinto_santisan/status/1082221289220304897), [Twitter 3](https://twitter.com/pinto_santisan/status/1082221291166490629), [Twitter 4](https://twitter.com/pinto_santisan/status/1082221293360107520), [Twitter 5](https://twitter.com/pinto_santisan/status/1082221295302070272), [Twitter 6](https://twitter.com/pinto_santisan/status/1082221299915804672), [Twitter 7](https://twitter.com/pinto_santisan/status/1082221303657127936) **[Completado]**
+* Total Bitpoints: 435/435 (+20)
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1195), [Twitter 1](https://twitter.com/pinto_santisan/status/1082221287261593601), [Twitter 2](https://twitter.com/pinto_santisan/status/1082221289220304897), [Twitter 3](https://twitter.com/pinto_santisan/status/1082221291166490629), [Twitter 4](https://twitter.com/pinto_santisan/status/1082221293360107520), [Twitter 5](https://twitter.com/pinto_santisan/status/1082221295302070272), [Twitter 6](https://twitter.com/pinto_santisan/status/1082221299915804672), [Twitter 7](https://twitter.com/pinto_santisan/status/1082221303657127936). Ej libre es muy bueno: +10 Bitpoints **[Completado]**
 * Total Bitpoints: 410/410 (+10)
 * Tutorial 25: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1187), [Twitter 1](https://twitter.com/pinto_santisan/status/1080203201352265728), [Twitter 2](https://twitter.com/pinto_santisan/status/1080203203839492096), [Twitter 3](https://twitter.com/pinto_santisan/status/1080203205957615616), [Twitter 4](https://twitter.com/pinto_santisan/status/1080203208528719878), [Twitter 5](https://twitter.com/pinto_santisan/status/1080203210638458880), [Twitter 6](https://twitter.com/pinto_santisan/status/1080203212978880513), [Twitter 7](https://twitter.com/pinto_santisan/status/1080203215013117953), [Twitter 8](https://twitter.com/pinto_santisan/status/1080203217600954368). Ej libre muy bueno! +10 Bitpoints! **[Completado]**
 * Total Bitpoints: 385/385
