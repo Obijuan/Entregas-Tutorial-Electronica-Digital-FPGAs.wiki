@@ -3,6 +3,12 @@ notas
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 (Dar bitpoints a chuxman: https://twitter.com/MrChuxMan/status/1082156409763041280)
 
+## Jorge Lobo (Lobotic)
+
+* Total Bitpoints: x/280
+* Tutorial 19: x/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1191), [Twitter](https://twitter.com/lobo_tic/status/1081628210394214401), [twitter 2](https://twitter.com/lobo_tic/status/1081630078780563458)
+* Tenía 260 Bitpoints. 
+
 ##  Manu (@mrcatacroquer)
 
 * Total Bitpoints: 144/172
