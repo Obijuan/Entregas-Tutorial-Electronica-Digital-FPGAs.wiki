@@ -3,6 +3,14 @@ notas
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 (Dar bitpoints a chuxman: https://twitter.com/MrChuxMan/status/1082156409763041280)
 
+## ChuxMan
+
+* Total Bitpoints: 3/10
+* Tutorial 2: 3/6. [Twitter](https://twitter.com/MrChuxMan/status/1082156409763041280). Falta Entrega github
+* Tutorial 1: no
+* Pantallazo en Twitter. 
+* Tenía: 1 Bitpoint (por una entrega de un pantallazo que no recuerdo...)
+
 ## Augusto Galilei
 
 * Total Bitpoints: 480/495 (+65)
