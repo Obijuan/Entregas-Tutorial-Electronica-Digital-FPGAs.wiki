@@ -5,6 +5,7 @@ notas
 
 ## Manuel Andújar (Matalobo)
 
+(Pendiente)
 * Tutorial 31: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1193)
 * Total Bitpoints: 520 
 * Tutorial 30: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1161). Ej. Libre convalidado por la edición de los vídeos
