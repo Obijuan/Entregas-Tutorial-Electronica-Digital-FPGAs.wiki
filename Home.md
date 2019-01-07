@@ -5,8 +5,8 @@ notas
 
 ##  Manu (@mrcatacroquer)
 
-* Total Bitpoints: 115/140
-* Tutorial 12: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1190), [Twitter](https://twitter.com/mrcatacroquer/status/1081230601246687232). Falta Ej. Libre
+* Total Bitpoints: 118/140
+* Tutorial 12: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1190), [Twitter](https://twitter.com/mrcatacroquer/status/1081230601246687232). Ej. Libre convalidado: pikachu planta **[Completado]**
 * Total Bitpoints: 102/124
 * Tutorial 11: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1190), [Twitter 1](https://twitter.com/mrcatacroquer/status/1081230323264958465). Ej libre convalidado: Tuneo de Franky! **[Completado]**
 * Total Bitpoints: 88/110
