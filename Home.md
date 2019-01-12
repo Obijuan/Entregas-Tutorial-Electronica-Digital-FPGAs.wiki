@@ -5,8 +5,8 @@ notas
 
 ## Augusto Galilei
 
-* Total Bitpoints: 480/495 (+65)
-* Tutorial 29: 5/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1194), [Twitter](https://twitter.com/AugustoGalilei/status/1082086039026630656), [Twitter 2](https://twitter.com/AugustoGalilei/status/1082772295792381952), [Twitter 3](https://twitter.com/AugustoGalilei/status/1083547367096360960), [twitter 4](https://twitter.com/AugustoGalilei/status/1083547367096360960). +5 bitpoints por modificción del ejercicio 26.1 **[Completado]**
+* Total Bitpoints: 485/495 (+70)
+* Tutorial 29: 10/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1194), [Twitter](https://twitter.com/AugustoGalilei/status/1082086039026630656), [Twitter 2](https://twitter.com/AugustoGalilei/status/1082772295792381952), [Twitter 3](https://twitter.com/AugustoGalilei/status/1083547367096360960), [twitter 4](https://twitter.com/AugustoGalilei/status/1083547367096360960). +5 bitpoints por la mejora del 29.2. +5 bitpoints por modificción del ejercicio 26.1 **[Completado]**
 * Total Bitpoints: 475/475 (+60)
 * Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1186), [Twitter 1](https://twitter.com/AugustoGalilei/status/1081386237871702016). Ejercicio libre muy bueno: +10 Bitpoints! **[Completado]**
 * Total Bitpoints: 455/455 (+50)
