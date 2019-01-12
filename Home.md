@@ -4,7 +4,9 @@ notas
 
 ## Roberto del campo (@Robertodcrsj, robertou2)
 
-* Tutorial 31: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1200), [Twiter 1](https://twitter.com/Robertodcrsj/status/1083809702792839169), [Twitter 2](https://twitter.com/Robertodcrsj/status/1083810986543509507)
+**[CURSO COMPLETADO]**
+* Total Bitpoints: 640
+* Tutorial 31: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1200), [Twiter 1](https://twitter.com/Robertodcrsj/status/1083809702792839169), [Twitter 2](https://twitter.com/Robertodcrsj/status/1083810986543509507) +100 Bitpoints!
 * Total Bitpoints: 540
 * Tutorial 30: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1181), [Twitter 1](https://twitter.com/Robertodcrsj/status/1078706527131918338). Falta ej Libre. +5 Bitpoints por estar entre los 10 primeros en entregar el Tutorial 30 **[Completado]**
 * Total Bitpoints: 495/495 (+20)
