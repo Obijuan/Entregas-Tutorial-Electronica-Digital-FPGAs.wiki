@@ -2,6 +2,12 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## MrManlu
+
+* Total Bitponts: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1198), [Twitter 1](https://twitter.com/MrManlu/status/1083523920312107008) **[Completado]**
+* Los reyes magos le han traido una Alhambra II. El plazo de matriculación está cerrado, pero se hace una excepción porque ha enviado los 2 primeros ejercicios en github
+
 ## Gerardo Gómez (clonehazard,chetosvsgeez )
 
 * Total Bitpoints: 135/172
