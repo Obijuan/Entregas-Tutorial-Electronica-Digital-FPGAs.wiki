@@ -3,7 +3,7 @@ notas
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
 ## Augusto Galilei
-
+**[COMPLETADO]**
 * Total Bitpoints: 520/520 (+90)
 * Tutorial 30: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1202), [Twitter 1](https://twitter.com/AugustoGalilei/status/1084233090271232000), [Twitter 2](https://twitter.com/AugustoGalilei/status/1084507458586976259), [Twitter 3](https://twitter.com/AugustoGalilei/status/1084615825208864768), [Twitter 4](https://twitter.com/AugustoGalilei/status/1084624345836802050), [Twitter 5](https://twitter.com/AugustoGalilei/status/1084796915638853634) +20 Bitponts por todas las mejoras introducidas **[Completado]**
 * Total Bitpoints: 495/495 (+70)
