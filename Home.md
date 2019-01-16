@@ -2,6 +2,13 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Alejandro Segura (@asegurpe)
+
+* Total Bitponts: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1207), [Twitter 1](https://twitter.com/asegurpe/status/1084554540077236226), [Twitter 2](https://twitter.com/asegurpe/status/1084554694201167874) **[Completado]**
+* Envía los ejercicios sin estar matriculado. Pero hacemos una excepción
+* Tiene una Alhambra II
+
 ## Ángela Bracho (@Profesoratecno)
 
 * Total Bitpoints: 300/300 (+20)
