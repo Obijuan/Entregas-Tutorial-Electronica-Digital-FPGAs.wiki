@@ -2,6 +2,23 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## Gerardo Gómez (clonehazard,chetosvsgeez )
+
+PENDIENTE
+* Total Bitpoints: x/195
+* Tutorial 15: x/23. [Twitter 1](https://twitter.com/clonehazard/status/1085205360233902081)
+* Total Bitpoints: 135/172
+* Tutorial 14: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1197), [Twitter 1](https://twitter.com/clonehazard/status/1082280095795023872), [Twitter 2](https://twitter.com/clonehazard/status/1082283214025170944), [Twitter 3](https://twitter.com/clonehazard/status/1082339266292867079), [Twitter 4](https://twitter.com/clonehazard/status/1082339562960142336), [Twitter 5](https://twitter.com/clonehazard/status/1083335849964646400), [Twitter 6](https://twitter.com/clonehazard/status/1083338829745000448). Falta Ej. Libre
+* Total Bitpoints: 124/158
+* Tutorial 13: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1189), [Twitter 1](https://twitter.com/clonehazard/status/1080375602031591424), [Twitter 2](https://twitter.com/clonehazard/status/1080383065011224576), [Twitter 3](https://twitter.com/clonehazard/status/1080383729569280000), [Twitter 4](https://twitter.com/clonehazard/status/1080769982475186176), [Twitter 5](https://twitter.com/clonehazard/status/1080770339846701056), [Twitter 6](https://twitter.com/clonehazard/status/1080887667498385414), [twitter 7](https://twitter.com/clonehazard/status/1080888212577488901)  **[Completado]**
+* Total Bitpoints: 106/140
+* Tutorial 12: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1169), [Twitter 1](https://twitter.com/clonehazard/status/1075719106907815938), [Twitter 2](https://twitter.com/clonehazard/status/1075719818010116098), [Twitter 3](https://twitter.com/clonehazard/status/1075722994088067072), [Twitter 4](https://twitter.com/clonehazard/status/1075723525368016898). Falta Ej. Libre
+* Total Bitpoints: 93/124
+* Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1165), [Twitter 1](https://twitter.com/clonehazard/status/1074205528887361536), [Twitter 2](https://twitter.com/clonehazard/status/1074206036809183233), [Twitter 3](https://twitter.com/clonehazard/status/1074209270412034048), [Twitter 4](https://twitter.com/clonehazard/status/1074247598205227008), [Twitter 5](https://twitter.com/clonehazard/status/1074250671531180032). Falta Ej. Libre
+* Total Bitpoints: 89/110
+* Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1155),[Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665), [Twitter 2](https://twitter.com/clonehazard/status/1072427405955002368). Falta ej. Libre
+* Tenía 76 Bitpoints
+
 ## Alejandro Segura (@asegurpe)
 
 * Total Bitponts: 4/4
@@ -256,20 +273,6 @@ notas
 * Total Bitponts: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1198), [Twitter 1](https://twitter.com/MrManlu/status/1083523920312107008) **[Completado]**
 * Los reyes magos le han traido una Alhambra II. El plazo de matriculación está cerrado, pero se hace una excepción porque ha enviado los 2 primeros ejercicios en github
-
-## Gerardo Gómez (clonehazard,chetosvsgeez )
-
-* Total Bitpoints: 135/172
-* Tutorial 14: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1197), [Twitter 1](https://twitter.com/clonehazard/status/1082280095795023872), [Twitter 2](https://twitter.com/clonehazard/status/1082283214025170944), [Twitter 3](https://twitter.com/clonehazard/status/1082339266292867079), [Twitter 4](https://twitter.com/clonehazard/status/1082339562960142336), [Twitter 5](https://twitter.com/clonehazard/status/1083335849964646400), [Twitter 6](https://twitter.com/clonehazard/status/1083338829745000448). Falta Ej. Libre
-* Total Bitpoints: 124/158
-* Tutorial 13: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1189), [Twitter 1](https://twitter.com/clonehazard/status/1080375602031591424), [Twitter 2](https://twitter.com/clonehazard/status/1080383065011224576), [Twitter 3](https://twitter.com/clonehazard/status/1080383729569280000), [Twitter 4](https://twitter.com/clonehazard/status/1080769982475186176), [Twitter 5](https://twitter.com/clonehazard/status/1080770339846701056), [Twitter 6](https://twitter.com/clonehazard/status/1080887667498385414), [twitter 7](https://twitter.com/clonehazard/status/1080888212577488901)  **[Completado]**
-* Total Bitpoints: 106/140
-* Tutorial 12: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1169), [Twitter 1](https://twitter.com/clonehazard/status/1075719106907815938), [Twitter 2](https://twitter.com/clonehazard/status/1075719818010116098), [Twitter 3](https://twitter.com/clonehazard/status/1075722994088067072), [Twitter 4](https://twitter.com/clonehazard/status/1075723525368016898). Falta Ej. Libre
-* Total Bitpoints: 93/124
-* Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1165), [Twitter 1](https://twitter.com/clonehazard/status/1074205528887361536), [Twitter 2](https://twitter.com/clonehazard/status/1074206036809183233), [Twitter 3](https://twitter.com/clonehazard/status/1074209270412034048), [Twitter 4](https://twitter.com/clonehazard/status/1074247598205227008), [Twitter 5](https://twitter.com/clonehazard/status/1074250671531180032). Falta Ej. Libre
-* Total Bitpoints: 89/110
-* Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1155),[Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665), [Twitter 2](https://twitter.com/clonehazard/status/1072427405955002368). Falta ej. Libre
-* Tenía 76 Bitpoints
 
 ## Santiago Ventura (@pinto_santisan, Makerventura)
 
