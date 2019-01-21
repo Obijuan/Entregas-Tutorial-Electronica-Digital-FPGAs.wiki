@@ -4,8 +4,8 @@ notas
 
 ## Jorge Lobo (Lobotic)
 
-* Total Bitpoints: 320/320 (+40)
-* Tutorial 21: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1210), [Twitter 1](https://twitter.com/lobo_tic/status/1087084250468401160), [Twitter 2](https://twitter.com/lobo_tic/status/1087084983443955712), [Twitter 3](https://twitter.com/lobo_tic/status/1087085461397491712), [Twitter 4](https://twitter.com/lobo_tic/status/1087086268197027845), [Twitter 5](https://twitter.com/lobo_tic/status/1087087238637334531) **[Completado]**
+* Total Bitpoints: 320/320 (+140)
+* Tutorial 21: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1210), [Twitter 1](https://twitter.com/lobo_tic/status/1087084250468401160), [Twitter 2](https://twitter.com/lobo_tic/status/1087084983443955712), [Twitter 3](https://twitter.com/lobo_tic/status/1087085461397491712), [Twitter 4](https://twitter.com/lobo_tic/status/1087086268197027845), [Twitter 5](https://twitter.com/lobo_tic/status/1087087238637334531). Ejercicio lire buenísimo!! +20 Bitpoints! 14 SVGS= 70 Bitpoints. 2 bloques=10 Bitponts. Total: 100 Bitpoints!  **[Completado]**
 * Total Bitpoints: 300/300 (+40)
 * Tutorial 20: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1205), [Twitter](https://twitter.com/lobo_tic/status/1084462662875078656), [Twitter 2](https://twitter.com/lobo_tic/status/1084463654114873344), [Twitter 3](https://twitter.com/lobo_tic/status/1084465942485262336), [Twitter 4](https://twitter.com/lobo_tic/status/1084463857609916416), [Twitter 5](https://twitter.com/lobo_tic/status/1084464113177280513). Proyecto libre acojonante!!! A montado a Doodle!!! +35 Bitpoints! **[Completado]**
 * Total Bitpoints: 280/280 (+5)
