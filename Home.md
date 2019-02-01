@@ -2,6 +2,20 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 
+## AlexB (Jiraiken)
+
+(Varios tutoriales pendientes)
+
+* Tutorial 7: x/
+* Tutorial 6: x/
+* Tutorial 5: x/
+* Tutorial 4: x/
+* Tutorial 3: x/
+* Tutorial 2: x/6
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1211) **[Completado]**
+* Entra nuevo. No encuentro tuits en redes sociales
+
 ## Jorge Lobo (Lobotic)
 
 * Total Bitpoints: 320/320 (+140)
