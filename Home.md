@@ -5,6 +5,8 @@ notas
 
 ## Alejandro Segura (@asegurpe)
 
+* Total Bitpoints: 16/21
+* Tutorital 3: 6/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1213), [Twitter 1](https://twitter.com/asegurpe/status/1090360008322232320), [Twitter 2](https://twitter.com/asegurpe/status/1090360174798401537), [Twitter 3](https://twitter.com/asegurpe/status/1090364204304031745) Falta Ej 3. Falta Ejercicio libre
 * Total Bitpoints: 10/10
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1213), [Twiter 1](https://twitter.com/asegurpe/status/1090338212143337472), [Twitter 2](https://twitter.com/asegurpe/status/1090347836993085440) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1207), [Twitter 1](https://twitter.com/asegurpe/status/1084554540077236226), [Twitter 2](https://twitter.com/asegurpe/status/1084554694201167874) **[Completado]**
