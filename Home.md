@@ -3,6 +3,14 @@ notas
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 (Pendiente Tutoriales 2-7 AlexB)
 
+## GonzaloFPGA
+
+* Total Bitpoints: 3/10
+* Tutorial 2: 3/6. [Twitter 1](https://twitter.com/gonzaloFPGA/status/1089582479965671424), [Twitter 2](https://twitter.com/gonzaloFPGA/status/1089582948465160193). Falta entrega Github
+* Tutorial 1: 0/4. No entregado
+* Envía por twitter dos pantallazos, pero no tengo claro si lo hace por los ejercicios...
+* Tiene Alhambra II
+
 ## Fernando Brea (@fernando_brea)
 
 * Total Bitpoints: 495/495 (+160)
