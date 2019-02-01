@@ -11,8 +11,8 @@ notas
 * Tutorial 5: x/
 * Tutorial 4: x/
 * Tutorial 3: x/
-* Tutorial 2: x/6
-* Total Bitpoints: 4/4
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1211) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1211) **[Completado]**
 * Entra nuevo. No encuentro tuits en redes sociales
 
