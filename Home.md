@@ -78,6 +78,7 @@ notas
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1211) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1211) **[Completado]**
 * Entra nuevo. No encuentro tuits en redes sociales
+* Tiene una Alhambra II
 
 ## Jorge Lobo (Lobotic)
 
