@@ -1,6 +1,6 @@
 notas
 
-(Pendiente: ezequiel y mariyo, por sus cursos con niños)
+(Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 (Pendiente Tutoriales 2-7 AlexB)
 
 ## Juan Carlos Marín Giraldo
