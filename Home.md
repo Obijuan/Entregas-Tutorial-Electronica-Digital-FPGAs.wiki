@@ -1,7 +1,6 @@
 notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
-(Pendiente Tutoriales 2-7 AlexB)
 
 ## AlexB (Jiraiken)
 
