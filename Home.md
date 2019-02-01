@@ -6,7 +6,7 @@ notas
 ## Alejandro Segura (@asegurpe)
 
 * Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1213), [Twiter 1](https://twitter.com/asegurpe/status/1090338212143337472), [Twitter 2](https://twitter.com/asegurpe/status/1090347836993085440)
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1213), [Twiter 1](https://twitter.com/asegurpe/status/1090338212143337472), [Twitter 2](https://twitter.com/asegurpe/status/1090347836993085440) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1207), [Twitter 1](https://twitter.com/asegurpe/status/1084554540077236226), [Twitter 2](https://twitter.com/asegurpe/status/1084554694201167874) **[Completado]**
 * Envía los ejercicios sin estar matriculado. Pero hacemos una excepción
 * Tiene una Alhambra II
