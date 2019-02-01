@@ -3,6 +3,15 @@ notas
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)
 (Pendiente Tutoriales 2-7 AlexB)
 
+## Alejandro Segura (@asegurpe)
+
+* Total Bitpoints: x/10
+* Tutorial 2: x/6. [Github](), [Twiter 1]()
+* Total Bitponts: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1207), [Twitter 1](https://twitter.com/asegurpe/status/1084554540077236226), [Twitter 2](https://twitter.com/asegurpe/status/1084554694201167874) **[Completado]**
+* Envía los ejercicios sin estar matriculado. Pero hacemos una excepción
+* Tiene una Alhambra II
+
 ## GonzaloFPGA
 
 * Total Bitpoints: 3/10
@@ -168,13 +177,6 @@ PENDIENTE
 * Total Bitpoints: 89/110
 * Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1155),[Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665), [Twitter 2](https://twitter.com/clonehazard/status/1072427405955002368). Falta ej. Libre
 * Tenía 76 Bitpoints
-
-## Alejandro Segura (@asegurpe)
-
-* Total Bitponts: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1207), [Twitter 1](https://twitter.com/asegurpe/status/1084554540077236226), [Twitter 2](https://twitter.com/asegurpe/status/1084554694201167874) **[Completado]**
-* Envía los ejercicios sin estar matriculado. Pero hacemos una excepción
-* Tiene una Alhambra II
 
 ## Ángela Bracho (@Profesoratecno)
 
