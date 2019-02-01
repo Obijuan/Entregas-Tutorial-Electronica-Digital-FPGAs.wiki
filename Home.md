@@ -5,6 +5,8 @@ notas
 
 ## Juan Carlos Marín Giraldo
 
+* Total Bitpoints: 100/158
+* Tutorial 13: 12/18. [G+ 1](https://plus.google.com/105911752790638040983/posts/4DPQcWrPeam), [G+ 2](https://plus.google.com/105911752790638040983/posts/E97nwB7FDrT)
 * Total Bitpoints: 88/140
 * Tutorial 12: 13/16. [G+ 1](https://plus.google.com/105911752790638040983/posts/CxhXJt6G4gB), [G+ 2](https://plus.google.com/105911752790638040983/posts/gTaw2X56Ywq), [G+ 3](https://plus.google.com/105911752790638040983/posts/M6V31592o5x), [G+ 4](https://plus.google.com/105911752790638040983/posts/5tiwVVKu9Jx), [G+ 5](https://plus.google.com/105911752790638040983/posts/GyGcVEM9Unj), [G+ 6](https://plus.google.com/105911752790638040983/posts/4nyb8jnRqv4), [G+ 7](https://plus.google.com/105911752790638040983/posts/UAvCC3d9981). Falta Entrega github
 * Total Bitpoints: 75/124
