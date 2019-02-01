@@ -7,10 +7,15 @@ notas
 
 (Varios tutoriales pendientes)
 
-* Tutorial 7: x/
-* Tutorial 6: x/
-* Tutorial 5: x/
-* Tutorial 4: x/
+
+Total Bitpoints: x/62
+* Tutorial 7: x/x
+Total Bitpoints: x/51
+* Tutorial 6: x/x
+Total Bitpoints: x/40
+* Tutorial 5: x/x
+* Total Bitpoints: 29/31
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1211) **[Completado]**
 * Total Bitpoints: 19/21
 * Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1211). Falta Ej. libre
 * Total Bitpoints: 10/10
