@@ -2,10 +2,16 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Jose Daniel García Espinel
+
+* Total Bitpoints: 79/140
+* Tutorial 12: 6/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233). Falta Ej3. Falta Ej libre. Faltan entregas por github
+* Tenía 73 Bitpoints (Aspirante a Padawan)
+
 ## DiegoFPGA
 
 * Total Bitponts: 10/10
-* Tutorial 1 y 2: convalidados. [Twitter 1](https://twitter.com/DiegoFPGA/status/1091782407030824960)
+* Tutorial 1 y 2: convalidados. [Twitter 1](https://twi7tter.com/DiegoFPGA/status/1091782407030824960)
 * Tiene una Icestick
 
 ## GonzaloFPGA
