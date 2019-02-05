@@ -2,6 +2,12 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## DiegoFPGA
+
+* Total Bitponts: 10/10
+* Tutorial 1 y 2: convalidados. [Twitter 1](https://twitter.com/DiegoFPGA/status/1091782407030824960)
+* Tiene una Icestick
+
 ## GonzaloFPGA
 
 * Total Bitpoints: 7/62
