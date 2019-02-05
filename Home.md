@@ -2,6 +2,19 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## GonzaloFPGA
+
+* Total Bitpoints: 7/62
+* Tutorial 5: 2/9. [Twitter 1](https://twitter.com/gonzaloFPGA/status/1091771228631846912). Falta Ej2. Falta Ej3. Falta Ej. libre. Faltan entregas github
+* Total Bitpoints: 5/31
+* Tutorial 4: 2/10. [Twitter 1](https://twitter.com/gonzaloFPGA/status/1091730006408073217). alta Ej1. Falta entrega github. Falta ej libre
+* Tutorial 3: 0/11. No entregado
+* Total Bitpoints: 3/10
+* Tutorial 2: 3/6. [Twitter 1](https://twitter.com/gonzaloFPGA/status/1089582479965671424), [Twitter 2](https://twitter.com/gonzaloFPGA/status/1089582948465160193). Falta entrega Github
+* Tutorial 1: 0/4. No entregado
+* Envía por twitter dos pantallazos, pero no tengo claro si lo hace por los ejercicios...
+* Tiene Alhambra II
+
 ## AlexB (Jiraiken)
 
 * Total Bitpoints: 56/62
@@ -58,14 +71,6 @@ notas
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1207), [Twitter 1](https://twitter.com/asegurpe/status/1084554540077236226), [Twitter 2](https://twitter.com/asegurpe/status/1084554694201167874) **[Completado]**
 * Envía los ejercicios sin estar matriculado. Pero hacemos una excepción
 * Tiene una Alhambra II
-
-## GonzaloFPGA
-
-* Total Bitpoints: 3/10
-* Tutorial 2: 3/6. [Twitter 1](https://twitter.com/gonzaloFPGA/status/1089582479965671424), [Twitter 2](https://twitter.com/gonzaloFPGA/status/1089582948465160193). Falta entrega Github
-* Tutorial 1: 0/4. No entregado
-* Envía por twitter dos pantallazos, pero no tengo claro si lo hace por los ejercicios...
-* Tiene Alhambra II
 
 ## Fernando Brea (@fernando_brea)
 
