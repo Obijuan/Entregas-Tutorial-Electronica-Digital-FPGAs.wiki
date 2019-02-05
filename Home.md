@@ -5,7 +5,7 @@ notas
 ## GonzaloFPGA
 
 * Total Bitpoints: 9/62
-* Tutorial 5: 4/9. [Twitter 1](https://twitter.com/gonzaloFPGA/status/1091771228631846912). Falta Ej. libre. Faltan entregas github
+* Tutorial 5: 4/9. [Twitter 1](https://twitter.com/gonzaloFPGA/status/1091771228631846912), [Twitter 2](https://twitter.com/gonzaloFPGA/status/1092033752858013696), [Twitter 3](https://twitter.com/gonzaloFPGA/status/1092039613173166080) Falta Ej. libre. Faltan entregas github
 * Total Bitpoints: 5/31
 * Tutorial 4: 2/10. [Twitter 1](https://twitter.com/gonzaloFPGA/status/1091730006408073217). alta Ej1. Falta entrega github. Falta ej libre
 * Tutorial 3: 0/11. No entregado
