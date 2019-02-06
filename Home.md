@@ -2,6 +2,18 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Joaquín Cubillo (jcubilloarr)
+
+* Total Bitpoints: 495/495 (+10)
+* Tutorial 29: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1217), [Twitter 1](https://twitter.com/joaquin_cubillo/status/1092822571547062273) **[Completado]**
+* Total Bitpoints: 475 (+10)
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1166), [Twitter 1](https://twitter.com/joaquin_cubillo/status/1075113603022422016) **[Completado]**
+* Total Bitpoints: 455 (+10)
+* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1048), [Twitter](https://twitter.com/joaquin_cubillo/status/1046784563438120960) **[Completado]**
+* Total Bitpoints: 435 (+10)
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/979), [Twitter](https://twitter.com/joaquin_cubillo/status/1041250101862297602) **[Completado]**
+* Tenía 410 (+10)
+
 ## Jose Daniel García Espinel
 
 * Total Bitpoints: 86/140
@@ -680,16 +692,6 @@ PENDIENTE
 * Total Bitpoints: 435 (+60)
 * Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/917) **[Completado]**. Ejercicio libre muy bueno: +7 Bitpoints
 * Tenía: 410 (+53)
-
-## Joaquín Cubillo (jcubilloarr)
-
-* Total Bitpoints: 475 (+10)
-* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1166), [Twitter 1](https://twitter.com/joaquin_cubillo/status/1075113603022422016) **[Completado]**
-* Total Bitpoints: 455 (+10)
-* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1048), [Twitter](https://twitter.com/joaquin_cubillo/status/1046784563438120960) **[Completado]**
-* Total Bitpoints: 435 (+10)
-* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/979), [Twitter](https://twitter.com/joaquin_cubillo/status/1041250101862297602) **[Completado]**
-* Tenía 410 (+10)
 
 ##  Endimion-0130
 
