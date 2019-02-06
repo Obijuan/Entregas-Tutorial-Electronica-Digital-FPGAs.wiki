@@ -4,8 +4,10 @@ notas
 
 ## Alejandro Segura (@asegurpe)
 
-(Pendientes 5 y 6)
+(Pendientes  6)
 
+* Total Bitpoints: 35/40
+* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1216)
 * Total Bitpoints: 26/31
 * Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1216), [Twitter 1](https://twitter.com/asegurpe/status/1092135521504108545) **[Completado]**
 * Total Bitpoints: 16/21
