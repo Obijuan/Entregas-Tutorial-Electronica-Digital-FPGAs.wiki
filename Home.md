@@ -6,8 +6,8 @@ notas
 
 (Pendiente procesar tutorial 28)
 
-* Total Bitpoints: 475/475 (+100)
-* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1215), [Twitter 1](https://twitter.com/pinto_santisan/status/1092104130234068992) **[Completado]**
+* Total Bitpoints: 475/475 (+120)
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1215), [Twitter 1](https://twitter.com/pinto_santisan/status/1092104130234068992) Ej. Libre muy bueno: +20 Bitpoints **[Completado]**
 * Total Bitpoints: 455/455 (+100)
 * Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1209), [Twitter 1](https://twitter.com/pinto_santisan/status/1086683169255051267), [Twitter 2](https://twitter.com/pinto_santisan/status/1086683172065198081), [Twitter 3](https://twitter.com/pinto_santisan/status/1086683173268979712). Ej1 mejorado: +10 Bitpoints! Ej libre: +20 Bitpoints. Dos bloques: +20 Bitpoints. Piezas freecad: +20. Total: +60 **[Completado]**
 * Total Bitpoints: 435/435 (+30)
