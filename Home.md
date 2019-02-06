@@ -4,8 +4,8 @@ notas
 
 ## Jose Daniel García Espinel
 
-* Total Bitpoints: 83/140
-* Tutorial 12: 10/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233). Falta Ej libre. Faltan entregas por github
+* Total Bitpoints: 86/140
+* Tutorial 12: 13/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233), [Twitter 3](https://twitter.com/ttinerfeno/status/1092156150420856832), [Twitter 4](https://twitter.com/ttinerfeno/status/1092156202027544579). Faltan entregas por github
 * Tenía 73 Bitpoints (Aspirante a Padawan)
 
 ## Alejandro Segura (@asegurpe)
