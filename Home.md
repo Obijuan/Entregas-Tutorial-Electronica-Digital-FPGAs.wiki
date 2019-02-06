@@ -2,6 +2,20 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Alejandro Segura (@asegurpe)
+
+(Pendientes 5 y 6)
+
+* Total Bitpoints: 26/31
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1216), [Twitter 1](https://twitter.com/asegurpe/status/1092135521504108545) **[Completado]**
+* Total Bitpoints: 16/21
+* Tutorital 3: 6/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1213), [Twitter 1](https://twitter.com/asegurpe/status/1090360008322232320), [Twitter 2](https://twitter.com/asegurpe/status/1090360174798401537), [Twitter 3](https://twitter.com/asegurpe/status/1090364204304031745) Falta Ej 3. Falta Ejercicio libre
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1213), [Twiter 1](https://twitter.com/asegurpe/status/1090338212143337472), [Twitter 2](https://twitter.com/asegurpe/status/1090347836993085440) **[Completado]**
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1207), [Twitter 1](https://twitter.com/asegurpe/status/1084554540077236226), [Twitter 2](https://twitter.com/asegurpe/status/1084554694201167874) **[Completado]**
+* Envía los ejercicios sin estar matriculado. Pero hacemos una excepción
+* Tiene una Alhambra II
+
 ## Santiago Ventura (@pinto_santisan, Makerventura)
 
 * Total Bitpoints: 475/475 (+120)
@@ -131,16 +145,6 @@ notas
 * Tutorial 2: 1/6. [G+](https://plus.google.com/u/0/photos/photo/105911752790638040983/6600308302985320210?icm=true&iso=false&ftu=false). Falta entrega por github. Falta Ej2. No se como ha enviado esa foto... no puedo poner comentarios ni decirle la puntuación...
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Google+](https://plus.google.com/+JuanGonzalezGomez/posts/Ek26MwW3jEq?fscid=z13pdtlw0n30c152m23jjz0his3lzzmrz04.1536425340275929). Falta entrega por Github
-
-## Alejandro Segura (@asegurpe)
-
-* Total Bitpoints: 16/21
-* Tutorital 3: 6/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1213), [Twitter 1](https://twitter.com/asegurpe/status/1090360008322232320), [Twitter 2](https://twitter.com/asegurpe/status/1090360174798401537), [Twitter 3](https://twitter.com/asegurpe/status/1090364204304031745) Falta Ej 3. Falta Ejercicio libre
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1213), [Twiter 1](https://twitter.com/asegurpe/status/1090338212143337472), [Twitter 2](https://twitter.com/asegurpe/status/1090347836993085440) **[Completado]**
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1207), [Twitter 1](https://twitter.com/asegurpe/status/1084554540077236226), [Twitter 2](https://twitter.com/asegurpe/status/1084554694201167874) **[Completado]**
-* Envía los ejercicios sin estar matriculado. Pero hacemos una excepción
-* Tiene una Alhambra II
 
 ## Fernando Brea (@fernando_brea)
 
