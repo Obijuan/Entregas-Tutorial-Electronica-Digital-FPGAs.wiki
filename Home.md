@@ -4,8 +4,8 @@ notas
 
 ## Joaquín Cubillo (jcubilloarr)
 
-* Total Bitpoints: 495/495 (+10)
-* Tutorial 29: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1217), [Twitter 1](https://twitter.com/joaquin_cubillo/status/1092822571547062273) **[Completado]**
+* Total Bitpoints: 495/495 (+20)
+* Tutorial 29: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1217), [Twitter 1](https://twitter.com/joaquin_cubillo/status/1092822571547062273). +10 Bitpoints por el Ej. Libre **[Completado]**
 * Total Bitpoints: 475 (+10)
 * Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1166), [Twitter 1](https://twitter.com/joaquin_cubillo/status/1075113603022422016) **[Completado]**
 * Total Bitpoints: 455 (+10)
