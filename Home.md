@@ -4,8 +4,6 @@ notas
 
 ## Santiago Ventura (@pinto_santisan, Makerventura)
 
-(Pendiente procesar tutorial 28)
-
 * Total Bitpoints: 475/475 (+120)
 * Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1215), [Twitter 1](https://twitter.com/pinto_santisan/status/1092104130234068992) Ej. Libre muy bueno: +20 Bitpoints **[Completado]**
 * Total Bitpoints: 455/455 (+100)
