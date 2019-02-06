@@ -2,6 +2,12 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Jose Daniel García Espinel
+
+* Total Bitpoints: 83/140
+* Tutorial 12: 10/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233). Falta Ej libre. Faltan entregas por github
+* Tenía 73 Bitpoints (Aspirante a Padawan)
+
 ## Alejandro Segura (@asegurpe)
 
 * Total Bitponts: 44/51
@@ -88,12 +94,6 @@ notas
 * Tutorial 1: 0/4. No entregado
 * Envía por twitter dos pantallazos, pero no tengo claro si lo hace por los ejercicios...
 * Tiene Alhambra II
-
-## Jose Daniel García Espinel
-
-* Total Bitpoints: 79/140
-* Tutorial 12: 6/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233). Falta Ej3. Falta Ej libre. Faltan entregas por github
-* Tenía 73 Bitpoints (Aspirante a Padawan)
 
 ## DiegoFPGA
 
