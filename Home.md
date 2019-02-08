@@ -4,6 +4,8 @@ notas
 
 ## Fernando Brea (@fernando_brea)
 
+**[Curso Finalizado]**
+* Total Bipoints: 700
 * Total Bitpoints: 520 (+180)
 * Tutorial 30: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1218), [Twitter 1](https://twitter.com/fernando_brea/status/1092899684857905153). Ej libre +20 Bitpoints **[Completado]**
 * Total Bitpoints: 495/495 (+160)
