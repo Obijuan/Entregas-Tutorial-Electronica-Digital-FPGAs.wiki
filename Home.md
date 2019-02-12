@@ -2,6 +2,12 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## JL Jabato (Gospodin Volk)
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4
+* Entrega por github, aunque periodo de matriculación está cerrado. Hacemos una excepción
+
 ## Fernando Brea (@fernando_brea)
 
 **[Curso Finalizado]**
