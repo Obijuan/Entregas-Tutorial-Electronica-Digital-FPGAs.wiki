@@ -5,7 +5,7 @@ notas
 ## JL Jabato (Gospodin Volk)
 
 * Total Bitpoints: 4/4
-* Tutorial 1: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1219). No veo la entrega por redes sociales, aunque puede que esté
 * Entrega por github, aunque periodo de matriculación está cerrado. Hacemos una excepción
 
 ## Fernando Brea (@fernando_brea)
