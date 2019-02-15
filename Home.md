@@ -2,6 +2,14 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Jose Daniel García Espinel
+
+* Total Bitpoints: 90/158
+* Tutorial 13: 4/18. [Twitter 1](https://twitter.com/ttinerfeno/status/1094710419795726338). Falta Ej2. Falta Ej3. falta Ej libre. Fantan entregas por Github
+* Total Bitpoints: 86/140
+* Tutorial 12: 13/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233), [Twitter 3](https://twitter.com/ttinerfeno/status/1092156150420856832), [Twitter 4](https://twitter.com/ttinerfeno/status/1092156202027544579). Faltan entregas por github
+* Tenía 73 Bitpoints (Aspirante a Padawan)
+
 ## Gerardo Gómez (clonehazard,chetosvsgeez )
 
 * Total Bitpoints: 148/195
@@ -125,13 +133,6 @@ notas
 * Tutorial 2: 6/6. [Entrega Twitter](https://twitter.com/fernando_brea/status/1034513304058822656), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/880) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/fernando_brea/status/1034040225981505536). [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/867) **[Completado]**
 * Usa Alhambra II
-
-
-## Jose Daniel García Espinel
-
-* Total Bitpoints: 86/140
-* Tutorial 12: 13/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233), [Twitter 3](https://twitter.com/ttinerfeno/status/1092156150420856832), [Twitter 4](https://twitter.com/ttinerfeno/status/1092156202027544579). Faltan entregas por github
-* Tenía 73 Bitpoints (Aspirante a Padawan)
 
 ## Alejandro Segura (@asegurpe)
 
