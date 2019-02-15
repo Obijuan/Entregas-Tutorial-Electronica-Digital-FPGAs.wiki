@@ -2,16 +2,10 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
-## Jose Daniel García Espinel
-
-* Total Bitpoints: 90/158
-* Tutorial 13: 4/18. [Twitter 1](https://twitter.com/ttinerfeno/status/1094710419795726338). Falta Ej2. Falta Ej3. falta Ej libre. Fantan entregas por Github
-* Total Bitpoints: 86/140
-* Tutorial 12: 13/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233), [Twitter 3](https://twitter.com/ttinerfeno/status/1092156150420856832), [Twitter 4](https://twitter.com/ttinerfeno/status/1092156202027544579). Faltan entregas por github
-* Tenía 73 Bitpoints (Aspirante a Padawan)
-
 ## Gerardo Gómez (clonehazard,chetosvsgeez )
 
+* Total Bitpoints: 156/220
+* Tutorial 16: 8/25. [Twitter 1](https://twitter.com/clonehazard/status/1096041993585770501), [Twitter 2](https://twitter.com/clonehazard/status/1096042252143652864), [Twitter 3](https://twitter.com/clonehazard/status/1096052443127971841), [Twitter 4](https://twitter.com/clonehazard/status/1096053840242192385). Faltan entregas github. Falta Ej3. Falta Ej libre
 * Total Bitpoints: 148/195
 * Tutorial 15: 13/23. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1222), [Twitter 1](https://twitter.com/clonehazard/status/1085205360233902081), [Twitter 2](https://twitter.com/clonehazard/status/1094917333607436289). Falta ej2. Falta Ej. Libre
 * Total Bitpoints: 135/172
@@ -25,6 +19,14 @@ notas
 * Total Bitpoints: 89/110
 * Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1155),[Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665), [Twitter 2](https://twitter.com/clonehazard/status/1072427405955002368). Falta ej. Libre
 * Tenía 76 Bitpoints
+
+## Jose Daniel García Espinel
+
+* Total Bitpoints: 90/158
+* Tutorial 13: 4/18. [Twitter 1](https://twitter.com/ttinerfeno/status/1094710419795726338). Falta Ej2. Falta Ej3. falta Ej libre. Fantan entregas por Github
+* Total Bitpoints: 86/140
+* Tutorial 12: 13/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233), [Twitter 3](https://twitter.com/ttinerfeno/status/1092156150420856832), [Twitter 4](https://twitter.com/ttinerfeno/status/1092156202027544579). Faltan entregas por github
+* Tenía 73 Bitpoints (Aspirante a Padawan)
 
 ## AlexB (Jiraiken)
 
