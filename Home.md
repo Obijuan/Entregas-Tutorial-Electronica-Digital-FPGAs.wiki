@@ -2,6 +2,21 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Joaquín Cubillo (jcubilloarr)
+
+* Tutorial 31. Entrega proyecto: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1223)
+* Total Bipoints: 520/520 (+40)
+* Tutorial 30: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1221), [Twitter 1](https://twitter.com/joaquin_cubillo/status/1094542356920061953). +20 Bitpoints por soporte y ejercicio libre **[Completado]**
+* Total Bitpoints: 495/495 (+20)
+* Tutorial 29: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1217), [Twitter 1](https://twitter.com/joaquin_cubillo/status/1092822571547062273). +10 Bitpoints por el Ej. Libre **[Completado]**
+* Total Bitpoints: 475 (+10)
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1166), [Twitter 1](https://twitter.com/joaquin_cubillo/status/1075113603022422016) **[Completado]**
+* Total Bitpoints: 455 (+10)
+* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1048), [Twitter](https://twitter.com/joaquin_cubillo/status/1046784563438120960) **[Completado]**
+* Total Bitpoints: 435 (+10)
+* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/979), [Twitter](https://twitter.com/joaquin_cubillo/status/1041250101862297602) **[Completado]**
+* Tenía 410 (+10)
+
 ## Gerardo Gómez (clonehazard,chetosvsgeez )
 
 * Total Bitpoints: 156/220
@@ -49,20 +64,6 @@ notas
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1211) **[Completado]**
 * Entra nuevo. No encuentro tuits en redes sociales
 * Tiene una Alhambra II
-
-## Joaquín Cubillo (jcubilloarr)
-
-* Total Bipoints: 520/520 (+40)
-* Tutorial 30: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1221), [Twitter 1](https://twitter.com/joaquin_cubillo/status/1094542356920061953). +20 Bitpoints por soporte y ejercicio libre **[Completado]**
-* Total Bitpoints: 495/495 (+20)
-* Tutorial 29: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1217), [Twitter 1](https://twitter.com/joaquin_cubillo/status/1092822571547062273). +10 Bitpoints por el Ej. Libre **[Completado]**
-* Total Bitpoints: 475 (+10)
-* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1166), [Twitter 1](https://twitter.com/joaquin_cubillo/status/1075113603022422016) **[Completado]**
-* Total Bitpoints: 455 (+10)
-* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1048), [Twitter](https://twitter.com/joaquin_cubillo/status/1046784563438120960) **[Completado]**
-* Total Bitpoints: 435 (+10)
-* Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/979), [Twitter](https://twitter.com/joaquin_cubillo/status/1041250101862297602) **[Completado]**
-* Tenía 410 (+10)
 
 ## JL Jabato (Gospodin Volk)
 
