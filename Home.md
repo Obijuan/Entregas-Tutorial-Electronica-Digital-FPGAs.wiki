@@ -4,8 +4,8 @@ notas
 
 ## AlexB (Jiraiken)
 
-* Total Bitpoints: x/94
-* Tutorial 9: x/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1220)
+* Total Bitpoints: 80/94
+* Tutorial 9: 9/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1220). Falta Ej. Libre
 * Total Bitpoints: 71/80
 * Tutorial 8: 15/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1220). Falta Ej. Libre
 * Total Bitpoints: 56/62
