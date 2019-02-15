@@ -4,7 +4,9 @@ notas
 
 ## Joaquín Cubillo (jcubilloarr)
 
-* Tutorial 31. Entrega proyecto: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1223)
+(Pendiente emitir el certificado)
+* Total Bitpoint: 600
+* Tutorial 31. Entrega proyecto: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1223), [Video youtube](https://www.youtube.com/watch?v=Go8oBL5uYoQ&feature=youtu.be)
 * Total Bipoints: 520/520 (+40)
 * Tutorial 30: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1221), [Twitter 1](https://twitter.com/joaquin_cubillo/status/1094542356920061953). +20 Bitpoints por soporte y ejercicio libre **[Completado]**
 * Total Bitpoints: 495/495 (+20)
