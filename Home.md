@@ -2,8 +2,12 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+(Pendiente tutorial 26 de profesora tecno)
+
 ## Ángela Bracho (@Profesoratecno)
 
+* Total Bitpoints: x/385
+* Tutorial 24: x/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1227)
 * Total Bitpoints: 360/360 (+40)
 * Tutorial 23: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1227), [Twitter 1](https://twitter.com/profesoratecno/status/1097261684123680769 ), [VideoBlog 21](https://www.youtube.com/watch?v=hAkx5emnCUw) **[Completado]**
 * Total Bitpoints: 340/340 (+40)
