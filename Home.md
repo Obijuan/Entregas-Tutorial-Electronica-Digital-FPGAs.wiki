@@ -2,6 +2,9 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+(Pendiente: Makerventura Caballero Jedi + título)  
+(Profesor tecno entrega parcial por twitter de Ej. Tut 25)
+
 ## Santiago Ventura (@pinto_santisan, Makerventura)
 
 * Total Bitpoints: 520/520 (+160)
