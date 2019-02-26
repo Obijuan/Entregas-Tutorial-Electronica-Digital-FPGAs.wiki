@@ -5,7 +5,7 @@ notas
 ## Santiago Ventura (@pinto_santisan, Makerventura)
 
 * Total Bitpoints: x/520 (+160)
-* Tutorial 30: x/25 [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1229), [Twitter 1](https://twitter.com/pinto_santisan/status/1099612876661248000), [Twitter 2](https://twitter.com/pinto_santisan/status/1099612879316234240)
+* Tutorial 30: x/25 [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1229), [Twitter 1](https://twitter.com/pinto_santisan/status/1099612876661248000), [Twitter 2](https://twitter.com/pinto_santisan/status/1099612879316234240) **[Completado]**
 * Total Bitpoints: 495/495 (+160)
 * Tutorial 29: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1225), [Twitter 1](https://twitter.com/pinto_santisan/status/1096731790704824321), [Twitter 2](https://twitter.com/pinto_santisan/status/1096731172632231936), [Twitter 3](https://twitter.com/pinto_santisan/status/1096743650112032768), [Twitter 4](https://twitter.com/pinto_santisan/status/1096743652632772609), [Twitter 5](https://twitter.com/pinto_santisan/status/1096743654188814336). +10 Bitpoints por la solución del ej libre del 29. +30 Bitpoints por el ejercicio libre con su explicación **[Completado]**
 * Total Bitpoints: 475/475 (+120)
