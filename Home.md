@@ -2,7 +2,7 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
-(Pendiente tutorial 26 de profesora tecno)
+(Pendiente tutorial 24 de profesora tecno)
 
 ## Gerardo Gómez (clonehazard,chetosvsgeez )
 
