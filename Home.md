@@ -2,11 +2,12 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
-(Pendiente: Makerventura Caballero Jedi + título)  
 (Profesor tecno entrega parcial por twitter de Ej. Tut 25)
 
 ## Santiago Ventura (@pinto_santisan, Makerventura)
 
+* **[CURSO COMPLETADO]**
+* Total Bitpoints: 680
 * Total Bitpoints: 520/520 (+160)
 * Tutorial 30: 25/25 [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1229), [Twitter 1](https://twitter.com/pinto_santisan/status/1099612876661248000), [Twitter 2](https://twitter.com/pinto_santisan/status/1099612879316234240) **[Completado]**
 * Total Bitpoints: 495/495 (+160)
