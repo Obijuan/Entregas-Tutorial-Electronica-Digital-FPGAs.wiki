@@ -2,8 +2,6 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
-(Profesor tecno entrega parcial por twitter de Ej. Tut 25)
-
 ## Santiago Ventura (@pinto_santisan, Makerventura)
 
 * **[CURSO COMPLETADO]**
