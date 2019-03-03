@@ -6,8 +6,8 @@ notas
 
 * Tutorial 26 no entregado todavía
 * Tutorial 26: x/435. [Twitter 1](https://twitter.com/profesoratecno/status/1101833668518137858): Ejemplo 1.
-* Total Bitpoints: 410/410 (+50)
-* Tutorial 25: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1230), [Twitter 1](https://twitter.com/profesoratecno/status/1101123583215046656) **[Completado]**
+* Total Bitpoints: 410/410 (+55)
+* Tutorial 25: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1230), [Twitter 1](https://twitter.com/profesoratecno/status/1101123583215046656) +5 Bitpoints por creatividad. **[Completado]**
 * Total Bitpoints: 385/385 (+50)
 * Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1227), [Twitter](https://twitter.com/profesoratecno/status/1099425125823377408), [Videoblog 22](https://www.youtube.com/watch?v=PEnnCVzrDYw) +10 Bitpoints por la sonrisa de franky **[Completado]**
 * Total Bitpoints: 360/360 (+40)
