@@ -4,6 +4,8 @@ notas
 
 ## Jose Daniel García Espinel
 
+* Total Bitpoints: 101/172
+* Tutorial 14: 3/14. [Twitter 1](https://twitter.com/ttinerfeno/status/1101950212271161344). Falta Ej2. Falta Ej3. Faltan entregas por github
 * Total Bitpoints: 98/158
 * Tutorial 13: 12/18. [Twitter 1](https://twitter.com/ttinerfeno/status/1094710419795726338), [Twitter 2](https://twitter.com/ttinerfeno/status/1100808377976930304). Falta Ej3. Ejercicio libre convalidado: muy buenos montajes!. Faltan entregas por Github
 * Total Bitpoints: 86/140
