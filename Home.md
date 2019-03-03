@@ -2,6 +2,15 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## JL Jabato (Gospodin Volk)
+
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1231)
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1219). No veo la entrega por redes sociales, aunque puede que esté
+* Entrega por github, aunque periodo de matriculación está cerrado. Hacemos una excepción
+* Tiene Alhambra II
+
 ## Ángela Bracho (@Profesoratecno)
 
 * Tutorial 26 no entregado todavía
@@ -208,12 +217,6 @@ notas
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1211) **[Completado]**
 * Entra nuevo. No encuentro tuits en redes sociales
 * Tiene una Alhambra II
-
-## JL Jabato (Gospodin Volk)
-
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1219). No veo la entrega por redes sociales, aunque puede que esté
-* Entrega por github, aunque periodo de matriculación está cerrado. Hacemos una excepción
 
 ## Fernando Brea (@fernando_brea)
 
