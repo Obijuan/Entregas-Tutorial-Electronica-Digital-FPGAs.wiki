@@ -4,7 +4,8 @@ notas
 
 ## Ángela Bracho (@Profesoratecno)
 
-* Tutorial 26: 435/435 (+80). [Twitter 1](https://twitter.com/profesoratecno/status/1101833668518137858): Ejemplo 1, [Twiter 2](https://twitter.com/profesoratecno/status/1102251576645832704), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1232). +25 Bitpoints por los ejemplos hechos. [Vídeo 24](https://www.youtube.com/watch?v=rze1XG5xkx0) **[Completado]**
+* Total Bitpoints: 435/435 (+80)
+* Tutorial 26: 25/25. [Twitter 1](https://twitter.com/profesoratecno/status/1101833668518137858): Ejemplo 1, [Twiter 2](https://twitter.com/profesoratecno/status/1102251576645832704), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1232). +25 Bitpoints por los ejemplos hechos. [Vídeo 24](https://www.youtube.com/watch?v=rze1XG5xkx0) **[Completado]**
 * Total Bitpoints: 410/410 (+55)
 * Tutorial 25: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1230), [Twitter 1](https://twitter.com/profesoratecno/status/1101123583215046656) +5 Bitpoints por creatividad. **[Completado]**
 * Total Bitpoints: 385/385 (+50)
