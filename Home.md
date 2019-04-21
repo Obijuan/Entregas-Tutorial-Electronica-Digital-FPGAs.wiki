@@ -4,8 +4,8 @@ notas
 
 ## Jose Daniel García Espinel
 
-* Total Bitponts: 112/195
-* Tutorial 15: 2/23. [Twitter 1](https://twitter.com/ttinerfeno/status/1114487931434078213). Falta 2,3, libre y github
+* Total Bitponts: 116/195
+* Tutorial 15: 6/23. [Twitter 1](https://twitter.com/ttinerfeno/status/1114487931434078213), [Twitter 2](https://twitter.com/ttinerfeno/status/1114492444790358016). Falta 3, libre y github
 * Total Bitpoints: 110/172
 * Tutorial 14: 12/14. [Twitter 1](https://twitter.com/ttinerfeno/status/1101950212271161344), [Twitter 2](https://twitter.com/ttinerfeno/status/1104423090044440576), [Twitter](https://twitter.com/ttinerfeno/status/1109540307404767232), [Twitter](https://twitter.com/ttinerfeno/status/1109547762029420545). Faltan entregas por github (tiene 1 bitpoints más por error mío)
 * Total Bitpoints: 98/158
