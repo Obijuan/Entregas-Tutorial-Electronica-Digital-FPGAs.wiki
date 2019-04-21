@@ -2,6 +2,16 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Jose Daniel García Espinel
+
+* Total Bitpoints: 103/172
+* Tutorial 14: 5/14. [Twitter 1](https://twitter.com/ttinerfeno/status/1101950212271161344), [Twitter 2](https://twitter.com/ttinerfeno/status/1104423090044440576). Falta Ej3. Faltan entregas por github (tiene 1 bitpoints más por error mío)
+* Total Bitpoints: 98/158
+* Tutorial 13: 12/18. [Twitter 1](https://twitter.com/ttinerfeno/status/1094710419795726338), [Twitter 2](https://twitter.com/ttinerfeno/status/1100808377976930304). Falta Ej3. Ejercicio libre convalidado: muy buenos montajes!. Faltan entregas por Github
+* Total Bitpoints: 86/140
+* Tutorial 12: 13/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233), [Twitter 3](https://twitter.com/ttinerfeno/status/1092156150420856832), [Twitter 4](https://twitter.com/ttinerfeno/status/1092156202027544579). Faltan entregas por github
+* Tenía 73 Bitpoints (Aspirante a Padawan)
+
 ## GonzaloFPGA
 
 * Total Bitpoints: 21/62
@@ -18,16 +28,6 @@ notas
 * Tutorial 1: 0/4. No entregado
 * Envía por twitter dos pantallazos, pero no tengo claro si lo hace por los ejercicios...
 * Tiene Alhambra II
-
-## Jose Daniel García Espinel
-
-* Total Bitpoints: 103/172
-* Tutorial 14: 5/14. [Twitter 1](https://twitter.com/ttinerfeno/status/1101950212271161344), [Twitter 2](https://twitter.com/ttinerfeno/status/1104423090044440576). Falta Ej3. Faltan entregas por github (tiene 1 bitpoints más por error mío)
-* Total Bitpoints: 98/158
-* Tutorial 13: 12/18. [Twitter 1](https://twitter.com/ttinerfeno/status/1094710419795726338), [Twitter 2](https://twitter.com/ttinerfeno/status/1100808377976930304). Falta Ej3. Ejercicio libre convalidado: muy buenos montajes!. Faltan entregas por Github
-* Total Bitpoints: 86/140
-* Tutorial 12: 13/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233), [Twitter 3](https://twitter.com/ttinerfeno/status/1092156150420856832), [Twitter 4](https://twitter.com/ttinerfeno/status/1092156202027544579). Faltan entregas por github
-* Tenía 73 Bitpoints (Aspirante a Padawan)
 
 ## JL Jabato (Gospodin Volk)
 
