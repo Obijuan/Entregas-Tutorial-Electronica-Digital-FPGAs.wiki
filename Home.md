@@ -6,8 +6,10 @@ notas
 
 ## Antonio S (@AvlixA)
 
-Falta procesar: 18 y 19
+Falta procesar: 19
 
+* Total Bitpoints: 220/260
+* Tutorial 18: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1237), [Twitter 1](https://twitter.com/AvlixA/status/1118931008651395073), [Twitter 2](https://twitter.com/AvlixA/status/1118931194660442112), [Twitter 3](https://twitter.com/AvlixA/status/1118931344887775232), [Twitter 4](https://twitter.com/AvlixA/status/1118931480942710786)
 * Total Bitpoints: 205/240
 * Tutorial 17: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1237),[Twitter 1](https://twitter.com/AvlixA/status/1118915817243127808), [Twitter 2](https://twitter.com/AvlixA/status/1118916112924729346), [Twitter 3](https://twitter.com/AvlixA/status/1118916249294200832), [Twitter 4](https://twitter.com/AvlixA/status/1118916348061548544), [Twitter 5](https://twitter.com/AvlixA/status/1118916477481103360) **[Completado]**
 * Total Bitpoints: 185/220
