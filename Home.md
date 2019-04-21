@@ -6,6 +6,8 @@ notas
 
 ## Antonio S (@AvlixA)
 
+Falta procesar: 18 y 19
+
 * Total Bitpoints: 205/240
 * Tutorial 17: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1237),[Twitter 1](https://twitter.com/AvlixA/status/1118915817243127808), [Twitter 2](https://twitter.com/AvlixA/status/1118916112924729346), [Twitter 3](https://twitter.com/AvlixA/status/1118916249294200832), [Twitter 4](https://twitter.com/AvlixA/status/1118916348061548544), [Twitter 5](https://twitter.com/AvlixA/status/1118916477481103360) **[Completado]**
 * Total Bitpoints: 185/220
@@ -42,6 +44,8 @@ notas
 * Tiene Alhambra II
 
 ## Viriato (@SrViriato)
+
+(Pendiente: vídeos de Viriato del tutorial 29. Pedidos. Esperando respuesta)
 
 * Total Bitpoints: x/495
 * Tutorial 29: x/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1236). No encuentro sus tuits ni sus vídeos... Quedo a la espera para asignarle los bits
