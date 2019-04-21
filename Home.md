@@ -4,6 +4,8 @@ notas
 
 ## Viriato (@SrViriato)
 
+* Total Bitpoints: x/495
+* Tutorial 29: x/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1236). No encuentro sus tuits ni sus vídeos... Quedo a la espera para asignarle los bits
 * Total Bitpoints: 475 (+150) 
 * (Error de copy&paste en puntuación: +25 Bitpoints)
 * Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1076), [Twitter 1](https://twitter.com/SrViriato/status/1053004543997485058), [Twitter 2](https://twitter.com/SrViriato/status/1053004738860601344), [Twitter 3](https://twitter.com/SrViriato/status/1053004897753403392), [Twitter 4](https://twitter.com/SrViriato/status/1053005018402566144), [Twitter 5](https://twitter.com/SrViriato/status/1053005163202572288) 
