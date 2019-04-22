@@ -2,6 +2,22 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Jose Daniel García Espinel
+
+* Total Bitpoints: 158/240
+* Tutorial 17: 6/20 + 10. [Twitter 1](https://twitter.com/ttinerfeno/status/1120047895946960897), [Twitter 2](https://twitter.com/ttinerfeno/status/1120049914405367808). Falta 3. Falta libre. Falta github.  +10 bitpoints por las explicaciones en los vídeos
+* Total Bitpoints: 142/220
+* Tutorial 16: 17/25. [Twitter 1](https://twitter.com/ttinerfeno/status/1117164731171778560),[Twitter 2](https://twitter.com/ttinerfeno/status/1117147640444129281), [Twitter 3](https://twitter.com/ttinerfeno/status/1119694101723717633) Falta libre y entregas por github
+* Total Bitponts: 125/195
+* Tutorial 15: 15/23. [Twitter 1](https://twitter.com/ttinerfeno/status/1114487931434078213), [Twitter 2](https://twitter.com/ttinerfeno/status/1114492444790358016), [Twitter 3](https://twitter.com/ttinerfeno/status/1114553695402958850). Falta libre y github
+* Total Bitpoints: 110/172
+* Tutorial 14: 12/14. [Twitter 1](https://twitter.com/ttinerfeno/status/1101950212271161344), [Twitter 2](https://twitter.com/ttinerfeno/status/1104423090044440576), [Twitter](https://twitter.com/ttinerfeno/status/1109540307404767232), [Twitter](https://twitter.com/ttinerfeno/status/1109547762029420545). Faltan entregas por github (tiene 1 bitpoints más por error mío)
+* Total Bitpoints: 98/158
+* Tutorial 13: 12/18. [Twitter 1](https://twitter.com/ttinerfeno/status/1094710419795726338), [Twitter 2](https://twitter.com/ttinerfeno/status/1100808377976930304). Falta Ej3. Ejercicio libre convalidado: muy buenos montajes!. Faltan entregas por Github
+* Total Bitpoints: 86/140
+* Tutorial 12: 13/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233), [Twitter 3](https://twitter.com/ttinerfeno/status/1092156150420856832), [Twitter 4](https://twitter.com/ttinerfeno/status/1092156202027544579). Faltan entregas por github
+* Tenía 73 Bitpoints (Aspirante a Padawan)
+
 
 ## Viriato (@SrViriato)
 
@@ -75,20 +91,6 @@ notas
 * Total Bitpoints: 89/110
 * Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1155),[Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665), [Twitter 2](https://twitter.com/clonehazard/status/1072427405955002368). Falta ej. Libre
 * Tenía 76 Bitpoints
-
-## Jose Daniel García Espinel
-
-* Total Bitpoints: 142/220
-* Tutorial 16: 17/25. [Twitter 1](https://twitter.com/ttinerfeno/status/1117164731171778560),[Twitter 2](https://twitter.com/ttinerfeno/status/1117147640444129281), [Twitter 3](https://twitter.com/ttinerfeno/status/1119694101723717633) Falta libre y entregas por github
-* Total Bitponts: 125/195
-* Tutorial 15: 15/23. [Twitter 1](https://twitter.com/ttinerfeno/status/1114487931434078213), [Twitter 2](https://twitter.com/ttinerfeno/status/1114492444790358016), [Twitter 3](https://twitter.com/ttinerfeno/status/1114553695402958850). Falta libre y github
-* Total Bitpoints: 110/172
-* Tutorial 14: 12/14. [Twitter 1](https://twitter.com/ttinerfeno/status/1101950212271161344), [Twitter 2](https://twitter.com/ttinerfeno/status/1104423090044440576), [Twitter](https://twitter.com/ttinerfeno/status/1109540307404767232), [Twitter](https://twitter.com/ttinerfeno/status/1109547762029420545). Faltan entregas por github (tiene 1 bitpoints más por error mío)
-* Total Bitpoints: 98/158
-* Tutorial 13: 12/18. [Twitter 1](https://twitter.com/ttinerfeno/status/1094710419795726338), [Twitter 2](https://twitter.com/ttinerfeno/status/1100808377976930304). Falta Ej3. Ejercicio libre convalidado: muy buenos montajes!. Faltan entregas por Github
-* Total Bitpoints: 86/140
-* Tutorial 12: 13/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233), [Twitter 3](https://twitter.com/ttinerfeno/status/1092156150420856832), [Twitter 4](https://twitter.com/ttinerfeno/status/1092156202027544579). Faltan entregas por github
-* Tenía 73 Bitpoints (Aspirante a Padawan)
 
 ## GonzaloFPGA
 
