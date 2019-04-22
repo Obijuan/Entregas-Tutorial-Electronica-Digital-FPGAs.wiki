@@ -2,7 +2,20 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
-(Pendiente: vídeos de Viriato)
+
+## Viriato (@SrViriato)
+
+* Total Bitpoints: 495/495 (+170)
+* Tutorial 29: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1236). Los tuits no son publicos, no se pueden poner enlaces. +20 Bitpoints por buena realización
+* Total Bitpoints: 475 (+150) **[Completado]**
+* (Error de copy&paste en puntuación: +25 Bitpoints)
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1076), [Twitter 1](https://twitter.com/SrViriato/status/1053004543997485058), [Twitter 2](https://twitter.com/SrViriato/status/1053004738860601344), [Twitter 3](https://twitter.com/SrViriato/status/1053004897753403392), [Twitter 4](https://twitter.com/SrViriato/status/1053005018402566144), [Twitter 5](https://twitter.com/SrViriato/status/1053005163202572288) **[Completado]**
+* Total Bitpoints: 455 (+125)
+* [Entrega de 5 bloques con sus iconos](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1010): +50 Bitpoints **[Completado]**
+* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1010), [Twitter 1](https://twitter.com/SrViriato/status/1043804481861881860), [Twitter 2](https://twitter.com/SrViriato/status/1043806062388731905), [Twitter 3](https://twitter.com/SrViriato/status/1043806225836765184), [Twitter 4](https://twitter.com/SrViriato/status/1043806412231659520), [Twitter 5](https://twitter.com/SrViriato/status/1043806553579622400)
+* Total Bitpoints: 435 (+75)
+* Tutorial 26: 25/25 [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/903), [Twitter](https://twitter.com/SrViriato/status/1036609350536777729), [Twitter Ej1](https://twitter.com/SrViriato/status/1036609592363495424), [Twitter Ej2](https://twitter.com/SrViriato/status/1036609725033525249), [Twitter Ej3](https://twitter.com/SrViriato/status/1036609840607571968) **[Completado]**
+* Tenía: 410 (+70) (T25)
 
 ## Antonio S (@AvlixA)
 
@@ -44,22 +57,6 @@ notas
 * Tutorial 2: 6/6 Bitpoints. Ejercicio 2 convalidado por envío del tutorial 4: ya sintetiza **[Completado]**
 * Tutorial 1: 4/4. Entregado por github **[Completado]**
 * Tiene Alhambra II
-
-## Viriato (@SrViriato)
-
-(Pendiente: vídeos de Viriato del tutorial 29. Pedidos. Esperando respuesta)
-
-* Total Bitpoints: x/495
-* Tutorial 29: x/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1236). No encuentro sus tuits ni sus vídeos... Quedo a la espera para asignarle los bits
-* Total Bitpoints: 475 (+150) 
-* (Error de copy&paste en puntuación: +25 Bitpoints)
-* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1076), [Twitter 1](https://twitter.com/SrViriato/status/1053004543997485058), [Twitter 2](https://twitter.com/SrViriato/status/1053004738860601344), [Twitter 3](https://twitter.com/SrViriato/status/1053004897753403392), [Twitter 4](https://twitter.com/SrViriato/status/1053005018402566144), [Twitter 5](https://twitter.com/SrViriato/status/1053005163202572288) 
-* Total Bitpoints: 455 (+125)
-* [Entrega de 5 bloques con sus iconos](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1010): +50 Bitpoints **[Completado]**
-* Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1010), [Twitter 1](https://twitter.com/SrViriato/status/1043804481861881860), [Twitter 2](https://twitter.com/SrViriato/status/1043806062388731905), [Twitter 3](https://twitter.com/SrViriato/status/1043806225836765184), [Twitter 4](https://twitter.com/SrViriato/status/1043806412231659520), [Twitter 5](https://twitter.com/SrViriato/status/1043806553579622400)
-* Total Bitpoints: 435 (+75)
-* Tutorial 26: 25/25 [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/903), [Twitter](https://twitter.com/SrViriato/status/1036609350536777729), [Twitter Ej1](https://twitter.com/SrViriato/status/1036609592363495424), [Twitter Ej2](https://twitter.com/SrViriato/status/1036609725033525249), [Twitter Ej3](https://twitter.com/SrViriato/status/1036609840607571968) **[Completado]**
-* Tenía: 410 (+70) (T25)
 
 ## Gerardo Gómez (clonehazard,chetosvsgeez )
 
