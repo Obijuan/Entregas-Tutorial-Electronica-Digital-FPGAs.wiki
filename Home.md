@@ -2,17 +2,10 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
-## Antonio Mesa Casares (cybermito)
-
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4 Bitpoints. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1238). No entrega por redes sociales
-* Incorporación: 2019-abril-22. Matriculación no abierta, pero hacemos excepción
-
-
 ## Jose Daniel García Espinel
 
-* Total Bitpoints: 158/240
-* Tutorial 17: 6/20 + 10. [Twitter 1](https://twitter.com/ttinerfeno/status/1120047895946960897), [Twitter 2](https://twitter.com/ttinerfeno/status/1120049914405367808). Falta 3. Falta libre. Falta github.  +10 bitpoints por las explicaciones en los vídeos
+* Total Bitpoints: 180/240
+* Tutorial 17: 17/20 + 21. [Twitter 1](https://twitter.com/ttinerfeno/status/1120047895946960897), [Twitter 2](https://twitter.com/ttinerfeno/status/1120049914405367808), [Twitter 3](https://twitter.com/ttinerfeno/status/1120281505585094656), [Twitter 4](https://twitter.com/ttinerfeno/status/1120325884571992075). Falta github.  +21 bitpoints por las explicaciones en los vídeos
 * Total Bitpoints: 142/220
 * Tutorial 16: 17/25. [Twitter 1](https://twitter.com/ttinerfeno/status/1117164731171778560),[Twitter 2](https://twitter.com/ttinerfeno/status/1117147640444129281), [Twitter 3](https://twitter.com/ttinerfeno/status/1119694101723717633) Falta libre y entregas por github
 * Total Bitponts: 125/195
@@ -24,6 +17,12 @@ notas
 * Total Bitpoints: 86/140
 * Tutorial 12: 13/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233), [Twitter 3](https://twitter.com/ttinerfeno/status/1092156150420856832), [Twitter 4](https://twitter.com/ttinerfeno/status/1092156202027544579). Faltan entregas por github
 * Tenía 73 Bitpoints (Aspirante a Padawan)
+
+## Antonio Mesa Casares (cybermito)
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4 Bitpoints. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1238). No entrega por redes sociales
+* Incorporación: 2019-abril-22. Matriculación no abierta, pero hacemos excepción
 
 
 ## Viriato (@SrViriato)
