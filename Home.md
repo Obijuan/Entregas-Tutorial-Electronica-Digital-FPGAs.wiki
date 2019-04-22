@@ -2,6 +2,13 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Antonio Mesa Casares (cybermito)
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4 Bitpoints. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1238). No entrega por redes sociales
+* Incorporación: 2019-abril-22. Matriculación no abierta, pero hacemos excepción
+
+
 ## Jose Daniel García Espinel
 
 * Total Bitpoints: 158/240
