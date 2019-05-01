@@ -4,8 +4,10 @@ notas
 
 ## Carlos Marco (Karl131)
 
+* Total Bitpoints: 3/10
+* Tutorial 2: 1/6. [Twitter 1](https://twitter.com/Karma0131/status/1121710062320455686)
 * Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Twitter](https://twitter.com/Karma0131/status/1121708058927824896)
+* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/Karma0131/status/1121708058927824896)
 * La matrícula está cerrada, pero entrega por twitter y por github
 
 ## Jose Daniel García Espinel
