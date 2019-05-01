@@ -2,22 +2,10 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
-## Cesar Castro
-
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/CesarCa92440466/status/1122215684367429633)
-* La matrícula está cerrada, pero entrega por twitter
-
-## Carlos Marco (Karl131)
-
-* Total Bitpoints: 3/10
-* Tutorial 2: 1/6. [Twitter 1](https://twitter.com/Karma0131/status/1121710062320455686)
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/Karma0131/status/1121708058927824896)
-* La matrícula está cerrada, pero entrega por twitter y por github (erróneo)
-
 ## Jose Daniel García Espinel
 
+* Total Bitpoints: 200/260
+* Tutorial 18: 10/20+10 bitpoints por las explicaciones. [Twitter 1](https://twitter.com/ttinerfeno/status/1122438954719023104), [Twitter 2](https://twitter.com/ttinerfeno/status/1122439262257975296). Falta Ejercicio 3. Falta github
 * Total Bitpoints: 180/240
 * Tutorial 17: 17/20 + 21. [Twitter 1](https://twitter.com/ttinerfeno/status/1120047895946960897), [Twitter 2](https://twitter.com/ttinerfeno/status/1120049914405367808), [Twitter 3](https://twitter.com/ttinerfeno/status/1120281505585094656), [Twitter 4](https://twitter.com/ttinerfeno/status/1120325884571992075). Falta github.  +21 bitpoints por las explicaciones en los vídeos
 * Total Bitpoints: 142/220
@@ -31,6 +19,20 @@ notas
 * Total Bitpoints: 86/140
 * Tutorial 12: 13/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233), [Twitter 3](https://twitter.com/ttinerfeno/status/1092156150420856832), [Twitter 4](https://twitter.com/ttinerfeno/status/1092156202027544579). Faltan entregas por github
 * Tenía 73 Bitpoints (Aspirante a Padawan)
+
+## Cesar Castro
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/CesarCa92440466/status/1122215684367429633)
+* La matrícula está cerrada, pero entrega por twitter
+
+## Carlos Marco (Karl131)
+
+* Total Bitpoints: 3/10
+* Tutorial 2: 1/6. [Twitter 1](https://twitter.com/Karma0131/status/1121710062320455686)
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/Karma0131/status/1121708058927824896)
+* La matrícula está cerrada, pero entrega por twitter y por github (erróneo)
 
 ## Antonio Mesa Casares (cybermito)
 
