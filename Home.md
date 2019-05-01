@@ -2,13 +2,19 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Cesar Castro
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/CesarCa92440466/status/1122215684367429633)
+* La matrícula está cerrada, pero entrega por twitter
+
 ## Carlos Marco (Karl131)
 
 * Total Bitpoints: 3/10
 * Tutorial 2: 1/6. [Twitter 1](https://twitter.com/Karma0131/status/1121710062320455686)
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Twitter 1](https://twitter.com/Karma0131/status/1121708058927824896)
-* La matrícula está cerrada, pero entrega por twitter y por github
+* La matrícula está cerrada, pero entrega por twitter y por github (erróneo)
 
 ## Jose Daniel García Espinel
 
