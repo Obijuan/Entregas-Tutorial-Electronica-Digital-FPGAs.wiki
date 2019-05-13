@@ -2,6 +2,12 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Alberto Mouriz
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. No encuentre en twitter. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1241)
+* Ha enviado por twitter. El periodo de matriculación está cerrado
+
 ## Jose Daniel García Espinel
 
 * Total Bitpoints: 291/300
