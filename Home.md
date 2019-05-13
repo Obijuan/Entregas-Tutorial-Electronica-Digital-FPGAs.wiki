@@ -5,7 +5,7 @@ notas
 ## Jose Daniel García Espinel
 
 * Total Bitpoints: 263/300
-* Tutorial 20: 4/20+5. [Twitter 1](https://twitter.com/ttinerfeno/status/1127291798559260672)
+* Tutorial 20: 8/20+10. [Twitter 1](https://twitter.com/ttinerfeno/status/1127291798559260672), [Twitter 2](https://twitter.com/ttinerfeno/status/1127296080285261825)
 * Total Bitponts: 254/280
 * Tutorial 19: 17/20+20. [Twitter 1](https://twitter.com/ttinerfeno/status/1125109449809645571), [Twitter 2](https://twitter.com/ttinerfeno/status/1125111881864237056), [Twitter 3](https://twitter.com/ttinerfeno/status/1125115665554313217), [Twitter 4](https://twitter.com/ttinerfeno/status/1125166224797773825). Falta github. +20 Bitponts por las explicaciones de los vídeos
 * Total Bitpoints: 217/260
