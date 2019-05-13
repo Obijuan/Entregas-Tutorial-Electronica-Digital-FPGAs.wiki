@@ -2,14 +2,10 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
-## Fernandoysla
-
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Twitter](https://twitter.com/fernandoysla/status/1124398980681687040). Falta github
-* Ha enviado por twitter. El periodo de matriculación está cerrado
-
 ## Jose Daniel García Espinel
 
+* Total Bitponts: 254/280
+* Tutorial 19: 17/20+20. [Twitter 1](https://twitter.com/ttinerfeno/status/1125109449809645571), [Twitter 2](https://twitter.com/ttinerfeno/status/1125111881864237056), [Twitter 3](https://twitter.com/ttinerfeno/status/1125115665554313217), [Twitter 4](https://twitter.com/ttinerfeno/status/1125166224797773825). Falta github. +20 Bitponts por las explicaciones de los vídeos
 * Total Bitpoints: 217/260
 * Tutorial 18: 17/20+20 bitpoints por las explicaciones. [Twitter 1](https://twitter.com/ttinerfeno/status/1122438954719023104), [Twitter 2](https://twitter.com/ttinerfeno/status/1122439262257975296), [Twitter 3](https://twitter.com/ttinerfeno/status/1124071654190137345), [Twitter 4](https://twitter.com/ttinerfeno/status/1124344425084260354). Falta github (+20 Bitponts por las explicaciones en los vídeos)
 * Total Bitpoints: 180/240
@@ -25,6 +21,12 @@ notas
 * Total Bitpoints: 86/140
 * Tutorial 12: 13/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233), [Twitter 3](https://twitter.com/ttinerfeno/status/1092156150420856832), [Twitter 4](https://twitter.com/ttinerfeno/status/1092156202027544579). Faltan entregas por github
 * Tenía 73 Bitpoints (Aspirante a Padawan)
+
+## Fernandoysla
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/fernandoysla/status/1124398980681687040). Falta github
+* Ha enviado por twitter. El periodo de matriculación está cerrado
 
 ## Cesar Castro
 
