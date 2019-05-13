@@ -4,9 +4,11 @@ notas
 
 ## Alberto Mouriz
 
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. No encuentre en twitter. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1241)
-* Ha enviado por twitter. El periodo de matriculación está cerrado
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1241)
+* Tutorial 1: 4/4. No encuentre en twitter. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1241) **[Completo]**
+* El periodo de matriculación está cerrado. Ha enviado por github
+* Tiene Alhambra-II
 
 ## Jose Daniel García Espinel
 
