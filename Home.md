@@ -2,6 +2,12 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Fernandoysla
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/fernandoysla/status/1124398980681687040). Falta github
+* Ha enviado por twitter. El periodo de matriculación está cerrado
+
 ## Jose Daniel García Espinel
 
 * Total Bitpoints: 217/260
