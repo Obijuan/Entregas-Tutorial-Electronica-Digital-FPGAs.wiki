@@ -3,7 +3,8 @@ notas
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
 ## Jose Daniel García Espinel
-
+* Total bitpoints: x/320
+* Tutorial 21: x/20. [Twitter 1](https://twitter.com/ttinerfeno/status/1128720394821808129)
 * Total Bitpoints: 291/300
 * Tutorial 20: 17/20+20. [Twitter 1](https://twitter.com/ttinerfeno/status/1127291798559260672), [Twitter 2](https://twitter.com/ttinerfeno/status/1127296080285261825), [Twitter 3](https://twitter.com/ttinerfeno/status/1127300167852539906). Falta libre. Falta github
 * Total Bitponts: 254/280
