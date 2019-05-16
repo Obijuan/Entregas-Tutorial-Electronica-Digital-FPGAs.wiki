@@ -2,14 +2,6 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
-## Alberto Mouriz
-
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1241)
-* Tutorial 1: 4/4. No encuentre en twitter. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1241) **[Completo]**
-* El periodo de matriculación está cerrado. Ha enviado por github
-* Tiene Alhambra-II
-
 ## Jose Daniel García Espinel
 
 * Total Bitpoints: 291/300
@@ -31,6 +23,14 @@ notas
 * Total Bitpoints: 86/140
 * Tutorial 12: 13/16. [Twitter 1](https://twitter.com/ttinerfeno/status/1091804495087046657), [Twitter 2](https://twitter.com/ttinerfeno/status/1091810430333407233), [Twitter 3](https://twitter.com/ttinerfeno/status/1092156150420856832), [Twitter 4](https://twitter.com/ttinerfeno/status/1092156202027544579). Faltan entregas por github
 * Tenía 73 Bitpoints (Aspirante a Padawan)
+
+## Alberto Mouriz
+
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1241)
+* Tutorial 1: 4/4. No encuentre en twitter. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1241) **[Completo]**
+* El periodo de matriculación está cerrado. Ha enviado por github
+* Tiene Alhambra-II
 
 ## Fernandoysla
 
