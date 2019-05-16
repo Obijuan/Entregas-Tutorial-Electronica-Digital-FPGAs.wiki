@@ -6,7 +6,7 @@ notas
 * +5 Bitpoints por logo subido: [Github](https://github.com/FPGAwars/icestudio-block-icons/pull/24)
 * +5 Bitpoints por logo subido: [Github](https://github.com/FPGAwars/icestudio-block-icons/pull/23)
 * Total bitpoints: 308/320
-* Tutorial 21: 17/20. [Twitter 1](https://twitter.com/ttinerfeno/status/1128720394821808129), [Twitter 2](https://twitter.com/ttinerfeno/status/1128724565998407680), [Twitter 3](https://twitter.com/ttinerfeno/status/1128732036343189505), [Twitter 4](https://twitter.com/ttinerfeno/status/1128743286032740357). Falta Github
+* Tutorial 21: 17/20 +5. [Twitter 1](https://twitter.com/ttinerfeno/status/1128720394821808129), [Twitter 2](https://twitter.com/ttinerfeno/status/1128724565998407680), [Twitter 3](https://twitter.com/ttinerfeno/status/1128732036343189505), [Twitter 4](https://twitter.com/ttinerfeno/status/1128743286032740357). Falta Github. +5 Bitpoints por las explicaciones Ej2.
 * Total Bitpoints: 291/300
 * Tutorial 20: 17/20+20. [Twitter 1](https://twitter.com/ttinerfeno/status/1127291798559260672), [Twitter 2](https://twitter.com/ttinerfeno/status/1127296080285261825), [Twitter 3](https://twitter.com/ttinerfeno/status/1127300167852539906). Falta libre. Falta github
 * Total Bitponts: 254/280
