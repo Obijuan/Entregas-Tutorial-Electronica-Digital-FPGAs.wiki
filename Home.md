@@ -4,6 +4,8 @@ notas
 
 ## José Ramón Tavío
 
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1132971638511874054), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1132975539092893696), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1242) **[Completado]**
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1131532157384630274), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1131532540223905792), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1242) **[Completado]**
 * Se incorpora 2019-05-23. Plazo matrícula cerrado, pero hacemos excepción
