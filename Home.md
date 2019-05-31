@@ -2,6 +2,12 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## José Ramón Tavío
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1131532157384630274), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1131532540223905792), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1242) **[Completado]**
+* Se incorpora 2019-05-23. Plazo matrícula cerrado, pero hacemos excepción
+
 ## Jose Daniel García Espinel
 
 * Total Bitpoints 320/320 (+13)
