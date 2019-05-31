@@ -4,6 +4,8 @@ notas
 
 ## José Ramón Tavío
 
+* Total Bitpoints: 36/51
+* Tutorial 6: 11/11. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1133772100978827269), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1133772239114035202), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1133772421645918209), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1133772581805449218), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1133772786818834434), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1133772901453324288), [Twitter 7](https://twitter.com/JoseRamonTavio/status/1133804280148824064) **[Completado]**
 * Total Bitpoints: 25/40
 * Tutorial 5: 7/9. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1133033423117922304), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1133381662807662593), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1133756258350182400), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1242)
 * Total Bitpoints: 18/31
