@@ -4,8 +4,7 @@ notas
 
 ## Juan Feliz
 
-*[Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1243)
-* Recebido un commit, sin nada. Añadido como observador
+* Recebido un commit, sin nada. Añadido como observador. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1243)
 
 ## José Ramón Tavío
 
