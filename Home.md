@@ -2,6 +2,11 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Juan Feliz
+
+*[Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1243)
+* Recebido un commit, sin nada. Añadido como observador
+
 ## José Ramón Tavío
 
 * Total Bitpoints: 47/62
