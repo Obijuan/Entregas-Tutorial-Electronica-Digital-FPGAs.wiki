@@ -4,6 +4,8 @@ notas
 
 ## José Ramón Tavío
 
+* Total Bitpoints: 47/62
+* Tutorial 7: 11/11. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1133974626856517632), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1133974640949379072), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1134005765453373441), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1134005767936389120), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1134005942327173120), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1134009363813691392), [Twitter 7](https://twitter.com/JoseRamonTavio/status/1134009366728925184), [Twiter 8](https://twitter.com/JoseRamonTavio/status/1134027202956320768)
 * Total Bitpoints: 36/51
 * Tutorial 6: 11/11. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1133772100978827269), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1133772239114035202), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1133772421645918209), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1133772581805449218), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1133772786818834434), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1133772901453324288), [Twitter 7](https://twitter.com/JoseRamonTavio/status/1133804280148824064) **[Completado]**
 * Total Bitpoints: 25/40
