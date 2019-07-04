@@ -5,7 +5,7 @@ notas
 ## Juan Feliz
 
 * Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1244)
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1244) **[Completado]**
 * Recebido un commit, sin nada. Añadido como observador. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1243)
 
 ## José Ramón Tavío
