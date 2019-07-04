@@ -5,7 +5,7 @@ notas
 ## José Ramón Tavío
 
 * Total Bitpoints: 57/80
-* Tutorial 8: 10/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1245). Falta Ejercicio 3
+* Tutorial 8: 10/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1245). [Twitter 1](https://twitter.com/JoseRamonTavio/status/1134870689142497281), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1134870694184005633), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1134870906348724224), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1134870909758693376), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1135202715246694400), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1135202718191165440), Falta Ejercicio 3
 * Total Bitpoints: 47/62
 * Tutorial 7: 11/11. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1133974626856517632), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1133974640949379072), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1134005765453373441), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1134005767936389120), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1134005942327173120), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1134009363813691392), [Twitter 7](https://twitter.com/JoseRamonTavio/status/1134009366728925184), [Twiter 8](https://twitter.com/JoseRamonTavio/status/1134027202956320768)
 * Total Bitpoints: 36/51
