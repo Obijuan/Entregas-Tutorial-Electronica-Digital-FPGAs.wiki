@@ -2,18 +2,10 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
-## Juan Feliz
-
-* Total Bitpoints: 19/21
-* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1244). Falta Ej. 2
-* Total Bitpoints: 10/10. 
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1244) 
-* Total Bitpoints: 4/4 **[Completado]**
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1244) **[Completado]**
-* Recebido un commit, sin nada. Añadido como observador. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1243)
-
 ## José Ramón Tavío
 
+* Total Bitpoints: 57/80
+* Tutorial 8: 10/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1245). Falta Ejercicio 3
 * Total Bitpoints: 47/62
 * Tutorial 7: 11/11. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1133974626856517632), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1133974640949379072), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1134005765453373441), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1134005767936389120), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1134005942327173120), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1134009363813691392), [Twitter 7](https://twitter.com/JoseRamonTavio/status/1134009366728925184), [Twiter 8](https://twitter.com/JoseRamonTavio/status/1134027202956320768)
 * Total Bitpoints: 36/51
@@ -29,6 +21,16 @@ notas
 * Tutorial 1: 4/4. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1131532157384630274), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1131532540223905792), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1242) **[Completado]**
 * Tiene Alhambra-II
 * Se incorpora 2019-05-23. Plazo matrícula cerrado, pero hacemos excepción
+
+## Juan Feliz
+
+* Total Bitpoints: 19/21
+* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1244). Falta Ej. 2
+* Total Bitpoints: 10/10. 
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1244) 
+* Total Bitpoints: 4/4 **[Completado]**
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1244) **[Completado]**
+* Recebido un commit, sin nada. Añadido como observador. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1243)
 
 ## Jose Daniel García Espinel
 
