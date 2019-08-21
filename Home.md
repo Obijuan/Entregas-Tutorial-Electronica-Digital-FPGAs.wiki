@@ -2,6 +2,11 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Fabián Álvarez
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/fabianrgl83/status/1161650934352666624)
+
 ## Angel Millán (@angelmicelti)  
 
 * Total Bitpoints: 300/300 (+50)
