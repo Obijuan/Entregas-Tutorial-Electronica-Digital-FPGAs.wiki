@@ -4,8 +4,12 @@ notas
 
 ## Andrés González
 
-* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/Zupay6/status/1154217862153854981), [Twitter 2](https://twitter.com/Zupay6/status/1154218817175937024). Ha enviado el ejericio 3 (github) por twitter... pero en github no veo nada, salvo que sea el usuario pikipaco
+* Total Bitpoints: 5/10
+* Tutorial 2: 3/6. [Twitter 1](https://twitter.com/Zupay6/status/1154236674882318336), [Twitter 2](https://twitter.com/Zupay6/status/1154237483464495109). También envía ejercicio 3 por twitter, pero en github no veo nada
 * Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/Zupay6/status/1154217862153854981), [Twitter 2](https://twitter.com/Zupay6/status/1154218817175937024). Ha enviado el ejericio 3 (github) por twitter... pero en github no veo nada, salvo que sea el usuario pikipaco
+* Tiene alhambra II
+
 
 ## Angel Millán (@angelmicelti)  
 
