@@ -3,7 +3,8 @@ notas
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
 ## Andrés González
-* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/Zupay6/status/1154217862153854981), [Twitter 2](https://twitter.com/Zupay6/status/1154218817175937024)
+
+* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/Zupay6/status/1154217862153854981), [Twitter 2](https://twitter.com/Zupay6/status/1154218817175937024). Ha enviado el ejericio 3 (github) por twitter... pero en github no veo nada, salvo que sea el usuario pikipaco
 * Total Bitpoints: 2/4
 
 ## Angel Millán (@angelmicelti)  
