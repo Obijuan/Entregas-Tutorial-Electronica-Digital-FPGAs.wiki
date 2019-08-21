@@ -2,6 +2,10 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Andrés González
+* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/Zupay6/status/1154217862153854981), [Twitter 2](https://twitter.com/Zupay6/status/1154218817175937024)
+* Total Bitpoints: 2/4
+
 ## Angel Millán (@angelmicelti)  
 
 * Total bitpoints: 158/158 (+7)
