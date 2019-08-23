@@ -4,6 +4,8 @@ notas
 
 ## Fabián Álvarez
 
+* Total Bitpoints: 3/10
+* Tutorial 2: 1/6. [Twitter](https://twitter.com/fabianrgl83/status/1164166835253719040). Falta ejercicio 2. Falta entrega por github
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Twitter](https://twitter.com/fabianrgl83/status/1161650934352666624). Falta entrega por github
 
