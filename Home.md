@@ -4,10 +4,10 @@ notas
 
 ## Fabián Álvarez
 
-* Total Bitponts: 5/21
-* Tutorial 3: 2/11. [Twitter](https://twitter.com/fabianrgl83/status/1164265395378958336). Falta ejerccio 2
+* Total Bitponts: 7/21
+* Tutorial 3: 4/11. [Twitter 1](https://twitter.com/fabianrgl83/status/1164265395378958336), [Twitter 2](https://twitter.com/fabianrgl83/status/1164527935849672705). Falta ejerccio 3. Falta ejercicio libre. Falta entrega por github
 * Total Bitpoints: 3/10
-* Tutorial 2: 1/6. [Twitter](https://twitter.com/fabianrgl83/status/1164166835253719040). Faltan ejercicio 2 y 3. Falta ejercicio libre. Falta entrega por github
+* Tutorial 2: 1/6. [Twitter](https://twitter.com/fabianrgl83/status/1164166835253719040). Faltan ejercicio 2. Falta entrega por github
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Twitter](https://twitter.com/fabianrgl83/status/1161650934352666624). Falta entrega por github
 * Es el usuario [espiral951](https://github.com/espiral951) en github. Está subiendo cosas a un repo propio, pero no ha hecho pull-req al repo de entregas
