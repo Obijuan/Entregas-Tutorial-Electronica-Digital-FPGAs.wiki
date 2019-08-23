@@ -2,6 +2,14 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## MrManlu
+
+* Total Bipoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1252), [Twitter](https://twitter.com/MrManlu/status/1164607454220603392) **[Completado]**
+* Total Bitponts: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1198), [Twitter 1](https://twitter.com/MrManlu/status/1083523920312107008) **[Completado]**
+* Los reyes magos le han traido una Alhambra II. El plazo de matriculación está cerrado, pero se hace una excepción porque ha enviado los 2 primeros ejercicios en github
+
 ## Fabián Álvarez
 
 * Total Bitponts: 7/21
@@ -618,15 +626,6 @@ notas
 * Total Bitpoints: 250
 * Premio por **veteranía** y **constancia**: +30 bitpoints (los correspondientes a todos los ejercicios libres del primer curso de la Academia Jedi de Hardware)
 * Tenía: 220
-
-
-## MrManlu
-
-* Total Bipoints: x/10
-* Tutorial 2: x/6
-* Total Bitponts: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1198), [Twitter 1](https://twitter.com/MrManlu/status/1083523920312107008) **[Completado]**
-* Los reyes magos le han traido una Alhambra II. El plazo de matriculación está cerrado, pero se hace una excepción porque ha enviado los 2 primeros ejercicios en github
 
 ## ChuxMan
 
