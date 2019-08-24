@@ -2,6 +2,13 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## PikiPaco
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/2. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1253). Falta entrega por github
+* Lleva tiempo enviando cosas por github pero forma incorrecta. No logra hacer un pull-request
+* Tiene Alhambra-II
+
 ## MrManlu
 
 * Total Bipoints: 10/10
