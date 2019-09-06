@@ -2,6 +2,12 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Heiho-BitCuantico 
+
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1262)
+* Academia cerrada. Pero hace entrega: 6/sep/2019
+
 ## Mixu
 
 * Total Bitpoints: 2/4
