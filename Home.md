@@ -2,6 +2,12 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Mixu
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1261). La entrega por github no es válida: no ha subido al repo, sólo ha hecho attaches. No he visto nada por twitter
+* Academia cerrada. Pero hace entrega: 6/sep/2019
+
 
 ## Ángela Bracho (@Profesoratecno)
 
