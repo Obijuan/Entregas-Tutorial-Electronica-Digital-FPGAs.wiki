@@ -4,8 +4,8 @@ notas
 
 ## Heiho-BitCuantico 
 
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1262)
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1262). La entrega por github NO es correcta
 * Academia cerrada. Pero hace entrega: 6/sep/2019
 
 ## Mixu
