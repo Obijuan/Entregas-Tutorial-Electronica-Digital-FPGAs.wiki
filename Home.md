@@ -2,6 +2,12 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Miguel Angel Ruiz Medina
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/MiguelA27235263/status/1171763846605922305), [Twitter 2](https://twitter.com/MiguelA27235263/status/1171764264052436994), [Twitter 3](https://twitter.com/MiguelA27235263/status/1171764545137926144)
+* Academia cerrada. Pero hace entrega: 11/Sep/2019
+
 ## Heiho-BitCuantico 
 
 * Total Bitpoints: 3/10
