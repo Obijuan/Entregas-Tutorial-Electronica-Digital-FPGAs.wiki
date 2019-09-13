@@ -2,6 +2,13 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Heiho-BitCuantico 
+
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1262). La entrega por github NO es correcta
+* Academia cerrada. Pero hace entrega: 6/sep/2019
+
+
 ## Angel Millán (@angelmicelti)  
 
 * Total Bitpoints: 320/320 (+215)
@@ -41,13 +48,6 @@ notas
 * Total Bitpoints: **10/10**
 * Tutorial 2: 6/6. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/884). [Entrega twiter 1](https://twitter.com/angelmicelti/status/1034941890108551168), [Entrega twiter 2](https://twitter.com/angelmicelti/status/1034944966966083585) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/angelmicelti/status/1034397218806145025), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/878) **[Completado]**
-
-
-## Heiho-BitCuantico 
-
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1262). La entrega por github NO es correcta
-* Academia cerrada. Pero hace entrega: 6/sep/2019
 
 ## Mixu
 
