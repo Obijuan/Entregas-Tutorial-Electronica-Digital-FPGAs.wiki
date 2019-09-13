@@ -4,6 +4,8 @@ notas
 
 ## Heiho-BitCuantico 
 
+* Total Bitpoints: 3/10
+* Tutorial 2: 1/6. [Twitter](https://twitter.com/Heiho_Cuantico/status/1170115287804518405). Falta Ej 2. Falta entrega por github
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1262). La entrega por github NO es correcta
 * Academia cerrada. Pero hace entrega: 6/sep/2019
