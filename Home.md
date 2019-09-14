@@ -4,7 +4,8 @@ notas
 
 ## Héctor López (@Afuallapis)
 
-* Tutorial 13: x/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1265), [Twitter 1](https://twitter.com/Afuallapis/status/1172565851515576320), [Twitter 2](https://twitter.com/Afuallapis/status/1172566568682893312), [Twitter 3](https://twitter.com/Afuallapis/status/1172566908236947456), [Twitter 4](https://twitter.com/Afuallapis/status/1172567211355103232), [Twitter 5](https://twitter.com/Afuallapis/status/1172567562443546625) **[Completado]**
+* Total Bitpoints: 158/158 (+3)
+* Tutorial 13: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1265), [Twitter 1](https://twitter.com/Afuallapis/status/1172565851515576320), [Twitter 2](https://twitter.com/Afuallapis/status/1172566568682893312), [Twitter 3](https://twitter.com/Afuallapis/status/1172566908236947456), [Twitter 4](https://twitter.com/Afuallapis/status/1172567211355103232), [Twitter 5](https://twitter.com/Afuallapis/status/1172567562443546625) **[Completado]**
 * Total Bitpoints: 140/140 (+3)
 * [Contribución soporte servo sg90](https://github.com/Obijuan/3D-parts/pull/2): +5 Bitpoints!
 * Total Bitpoints: 138/140
