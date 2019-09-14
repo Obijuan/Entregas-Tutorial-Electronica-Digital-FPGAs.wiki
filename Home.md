@@ -5,7 +5,7 @@ notas
 ## PikiPaco
 
 * Total Bitpoints: 13/31
-* Tutorial 4: 5/10. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1256)
+* Tutorial 4: 5/10. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1256). Falta Ej libre. Faltan entregas github
 * Total Bitpoints: 8/21
 * Tutorial 3: 3/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1263). falta Ej2. Falta Ej3
 * Total Bitponts: 5/10
