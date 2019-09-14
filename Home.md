@@ -2,6 +2,15 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## PikiPaco
+
+* Total Bitponts: 5/10
+* Tutorial 2: 3/6. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1249)
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1253). Falta entrega por github
+* Lleva tiempo enviando cosas por github pero forma incorrecta. No logra hacer un pull-request
+* Tiene Alhambra-II
+
 ## Héctor López (@Afuallapis)
 
 * Total Bitpoints: 158/158 (+3)
@@ -120,13 +129,6 @@ notas
 * Tutorial 3: 11/11. Entrega github. ([VideoBlog 1](https://www.youtube.com/watch?v=1W7dp74U6sE)) **[Completado]**
 * Tutorial 2: 6/6 Bitpoints [Entrega en github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/847) **[Completado]**
 * Tutorial 1: 4/4 Bitpoints (Entrega en github) **[Completado]**
-
-## PikiPaco
-
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/2. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1253). Falta entrega por github
-* Lleva tiempo enviando cosas por github pero forma incorrecta. No logra hacer un pull-request
-* Tiene Alhambra-II
 
 ## MrManlu
 
