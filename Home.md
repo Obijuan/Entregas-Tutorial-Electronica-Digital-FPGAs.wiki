@@ -4,8 +4,8 @@ notas
 
 ## PikiPaco
 
-* Total Bitpoints: x/80
-* Tutorial 8: x/18
+* Total Bitpoints: 19/80
+* Tutorial 8: 3/18. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1259). No hay vídeos. Faltan entreas por github. No hay ej. libre
 * Total Bitpoints: 16/62
 * Tutorial 7: 0/11. No entregado
 * Total Bitpoints: 16/51
