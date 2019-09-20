@@ -2,6 +2,14 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Heiho-BitCuantico 
+
+* Total Bitpoints: 5/10
+* Tutorial 2: 1/6. [Twitter](https://twitter.com/Heiho_Cuantico/status/1170115287804518405). Falta Ej 2. Falta entrega por github
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1262). La entrega por github NO es correcta. [Github. Segundo intento](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1269). Correcto! **[Completado]**
+* Academia cerrada. Pero hace entrega: 6/sep/2019
+
 ## PikiPaco
 
 * Total Bitpoints: 22/94
