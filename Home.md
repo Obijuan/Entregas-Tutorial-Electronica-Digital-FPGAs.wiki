@@ -2,6 +2,16 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Andrés González (Zupayruna96)
+
+* Total Bitpoints: 6/21
+* Tutorial 3: 1/11. [Twitter 1](https://twitter.com/Zupay6/status/1154248237022416896). Falta Ej1. Falta Ej2. Falta ej libre. Faltan entregas por github
+* Total Bitpoints: 5/10
+* Tutorial 2: 3/6. [Twitter 1](https://twitter.com/Zupay6/status/1154236674882318336), [Twitter 2](https://twitter.com/Zupay6/status/1154237483464495109). También envía ejercicio 3 por twitter, pero en github no veo nada
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/Zupay6/status/1154217862153854981), [Twitter 2](https://twitter.com/Zupay6/status/1154218817175937024). Ha enviado el ejericio 3 (github) por twitter... pero en github no veo nada, salvo que sea el usuario pikipaco
+* Tiene alhambra II
+
 ## Heiho-BitCuantico 
 
 * Total Bitpoints: 5/10
@@ -217,13 +227,6 @@ notas
 * Tutorial 1: 4/4. Entregado por github **[Completado]**
 * Tiene Alhambra II
 
-## Andrés González
-
-* Total Bitpoints: 5/10
-* Tutorial 2: 3/6. [Twitter 1](https://twitter.com/Zupay6/status/1154236674882318336), [Twitter 2](https://twitter.com/Zupay6/status/1154237483464495109). También envía ejercicio 3 por twitter, pero en github no veo nada
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/Zupay6/status/1154217862153854981), [Twitter 2](https://twitter.com/Zupay6/status/1154218817175937024). Ha enviado el ejericio 3 (github) por twitter... pero en github no veo nada, salvo que sea el usuario pikipaco
-* Tiene alhambra II
 
 
 ## José Ramón Tavío
