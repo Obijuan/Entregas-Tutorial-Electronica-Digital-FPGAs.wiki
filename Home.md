@@ -4,7 +4,8 @@ notas
 
 ## Angel Millán (@angelmicelti)  
 
-
+* Total Bitpoints: 360/360 (+235)
+* Tutorial 23: 20/20
 * Total Bitpoints: 340/340 (+235)
 * Tutorial 22: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1271), [Twitter 1](https://twitter.com/angelmicelti/status/1175763293627138048) **[Completado]** Ejercicios muy buenos: +20 bitpoints
 * Total Bitpoints: 320/320 (+215)
