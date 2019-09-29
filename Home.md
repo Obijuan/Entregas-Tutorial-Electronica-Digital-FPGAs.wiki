@@ -4,10 +4,10 @@ notas
 
 ## Andrés González (Zupayruna96)
 
-* Total Bitpoints: 36/80
+* Total Bitpoints: 47/80
 * Tutorial 8: 7/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1270), [Twitter 1](https://twitter.com/Zupay6/status/1174495441095933952), [Twitter 2](https://twitter.com/Zupay6/status/1174497550688227329)
 * Tutorial 7: 0/11
-* Tutorial 6: 0/11
+* Tutorial 6: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1273), [Twitter 1](https://twitter.com/Zupay6/status/1175858474133131273), [Twitter 2](https://twitter.com/Zupay6/status/1175860936923656192), [Twitter 3](https://twitter.com/Zupay6/status/1175861175021649921), [Twitter 4](https://twitter.com/Zupay6/status/1175861393234567168)  **[Completado]**
 * Total Bitpoints: 29/40
 * Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1270), [Twitter](https://twitter.com/Zupay6/status/1174104379215028224), [Twitter 2](https://twitter.com/Zupay6/status/1174104621461188608), [Twitter 3](https://twitter.com/Zupay6/status/1174104855645970432), [Twitter 4](https://twitter.com/Zupay6/status/1174108258291896321) **[Completado]**
 * Total Bitpoints: 20/31
