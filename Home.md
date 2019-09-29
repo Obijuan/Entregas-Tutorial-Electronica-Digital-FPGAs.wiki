@@ -2,6 +2,25 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Andrés González (Zupayruna96)
+
+* Total Bitpoints: 33/80
+* Tutorial 8: 7/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1270), [Twitter 1](https://twitter.com/Zupay6/status/1174495441095933952), [Twitter 2](https://twitter.com/Zupay6/status/1174497550688227329)
+* Tutorial 7: 0/11
+* Tutorial 6: 0/11
+* Total Bitpoints: 26/40
+* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1270), [Twitter](https://twitter.com/Zupay6/status/1174104379215028224), [Twitter 2](https://twitter.com/Zupay6/status/1174104621461188608), [Twitter 3](https://twitter.com/Zupay6/status/1174104855645970432), [Twitter 4](https://twitter.com/Zupay6/status/1174108258291896321) **[Completado]**
+* Total Bitpoints: 17/31
+* Tutorial 4: 9/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1270), [Twitter 1](https://twitter.com/Zupay6/status/1174112452516208640), [Twitter 2](https://twitter.com/Zupay6/status/1174112680392757248), [Twitter 3](https://twitter.com/Zupay6/status/1174112944394838016). Falta Ej3
+* Total Bitpoints: 8/21
+* Tutorial 3: 1/11. [Twitter 1](https://twitter.com/Zupay6/status/1154248237022416896). Falta Ej1. Falta Ej2. Falta ej libre. Faltan entregas por github
+* Total Bitpoints: 7/10
+* Tutorial 2: 3/6. [Twitter 1](https://twitter.com/Zupay6/status/1154236674882318336), [Twitter 2](https://twitter.com/Zupay6/status/1154237483464495109). También envía ejercicio 3 por twitter, pero en github no veo nada
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1273), [Twitter 1](https://twitter.com/Zupay6/status/1154217862153854981), [Twitter 2](https://twitter.com/Zupay6/status/1154218817175937024) **[Completado]**
+
+* Tiene alhambra II
+
 ## Héctor López (@Afuallapis)
 
 * Total Bitpoints:172/172 (+3)
@@ -62,24 +81,6 @@ notas
 * Total Bitpoints: **10/10**
 * Tutorial 2: 6/6. [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/884). [Entrega twiter 1](https://twitter.com/angelmicelti/status/1034941890108551168), [Entrega twiter 2](https://twitter.com/angelmicelti/status/1034944966966083585) **[Completado]**
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/angelmicelti/status/1034397218806145025), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/878) **[Completado]**
-
-## Andrés González (Zupayruna96)
-
-* Total Bitpoints: 31/80
-* Tutorial 8: 7/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1270), [Twitter 1](https://twitter.com/Zupay6/status/1174495441095933952), [Twitter 2](https://twitter.com/Zupay6/status/1174497550688227329)
-* Tutorial 7: 0/11
-* Tutorial 6: 0/11
-* Total Bitpoints: 24/40
-* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1270), [Twitter](https://twitter.com/Zupay6/status/1174104379215028224), [Twitter 2](https://twitter.com/Zupay6/status/1174104621461188608), [Twitter 3](https://twitter.com/Zupay6/status/1174104855645970432), [Twitter 4](https://twitter.com/Zupay6/status/1174108258291896321) **[Completado]**
-* Total Bitpoints: 15/31
-* Tutorial 4: 9/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1270), [Twitter 1](https://twitter.com/Zupay6/status/1174112452516208640), [Twitter 2](https://twitter.com/Zupay6/status/1174112680392757248), [Twitter 3](https://twitter.com/Zupay6/status/1174112944394838016). Falta Ej3
-* Total Bitpoints: 6/21
-* Tutorial 3: 1/11. [Twitter 1](https://twitter.com/Zupay6/status/1154248237022416896). Falta Ej1. Falta Ej2. Falta ej libre. Faltan entregas por github
-* Total Bitpoints: 5/10
-* Tutorial 2: 3/6. [Twitter 1](https://twitter.com/Zupay6/status/1154236674882318336), [Twitter 2](https://twitter.com/Zupay6/status/1154237483464495109). También envía ejercicio 3 por twitter, pero en github no veo nada
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/Zupay6/status/1154217862153854981), [Twitter 2](https://twitter.com/Zupay6/status/1154218817175937024). Ha enviado el ejericio 3 (github) por twitter... pero en github no veo nada, salvo que sea el usuario pikipaco
-* Tiene alhambra II
 
 ## Heiho-BitCuantico 
 
