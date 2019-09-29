@@ -4,6 +4,8 @@ notas
 
 ## Andrés González (Zupayruna96)
 
+* Total Bitpoints: 90/110
+* Tutorial 10: 8/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1273), [Twitter 1](https://twitter.com/Zupay6/status/1175913406202818561), [Twitter 2](https://twitter.com/Zupay6/status/1175913689104506880). Falta Ej3. Falta Ej Libre
 * Total Bitpoints: 72/94
 * Tutorial 9: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1273), [Twitter 1](https://twitter.com/Zupay6/status/1175873040174997509), [Twitter 2](https://twitter.com/Zupay6/status/1175873470930067456), [Twitter 3](https://twitter.com/Zupay6/status/1175873845431078914), [Twitter 4](https://twitter.com/Zupay6/status/1175874077095026688) **[Completado]**
 * Total Bitpoints: 58/80
