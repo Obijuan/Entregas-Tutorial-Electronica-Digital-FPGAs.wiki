@@ -15,10 +15,10 @@ notas
 * Total Bitpoints: 11/21
 * Tutorial 3: 1/11. [Twitter 1](https://twitter.com/Zupay6/status/1154248237022416896). Falta Ej1. Falta Ej2. Falta ej libre. Faltan entregas por github
 * Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1273),[Twitter 1](https://twitter.com/Zupay6/status/1154236674882318336), [Twitter 2](https://twitter.com/Zupay6/status/1154237483464495109) **[Completado]**
 
 ## TEST
 
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1273),[Twitter 1](https://twitter.com/Zupay6/status/1154236674882318336), [Twitter 2](https://twitter.com/Zupay6/status/1154237483464495109) **[Completado]**
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1273), [Twitter 1](https://twitter.com/Zupay6/status/1154217862153854981), [Twitter 2](https://twitter.com/Zupay6/status/1154218817175937024) **[Completado]**
 
 * Tiene alhambra II
