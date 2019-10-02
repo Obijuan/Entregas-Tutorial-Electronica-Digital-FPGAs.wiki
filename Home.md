@@ -2,6 +2,14 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Cristian Andrés
+
+* Total Bitpoints: 11/21
+* Tutorial 3: 11/11. [Twitter 1](https://twitter.com/Heiho_Cuantico/status/1179168189357404166), [Twitter 2](https://twitter.com/Heiho_Cuantico/status/1179172374983380997), [Twitter 3](https://twitter.com/Heiho_Cuantico/status/1179199849092308993), [Twitter 4](https://twitter.com/Heiho_Cuantico/status/1179200398801936386) Concedido el ejercicio libre por los tuits enviados. **[Completado]**
+* Tutorial 2: 0/6. No entregado
+* Tutorial 1: 0/4. No entregado
+* 2019/oct/02: Envía este primer [Twitter](https://twitter.com/Heiho_Cuantico/status/1179166322103599104)
+
 ## Andrés González (Zupayruna96)
 
 * Total Bitpoints: 114/124
