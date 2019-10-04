@@ -2,10 +2,10 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
-## Cristian Andrés
+## Cristian Andrés (Heiho Bitcuantico)
 
-* Total Bitpoints: 6/21
-* Tutorial 3: 6/11. [Twitter 1](https://twitter.com/Heiho_Cuantico/status/1179168189357404166), [Twitter 2](https://twitter.com/Heiho_Cuantico/status/1179172374983380997), [Twitter 3](https://twitter.com/Heiho_Cuantico/status/1179199849092308993), [Twitter 4](https://twitter.com/Heiho_Cuantico/status/1179200398801936386) Concedido el ejercicio libre por los tuits enviados. Falta Ej 3.Faltan entregas github
+* Total Bitpoints: 8/21
+* Tutorial 3: 8/11. [Twitter 1](https://twitter.com/Heiho_Cuantico/status/1179168189357404166), [Twitter 2](https://twitter.com/Heiho_Cuantico/status/1179172374983380997), [Twitter 3](https://twitter.com/Heiho_Cuantico/status/1179199849092308993), [Twitter 4](https://twitter.com/Heiho_Cuantico/status/1179200398801936386) Concedido el ejercicio libre por los tuits enviados. Falta Ej 3
 * Tutorial 2: 0/6. No entregado
 * Tutorial 1: 0/4. No entregado
 * 2019/oct/02: Envía este primer [Twitter](https://twitter.com/Heiho_Cuantico/status/1179166322103599104)
