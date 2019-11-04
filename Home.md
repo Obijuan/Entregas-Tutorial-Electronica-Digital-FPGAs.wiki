@@ -4,7 +4,8 @@ notas
 
 ## Andrés González (Zupayruna96)
 
-* Total Bitpoints: 130/140
+* Total Bitpoints: 140/140
+* +10 Bitpoints por la placa entrenadora que se ha construido
 * Uso de etiquetas: +3 Bitpoints
 * Tutorial 12: 13/16. [Twitter 1](https://twitter.com/Zupay6/status/1190981110903255042), [Twitter 2](https://twitter.com/Zupay6/status/1190981497852960769), [Twitter 3](https://twitter.com/Zupay6/status/1190981713561866240), [Twitter 4](https://twitter.com/Zupay6/status/1190982052000219136). Faltan entregas por Github
 * Total Bitpoints: 114/124
