@@ -4,7 +4,7 @@ notas
 
 ## Andrés González (Zupayruna96)
 
-* Total Bitpoints: 127/40
+* Total Bitpoints: 127/140
 * Tutorial 12: 13/16. [Twitter 1](https://twitter.com/Zupay6/status/1190981110903255042), [Twitter 2](https://twitter.com/Zupay6/status/1190981497852960769), [Twitter 3](https://twitter.com/Zupay6/status/1190981713561866240), [Twitter 4](https://twitter.com/Zupay6/status/1190982052000219136). Faltan entregas por Github
 * Total Bitpoints: 114/124
 * Uso de etiquetas en los ejercicios previos: +10 Bitpoints!
