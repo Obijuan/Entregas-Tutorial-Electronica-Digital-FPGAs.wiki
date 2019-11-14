@@ -2,6 +2,13 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Santiago Navarro
+
+* Total Bitpoints: 3/10 
+* Tutorial 2: 3/6. [Twitter 1](https://twitter.com/Santiagonvrr/status/1191399981900582912). No entrega en github
+* Tutorial 1: No entregado
+* 14-Nov-2019: Envía capturas en redes sociales en respuesta al envío de otra persona de la academia. No tengo claro si es entrega o que Tiene Alhambra-II
+
 ## José Ramón Tavío
 
 * Total Bitpoints: 104/124
