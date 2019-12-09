@@ -4,8 +4,8 @@ notas
 
 ## Héctor López (@Afuallapis)
 
-* Total Bitpoints: 240/240 (+3)
-* Tutorial 17: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1281), [Twitter 1](https://twitter.com/Afuallapis/status/1203722932276596737), [Twitter 2](https://twitter.com/Afuallapis/status/1203755695977443334), [Twitter 3](https://twitter.com/Afuallapis/status/1203755901347409921), [Twitter 4](https://twitter.com/Afuallapis/status/1203756583374770176), [Twitter 5](https://twitter.com/Afuallapis/status/1203756804913684480) **[Completado]**
+* Total Bitpoints: 240/240 (+10)
+* Tutorial 17: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1281), [Twitter 1](https://twitter.com/Afuallapis/status/1203722932276596737), [Twitter 2](https://twitter.com/Afuallapis/status/1203755695977443334), [Twitter 3](https://twitter.com/Afuallapis/status/1203755901347409921), [Twitter 4](https://twitter.com/Afuallapis/status/1203756583374770176), [Twitter 5](https://twitter.com/Afuallapis/status/1203756804913684480) **[Completado]** Ejercicio libre muy bien! +7 Bitpoints!
 * Total Bitpoints: 220/220 (+3)
 * Tutorial 16: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1277), [Twitter 1](https://twitter.com/Afuallapis/status/1195795897126400001), [Twitter 2](https://twitter.com/Afuallapis/status/1195797412683689991), [Twitter 3](https://twitter.com/Afuallapis/status/1195797634587484162), [Twitter 4](https://twitter.com/Afuallapis/status/1195797873922920455), [Twitter 5](https://twitter.com/Afuallapis/status/1195798163384393731) **[Completado]**
 * Total Bitpoints: 195/195 (+3)
