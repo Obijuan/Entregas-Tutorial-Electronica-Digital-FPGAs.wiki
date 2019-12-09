@@ -2,6 +2,29 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## PikiPaco
+
+* Total Bitpoints: 25/94
+* Tutorial 9: 3/14. [Github Fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1260)
+* Total Bitpoints: 22/80
+* Tutorial 8: 3/18. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1259). No hay vídeos. Faltan entreas por github. No hay ej. libre
+* Total Bitpoints: 19/62
+* Tutorial 7: 0/11. No entregado
+* Total Bitpoints: 19/51
+* Tutorial 6: 3/11. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1257). Faltan los vídeos de los 3 ejercicios (solo puntuados los pantallazos). No hay entrega github
+* Total Bitpoints: 16/40
+* Tutorial 5: 0/9. No hay entrega
+* Total Bitpoints: 16/31
+* Tutorial 4: 5/10. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1256). Falta Ej libre. Faltan entregas github
+* Total Bitpoints: 11/21
+* Tutorial 3: 3/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1263). falta Ej2. Falta Ej3
+* Total Bitponts: 8/10
+* Tutorial 2: 6/6. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1249). [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1278). Es un pull-req extraño. Falta un pantallazo, pero se lo damos por bueno. Lo tiene todo muy liado... es un caos **[COMPLETADO]**
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1253), [Github fallida 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1268). Falta entrega por github
+* Lleva tiempo enviando cosas por github pero forma incorrecta. No logra hacer un pull-request
+* Tiene Alhambra-II
+
 ## Héctor López (@Afuallapis)
 
 * Total Bitpoints: 220/220 (+3)
@@ -147,29 +170,6 @@ notas
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1262). La entrega por github NO es correcta. [Github. Segundo intento](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1269). Correcto! **[Completado]**
 * Academia cerrada. Pero hace entrega: 6/sep/2019
-
-## PikiPaco
-
-* Total Bitpoints: 22/94
-* Tutorial 9: 3/14. [Github Fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1260)
-* Total Bitpoints: 19/80
-* Tutorial 8: 3/18. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1259). No hay vídeos. Faltan entreas por github. No hay ej. libre
-* Total Bitpoints: 16/62
-* Tutorial 7: 0/11. No entregado
-* Total Bitpoints: 16/51
-* Tutorial 6: 3/11. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1257). Faltan los vídeos de los 3 ejercicios (solo puntuados los pantallazos). No hay entrega github
-* Total Bitpoints: 13/40
-* Tutorial 5: 0/9. No hay entrega
-* Total Bitpoints: 13/31
-* Tutorial 4: 5/10. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1256). Falta Ej libre. Faltan entregas github
-* Total Bitpoints: 8/21
-* Tutorial 3: 3/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1263). falta Ej2. Falta Ej3
-* Total Bitponts: 5/10
-* Tutorial 2: 3/6. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1249)
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1253), [Github fallida 2](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1268). Falta entrega por github
-* Lleva tiempo enviando cosas por github pero forma incorrecta. No logra hacer un pull-request
-* Tiene Alhambra-II
 
 ## Miguel Angel Ruiz Medina
 
