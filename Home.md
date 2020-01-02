@@ -2,6 +2,13 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Erick José
+
+* Total Bitpoins: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/ErickJo88716675/status/1207730832846344192). Falta entrega por github
+
+https://twitter.com/ErickJo88716675/status/1207730832846344192
+
 ## Héctor López (@Afuallapis)
 
 * Total Bitpoints: 260/260 (+20)
