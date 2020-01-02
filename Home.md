@@ -4,8 +4,8 @@ notas
 
 ## Gerardo Gómez (clonehazard,chetosvsgeez )
 
-* Total Bitponts: x/240
-* Tutorial 17: x/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1283), [Twitter 1](https://twitter.com/clonehazard/status/1212090969828581381), [Twitter 2](https://twitter.com/clonehazard/status/1212091451930292225), [Twitter 3](https://twitter.com/clonehazard/status/1212092818405183488), [Twitter 4](https://twitter.com/clonehazard/status/1212093036374712321)
+* Total Bitponts: 188/240
+* Tutorial 17: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1283), [Twitter 1](https://twitter.com/clonehazard/status/1212090969828581381), [Twitter 2](https://twitter.com/clonehazard/status/1212091451930292225), [Twitter 3](https://twitter.com/clonehazard/status/1212092818405183488), [Twitter 4](https://twitter.com/clonehazard/status/1212093036374712321). Falta Ej. Libre
 * Total Bitpoints: 173/220
 * Tutorial 16: 20/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1235),[Twitter 1](https://twitter.com/clonehazard/status/1096041993585770501), [Twitter 2](https://twitter.com/clonehazard/status/1096042252143652864), [Twitter 3](https://twitter.com/clonehazard/status/1096052443127971841), [Twitter 4](https://twitter.com/clonehazard/status/1096053840242192385). Falta Ej libre
 * Total Bitpoints: 153/195
