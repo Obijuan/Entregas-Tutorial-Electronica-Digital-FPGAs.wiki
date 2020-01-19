@@ -4,6 +4,8 @@ notas
 
 ## Edher Alavez
 
+* Total Bitpoints: 3/10
+* Tutorial 2: 1/6. [Twitter](https://twitter.com/AlavezEdher/status/1215042816931516416). Falta ej. 2. Falta entregas por github
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Twitter](https://twitter.com/AlavezEdher/status/1215038335313424385). Falta entrega por github
 
