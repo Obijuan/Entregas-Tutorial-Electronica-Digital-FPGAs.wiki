@@ -2,6 +2,15 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Erick José
+
+* Total Bitpoints: 4/10
+* Tutorial 2: 2/6. [Twitter](https://twitter.com/ErickJo88716675/status/1215038189116821505). Falta entrega por github. Del ejercicio 2 falta un pantallazo>: el de la placa con el LED encendido
+* Total Bitpoins: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/ErickJo88716675/status/1207730832846344192). Falta entrega por github
+
+https://twitter.com/ErickJo88716675/status/1207730832846344192
+
 ## Estudio roble
 
 * Total Bitpoints: 172/172 (+25)
@@ -38,13 +47,6 @@ notas
 * Total Bitpoints: 89/110
 * Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1155),[Twitter 1](https://twitter.com/clonehazard/status/1070655197012209665), [Twitter 2](https://twitter.com/clonehazard/status/1072427405955002368). Falta ej. Libre
 * Tenía 76 Bitpoints
-
-## Erick José
-
-* Total Bitpoins: 2/4
-* Tutorial 1: 2/4. [Twitter](https://twitter.com/ErickJo88716675/status/1207730832846344192). Falta entrega por github
-
-https://twitter.com/ErickJo88716675/status/1207730832846344192
 
 ## Héctor López (@Afuallapis)
 
