@@ -2,6 +2,12 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Alejandro Labastiza
+
+* Total Bitpoints: 1/10 
+* Tutorial 2: 1/6. [Twitter 1](https://twitter.com/HdzLabastida/status/1215760033058869258). Falta Ej2. Falta entrega por github
+* Tutorial 1: 0/4. No entregado
+
 ## Edher Alavez
 
 * Total Bitpoints: 3/10
