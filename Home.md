@@ -4,6 +4,8 @@ notas
 
 ## Alejandro Labastiza
 
+* Total Bitpoints: 5/40
+* Tutorial 5: 2/9. [Twitter 1](https://twitter.com/HdzLabastida/status/1216786934716125186). Ej1: Falta foto placa real. Falta Ej3. Falta ej. libre. Faltan entregas por github
 * Total Bitpoints: 3/31
 * Tutorial 4: 2/10. [Twitter 1](https://twitter.com/HdzLabastida/status/1216785895203975170). Ej 1: falta foto placa real. Ej2: Falta foto placa real. Falta Ej3 y ejercicio libre. Faltan entregas por github
 * Tutorial 3: 0/11. No entregado
