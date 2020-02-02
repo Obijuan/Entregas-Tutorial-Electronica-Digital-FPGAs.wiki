@@ -2,18 +2,10 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
-## Edher Alavez
-
-* Total Bitpoints: 5/31
-* Tutorial 4: 2/10. [Twitter](https://twitter.com/AlavezEdher/status/1219755619982376960). Ej 1: 1/2, Ej2 1/2. Falta Ej 3. No entrega por github 
-* Tutorial 3: 0/11. No entregado
-* Total Bitpoints: 3/10
-* Tutorial 2: 1/6. [Twitter](https://twitter.com/AlavezEdher/status/1215042816931516416). Falta ej. 2. Falta entregas por github
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Twitter](https://twitter.com/AlavezEdher/status/1215038335313424385). Falta entrega por github
-
 ## Estudio roble
 
+* Total Bitpoints: 220/220 (+60)
+* Tutorial 16: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1285), [Twitter 1](https://twitter.com/EstudioRoble/status/1220122342518640641) **[Completado]** +10Bits. Los ejercicios están muy bien!
 * Total Bitpoints: 195/195 (+50)
 * Tutorial 15: 23/23. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1285), [Twitter 1](https://twitter.com/EstudioRoble/status/1219300953142235136), [Twitter 2](https://twitter.com/EstudioRoble/status/1219303841461690370) **[Completado]**. Ejercicios muy buenos! Especialmente el ejercicio libre!!!! +25 Bitpoints!
 * Total Bitpoints: 172/172 (+25)
@@ -30,6 +22,16 @@ notas
 * Total Bitpoints: 110/110
 * Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/955) **[Completado]**
 * Tenía 94
+
+## Edher Alavez
+
+* Total Bitpoints: 5/31
+* Tutorial 4: 2/10. [Twitter](https://twitter.com/AlavezEdher/status/1219755619982376960). Ej 1: 1/2, Ej2 1/2. Falta Ej 3. No entrega por github 
+* Tutorial 3: 0/11. No entregado
+* Total Bitpoints: 3/10
+* Tutorial 2: 1/6. [Twitter](https://twitter.com/AlavezEdher/status/1215042816931516416). Falta ej. 2. Falta entregas por github
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/AlavezEdher/status/1215038335313424385). Falta entrega por github
 
 ## Alejandro Labastiza
 
