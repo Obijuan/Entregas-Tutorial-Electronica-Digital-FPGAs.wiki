@@ -2,6 +2,16 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Edher Alavez
+
+* Total Bitpoints: 5/31
+* Tutorial 4: 2/10. [Twitter](https://twitter.com/AlavezEdher/status/1219755619982376960). Ej 1: 1/2, Ej2 1/2. Falta Ej 3. No entrega por github 
+* Tutorial 3: 0/11. No entregado
+* Total Bitpoints: 3/10
+* Tutorial 2: 1/6. [Twitter](https://twitter.com/AlavezEdher/status/1215042816931516416). Falta ej. 2. Falta entregas por github
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twitter](https://twitter.com/AlavezEdher/status/1215038335313424385). Falta entrega por github
+
 ## Estudio roble
 
 * Total Bitpoints: 195/195 (+50)
@@ -31,13 +41,6 @@ notas
 * Total Bitpoints: 1/10 
 * Tutorial 2: 1/6. [Twitter 1](https://twitter.com/HdzLabastida/status/1215760033058869258). Falta Ej2. Falta entrega por github
 * Tutorial 1: 0/4. No entregado
-
-## Edher Alavez
-
-* Total Bitpoints: 3/10
-* Tutorial 2: 1/6. [Twitter](https://twitter.com/AlavezEdher/status/1215042816931516416). Falta ej. 2. Falta entregas por github
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Twitter](https://twitter.com/AlavezEdher/status/1215038335313424385). Falta entrega por github
 
 ## Erick José
 
