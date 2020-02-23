@@ -2,6 +2,33 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Estudio roble
+
+* Total Bitpoints: 300/300 (+120)
+* Tutorial 19: 02/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1287), [Twitter 1](https://twitter.com/EstudioRoble/status/1224800282183446530) **[Completado]** +20Bits
+* Total Bitpoints: 260/260 (+100)
+* Tutorial 18: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1285). [Twitter 1](https://twitter.com/EstudioRoble/status/1221902468520517632), [Twitter 1](https://twitter.com/EstudioRoble/status/1221902468520517632) **[Completado]** +20Bits. Los ejercicios están muy bien!
+* Total Bitpoints: 240/240 (+80)
+* Tutorial 17: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1285), [Twiter 1](https://twitter.com/EstudioRoble/status/1220768781192044544) **[Completado]** +20Bits. Los ejercicios están muy bien!
+* Total Bitpoints: 220/220 (+60)
+* Tutorial 16: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1285), [Twitter 1](https://twitter.com/EstudioRoble/status/1220122342518640641), [Twiter 2](https://twitter.com/EstudioRoble/status/1220123700156141568) **[Completado]** +10Bits. Los ejercicios están muy bien!
+* Total Bitpoints: 195/195 (+50)
+* Tutorial 15: 23/23. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1285), [Twitter 1](https://twitter.com/EstudioRoble/status/1219300953142235136), [Twitter 2](https://twitter.com/EstudioRoble/status/1219303841461690370) **[Completado]**. Ejercicios muy buenos! Especialmente el ejercicio libre!!!! +25 Bitpoints!
+* Total Bitpoints: 172/172 (+25)
+* Tutorial 14: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1284), [Twitter 1](https://twitter.com/EstudioRoble/status/1217891761349177344) **[Completado]**. Ejercicios muy buenos! +5 Bitpoints!
+* Total Bitpints: 158/158 (+20)
+* Aportacion PCBprint, como ejercicio libre: +10 Bitpoints!
+* Tutorial 13: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1284), [Twitter 1](https://twitter.com/EstudioRoble/status/1217170558489702400), [Twitter 2](https://twitter.com/EstudioRoble/status/1217177204557217792). **[Completado]**
+* Total Bitpoints: 140/140 (+10)
+* [Aportación: PCBPrint. Portainterruptores](https://github.com/PCBPrints/PCbPrints/pull/12): +10 Bitpoints!
+* Total Bitpoints: 140/140
+* Tutorial 12: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1003), [Twitter](https://twitter.com/EstudioRoble/status/1042908884405501952), [Twitter 2](https://twitter.com/EstudioRoble/status/1042912390478815232), [Twitter 3](https://twitter.com/EstudioRoble/status/1042913463767584769). Ejercicio libre muy bueno. **+3** Bitpoints adicionales **[Completado]**
+* Total Bitpoints: 121/124
+* Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/955), [Twitter](https://twitter.com/EstudioRoble/status/1039350285293023234), [Twitter](https://twitter.com/EstudioRoble/status/1039350902296117248). Falta el Ej. Libre
+* Total Bitpoints: 110/110
+* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/955) **[Completado]**
+* Tenía 94
+
 ## José Ramón Tavío (jtav)
 
 * Total Bitpoints: 170/172
@@ -34,32 +61,6 @@ notas
 * Tutorial 1: 4/4. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1131532157384630274), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1131532540223905792), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1242) **[Completado]**
 * Tiene Alhambra-II
 * Se incorpora 2019-05-23. Plazo matrícula cerrado, pero hacemos excepción
-
-## Estudio roble
-
-
-* Total Bitpoints: 260/260 (+100)
-* Tutorial 18: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1285). [Twitter 1](https://twitter.com/EstudioRoble/status/1221902468520517632), [Twitter 1](https://twitter.com/EstudioRoble/status/1221902468520517632) **[Completado]** +20Bits. Los ejercicios están muy bien!
-* Total Bitpoints: 240/240 (+80)
-* Tutorial 17: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1285), [Twiter 1](https://twitter.com/EstudioRoble/status/1220768781192044544) **[Completado]** +20Bits. Los ejercicios están muy bien!
-* Total Bitpoints: 220/220 (+60)
-* Tutorial 16: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1285), [Twitter 1](https://twitter.com/EstudioRoble/status/1220122342518640641), [Twiter 2](https://twitter.com/EstudioRoble/status/1220123700156141568) **[Completado]** +10Bits. Los ejercicios están muy bien!
-* Total Bitpoints: 195/195 (+50)
-* Tutorial 15: 23/23. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1285), [Twitter 1](https://twitter.com/EstudioRoble/status/1219300953142235136), [Twitter 2](https://twitter.com/EstudioRoble/status/1219303841461690370) **[Completado]**. Ejercicios muy buenos! Especialmente el ejercicio libre!!!! +25 Bitpoints!
-* Total Bitpoints: 172/172 (+25)
-* Tutorial 14: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1284), [Twitter 1](https://twitter.com/EstudioRoble/status/1217891761349177344) **[Completado]**. Ejercicios muy buenos! +5 Bitpoints!
-* Total Bitpints: 158/158 (+20)
-* Aportacion PCBprint, como ejercicio libre: +10 Bitpoints!
-* Tutorial 13: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1284), [Twitter 1](https://twitter.com/EstudioRoble/status/1217170558489702400), [Twitter 2](https://twitter.com/EstudioRoble/status/1217177204557217792). **[Completado]**
-* Total Bitpoints: 140/140 (+10)
-* [Aportación: PCBPrint. Portainterruptores](https://github.com/PCBPrints/PCbPrints/pull/12): +10 Bitpoints!
-* Total Bitpoints: 140/140
-* Tutorial 12: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1003), [Twitter](https://twitter.com/EstudioRoble/status/1042908884405501952), [Twitter 2](https://twitter.com/EstudioRoble/status/1042912390478815232), [Twitter 3](https://twitter.com/EstudioRoble/status/1042913463767584769). Ejercicio libre muy bueno. **+3** Bitpoints adicionales **[Completado]**
-* Total Bitpoints: 121/124
-* Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/955), [Twitter](https://twitter.com/EstudioRoble/status/1039350285293023234), [Twitter](https://twitter.com/EstudioRoble/status/1039350902296117248). Falta el Ej. Libre
-* Total Bitpoints: 110/110
-* Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/955) **[Completado]**
-* Tenía 94
 
 ## Edher Alavez
 
