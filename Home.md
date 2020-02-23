@@ -2,6 +2,35 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## José Ramón Tavío (jtav)
+
+
+
+* Total Bitpoints: 104/124
+* Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1245), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1136678133892075521), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1136678136391843840), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1136678620011909123), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1136678622192898049), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1136679011294355456), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1136679014322659328). Falta Ej. Libre
+* Total Bitpoints: 93/110
+* Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1245), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1136552728887517185), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1136552730871439360), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1136553114977394688), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1136553116936146944), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1136553547326218240), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1136553549410832385). Falta Ej. Libre
+* Total Bitpoints: 80/94
+* Tutorial 9: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1245), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1135517443697324035), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1135517446570434560), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1135557766767095808), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1135557768784613376), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1135569301342228480), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1135569303804284929), [Twitter 7](https://twitter.com/JoseRamonTavio/status/1135616215190294529), [Twitter 8](https://twitter.com/JoseRamonTavio/status/1135616221028728832) **[Completado]**
+* Total Bitpoints: 66/80
+* Tutorial 8: 10/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1245). [Twitter 1](https://twitter.com/JoseRamonTavio/status/1134870689142497281), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1134870694184005633), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1134870906348724224), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1134870909758693376), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1135202715246694400), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1135202718191165440), Falta Ejercicio 3
+* Total Bitpoints: 56/62
+* Tutorial 7: 11/11. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1133974626856517632), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1133974640949379072), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1134005765453373441), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1134005767936389120), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1134005942327173120), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1134009363813691392), [Twitter 7](https://twitter.com/JoseRamonTavio/status/1134009366728925184), [Twiter 8](https://twitter.com/JoseRamonTavio/status/1134027202956320768)
+* Total Bitpoints: 36/51
+* Tutorial 6: 11/11. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1133772100978827269), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1133772239114035202), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1133772421645918209), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1133772581805449218), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1133772786818834434), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1133772901453324288), [Twitter 7](https://twitter.com/JoseRamonTavio/status/1133804280148824064) **[Completado]**
+* Total Bitpoints: 34/40
+* Tutorial 5: 7/9. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1133033423117922304), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1133381662807662593), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1133756258350182400), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1242)
+* Total Bitpoints: 27/31
+* Tutorial 4: 8/10. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1132971192837709824), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1132971638511874054), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1132975539092893696), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1132978146851151873), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1132978615879110656), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1242)
+* Total Bitpoints: 19/21
+* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1276), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1192795114156044288), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1192795322214494210), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1192795483208658944), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1192795947547402241). Falta Ejercicio libre
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1132971638511874054), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1132975539092893696), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1242) **[Completado]**
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1131532157384630274), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1131532540223905792), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1242) **[Completado]**
+* Tiene Alhambra-II
+* Se incorpora 2019-05-23. Plazo matrícula cerrado, pero hacemos excepción
+
 ## Estudio roble
 
 
@@ -131,33 +160,6 @@ https://twitter.com/ErickJo88716675/status/1207730832846344192
 * Tutorial 2: 3/6. [Twitter 1](https://twitter.com/Santiagonvrr/status/1191399981900582912). No entrega en github
 * Tutorial 1: No entregado
 * 14-Nov-2019: Envía capturas en redes sociales en respuesta al envío de otra persona de la academia. No tengo claro si es entrega o que Tiene Alhambra-II
-
-## José Ramón Tavío
-
-* Total Bitpoints: 104/124
-* Tutorial 11: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1245), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1136678133892075521), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1136678136391843840), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1136678620011909123), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1136678622192898049), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1136679011294355456), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1136679014322659328). Falta Ej. Libre
-* Total Bitpoints: 93/110
-* Tutorial 10: 13/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1245), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1136552728887517185), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1136552730871439360), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1136553114977394688), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1136553116936146944), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1136553547326218240), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1136553549410832385). Falta Ej. Libre
-* Total Bitpoints: 80/94
-* Tutorial 9: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1245), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1135517443697324035), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1135517446570434560), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1135557766767095808), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1135557768784613376), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1135569301342228480), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1135569303804284929), [Twitter 7](https://twitter.com/JoseRamonTavio/status/1135616215190294529), [Twitter 8](https://twitter.com/JoseRamonTavio/status/1135616221028728832) **[Completado]**
-* Total Bitpoints: 66/80
-* Tutorial 8: 10/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1245). [Twitter 1](https://twitter.com/JoseRamonTavio/status/1134870689142497281), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1134870694184005633), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1134870906348724224), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1134870909758693376), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1135202715246694400), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1135202718191165440), Falta Ejercicio 3
-* Total Bitpoints: 56/62
-* Tutorial 7: 11/11. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1133974626856517632), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1133974640949379072), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1134005765453373441), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1134005767936389120), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1134005942327173120), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1134009363813691392), [Twitter 7](https://twitter.com/JoseRamonTavio/status/1134009366728925184), [Twiter 8](https://twitter.com/JoseRamonTavio/status/1134027202956320768)
-* Total Bitpoints: 36/51
-* Tutorial 6: 11/11. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1133772100978827269), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1133772239114035202), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1133772421645918209), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1133772581805449218), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1133772786818834434), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1133772901453324288), [Twitter 7](https://twitter.com/JoseRamonTavio/status/1133804280148824064) **[Completado]**
-* Total Bitpoints: 34/40
-* Tutorial 5: 7/9. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1133033423117922304), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1133381662807662593), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1133756258350182400), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1242)
-* Total Bitpoints: 27/31
-* Tutorial 4: 8/10. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1132971192837709824), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1132971638511874054), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1132975539092893696), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1132978146851151873), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1132978615879110656), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1242)
-* Total Bitpoints: 19/21
-* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1276), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1192795114156044288), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1192795322214494210), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1192795483208658944), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1192795947547402241). Falta Ejercicio libre
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1132971638511874054), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1132975539092893696), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1242) **[Completado]**
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1131532157384630274), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1131532540223905792), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1242) **[Completado]**
-* Tiene Alhambra-II
-* Se incorpora 2019-05-23. Plazo matrícula cerrado, pero hacemos excepción
 
 ## Andrés González (Zupayruna96)
 
