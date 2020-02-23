@@ -4,7 +4,29 @@ notas
 
 ## Estudio roble
 
-* Total Bitpoints: 300/300 (+120)
+* Total Bitpoints: 30/520
+* Tutorial 30: x/x
+* Total Bitpoints: 29/495
+* Tutorial 29: x/x
+* Total Bitpoints: 28/475
+* Tutorial 28: x/x
+* Total Bitpoints: 27/455
+* Tutorial 27: x/x
+* Total Bitpoints: 26/435
+* Tutorial 26: x/x 
+* Total Bitpoints: 25/410
+* Tutorial 25: x/x 
+* Total Bitpoints: 24/385
+* Tutorial 24: x/x
+* Total Bitpoints: 23/360
+* Tutorial 23: x/x
+* Total Bitpoints: x/340
+* Tutorial 22: x/x
+* Total Bitpoints: x/320
+* Tutorial 21: x/x
+* Total Bitpoints: 300/300 (+140)
+* Tutorial 20: 20/20
+* Total Bitpoints: 280/300 (+120)
 * Tutorial 19: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1287), [Twitter 1](https://twitter.com/EstudioRoble/status/1224800282183446530) **[Completado]** +20Bits
 * Total Bitpoints: 260/260 (+100)
 * Tutorial 18: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1285). [Twitter 1](https://twitter.com/EstudioRoble/status/1221902468520517632), [Twitter 1](https://twitter.com/EstudioRoble/status/1221902468520517632) **[Completado]** +20Bits. Los ejercicios están muy bien!
