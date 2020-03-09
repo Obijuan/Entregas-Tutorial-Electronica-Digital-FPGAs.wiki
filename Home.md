@@ -2,6 +2,12 @@ notas
 
 (Pendiente: ezequiel y mariyo, por sus cursos con niños)  
 
+## Oscar443
+
+* Total Bitpoints: 6/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1290) **[Completado]**
+* Tutorial 1: 0/4 Bitpoints. Circuit scramble ya no está en google play...
+
 ## Ángela Bracho (@Profesoratecno)
 
 * Total Bitpoints: 455/455 (+100)
