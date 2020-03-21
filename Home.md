@@ -20,9 +20,10 @@ notas
 * Tutorial 29: x/x
 * Total Bitpoints: 28/475
 * Tutorial 28: x/x
-* Total Bitpoints: 27/455
-* Tutorial 27: x/x
+
 ---
+* Total Bitpoints: x/455
+* Tutorial 27: x/20. [Twitter](https://twitter.com/EstudioRoble/status/1240019950649081858). Esperando la entrega por Github para asignar los bitpoints
 * Total Bitpoints: 435/435 (+260)
 * Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1291) , [Twitter 1](https://twitter.com/EstudioRoble/status/1237366975438950400) **[Completado]** +20Bits
 * Total Bitpoints: 410/410 (+240)
