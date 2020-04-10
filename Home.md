@@ -1,7 +1,7 @@
 ## José Ramón Tavío (jtav)
 
-* Total Bitpoints: x
-* Tutorial 17: x/x. [Github](), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1246362787519041537), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1246362857064804353), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1246362915395043328), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1246362977885921280), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1246363036899774466), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1246363307675713536), [Twitter 7](https://twitter.com/JoseRamonTavio/status/1246842602193915905)
+* Total Bitpoints: 230/240
+* Tutorial 17: 19/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1298), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1246362787519041537), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1246362857064804353), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1246362915395043328), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1246362977885921280), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1246363036899774466), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1246363307675713536), [Twitter 7](https://twitter.com/JoseRamonTavio/status/1246842602193915905). Ejercicios están muy bien: +4 Bitpoints.  Falta Ej. libre
 * Total Bitpoints: 211/220
 * Tutorial 16: 10/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1296), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1245284733023588352), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1245284827554856962), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1245284960791072768), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1245285068651802633). Falta Ejercicio 3. Falta Ejercicio libre (Consumidos los puntos (+6) de reserva)
 * Total Bitpoints: 195/195 (+6)
