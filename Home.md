@@ -1,5 +1,5 @@
 ## Estudio roble
-https://twitter.com/Oscar4438/status/1244723728312827904
+
 * Total Bitpoints: 30/520
 * Tutorial 30: x/x
 * Total Bitpoints: 29/495
@@ -103,7 +103,7 @@ https://twitter.com/Oscar4438/status/1244723728312827904
 ## Oscar443
 
 * Total Bitpoints: 34/40
-* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1300), [Twitter 1](https://twitter.com/Oscar4438/status/1244723728312827904), [Twitter 2](https://twitter.com/Oscar4438/status/1244724150800957440), [Twitter 3](https://twitter.com/Oscar4438/status/1244724651818876928), [Twitter 4](https://twitter.com/Oscar4438/status/1244724651818876928), [Twitter 5](https://twitter.com/Oscar4438/status/1244725056367931392), [Twitter 6](https://twitter.com/Oscar4438/status/1244725409574531073). Se lo voy a corregir anyway  **[Completo]**. Ejercicio libre muy creativo: **+1 Bitpoint**.
+* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1300), [Twitter 1](https://twitter.com/Oscar4438/status/1244723728312827904), [Twitter 2](https://twitter.com/Oscar4438/status/1244724150800957440), [Twitter 3](https://twitter.com/Oscar4438/status/1244724651818876928), [Twitter 4](https://twitter.com/Oscar4438/status/1244724651818876928), [Twitter 5](https://twitter.com/Oscar4438/status/1244725056367931392), [Twitter 6](https://twitter.com/Oscar4438/status/1244725409574531073) **[Completado]**. Ejercicio libre muy creativo: **+1 Bitpoint**.
 * Total Bitpoints: 24/31
 * Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1293), [Twitter 1](https://twitter.com/Oscar4438/status/1240678623776059393), [Twitter 2](https://twitter.com/Oscar4438/status/1240679090870530050) **[Completado]**
 * Total Bitpoints: 14/21
