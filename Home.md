@@ -1,7 +1,8 @@
 ## José Ramón Tavío (jtav)
 
-* Total Bitpoints: x/280
-* Tutorial 19: x/x. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1298), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1247188606525022214), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1247188843666825217), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1247189053277179905), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1247189259292942337)], [Twitter 5](https://twitter.com/JoseRamonTavio/status/1247189353761320960), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1247189755764367361)]. Falta Ejercicios libre
+* Total Bitpoints: 275/280
+* +5 Bitpoints
+* Tutorial 19: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1298), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1247188606525022214), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1247188843666825217), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1247189053277179905), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1247189259292942337)], [Twitter 5](https://twitter.com/JoseRamonTavio/status/1247189353761320960), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1247189755764367361)]. Falta Ejercicios libre. Los ejercicios están muy bien! +5 Bitpoints
 * Total Bitpoints: 255/260
 * Tutorial 18: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1298), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1246843302952960000), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1246843646873387008), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1246843713499926528), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1246843882501017600), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1246843953657364480), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1246844032392867845), [Twitter 7](https://twitter.com/JoseRamonTavio/status/1246846552641069058), [Twitter 8](https://twitter.com/JoseRamonTavio/status/1246846649936289794) **[Completado]**. Los Ejercicios están muy bien! +5 Bitpoints!
 * Total Bitpoints: 230/240
