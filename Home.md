@@ -113,10 +113,11 @@ https://twitter.com/Oscar4438/status/1244723728312827904
 * Tutorial 30: x/x
 * Total Bitpoints: 29/495
 * Tutorial 29: x/x
-* Total Bitpoints: 28/475
-* Tutorial 28: x/x
 
 ---
+
+* Total Bitpoints: 475/475 (+360)
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1299), [Twitter 1](https://twitter.com/EstudioRoble/status/1248294017013596162), [Twitter 2](https://twitter.com/EstudioRoble/status/1248399397655703561) **[Completado]**. Los ejercicios entregados son IMPRESIONANTES!! +50Bitpoints
 * Total Bitpoints: 455/455 (+310)
 * Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1294),[Twitter](https://twitter.com/EstudioRoble/status/1240019950649081858) **[Completado]**. Los ejercicios entregados son IMPRESIONANTES!! +50Bitpoints
 * Total Bitpoints: 435/435 (+260)
