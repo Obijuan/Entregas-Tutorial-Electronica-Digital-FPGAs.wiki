@@ -1,3 +1,16 @@
+## Oscar443
+
+* Total Bitpoints: x/40
+* Tutorial 5: x/9. [Twitter](https://twitter.com/Oscar4438/status/1244723728312827904). No encuentro la entrega en github
+* Total Bitpoints: 24/31
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1293), [Twitter 1](https://twitter.com/Oscar4438/status/1240678623776059393), [Twitter 2](https://twitter.com/Oscar4438/status/1240679090870530050) **[Completado]**
+* Total Bitpoints: 14/21
+* Tutorial 3: 8/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1292), [Twiter 1](https://twitter.com/Oscar4438/status/1238218846030434305), [Twitter 2](https://twitter.com/Oscar4438/status/1238219326567653378), [Twitter 3](https://twitter.com/Oscar4438/status/1238220013233942534), [Twitter 4](https://twitter.com/Oscar4438/status/1238220907136647168). Falta Ej. 3
+* Total Bitpoints: 6/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1290) [Twitter 1](https://twitter.com/Oscar4438/status/1233898440830128128), [Twitter 2](https://twitter.com/Oscar4438/status/1233899056352649218), [Twitter 3](https://twitter.com/Oscar4438/status/1233899495957651456) **[Completado]**
+* Tutorial 1: 0/4 Bitpoints. Circuit scramble ya no está en google play...
+
+
 ## José Ramón Tavío (jtav)
 
 * Total Bitpoints: 211/220
@@ -83,7 +96,7 @@
 * Tutorial 1: 4/4. [Entrega twitter](https://twitter.com/angelmicelti/status/1034397218806145025), [Entrega github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/878) **[Completado]**
 
 ## Estudio roble
-
+https://twitter.com/Oscar4438/status/1244723728312827904
 * Total Bitpoints: 30/520
 * Tutorial 30: x/x
 * Total Bitpoints: 29/495
@@ -132,17 +145,6 @@
 * Total Bitpoints: 110/110
 * Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/955) **[Completado]**
 * Tenía 94
-
-## Oscar443
-
-* Total Bitpoints: 24/31
-* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1293), [Twitter 1](https://twitter.com/Oscar4438/status/1240678623776059393), [Twitter 2](https://twitter.com/Oscar4438/status/1240679090870530050) **[Completado]**
-* Total Bitpoints: 14/21
-* Tutorial 3: 8/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1292), [Twiter 1](https://twitter.com/Oscar4438/status/1238218846030434305), [Twitter 2](https://twitter.com/Oscar4438/status/1238219326567653378), [Twitter 3](https://twitter.com/Oscar4438/status/1238220013233942534), [Twitter 4](https://twitter.com/Oscar4438/status/1238220907136647168). Falta Ej. 3
-* Total Bitpoints: 6/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1290) [Twitter 1](https://twitter.com/Oscar4438/status/1233898440830128128), [Twitter 2](https://twitter.com/Oscar4438/status/1233899056352649218), [Twitter 3](https://twitter.com/Oscar4438/status/1233899495957651456) **[Completado]**
-* Tutorial 1: 0/4 Bitpoints. Circuit scramble ya no está en google play...
-
 
 ## Ángela Bracho (@Profesoratecno)
 
