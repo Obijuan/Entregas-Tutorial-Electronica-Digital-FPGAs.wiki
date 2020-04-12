@@ -1,3 +1,9 @@
+## José Miguel (jmi2k)
+
+* Total Bitpoints 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1302), [Twitter](https://twitter.com/josem11200/status/1248965165514702848)
+
+
 ## José Ramón Tavío (jtav)
 
 * Total Bitpoints: 320/320  (+10)
