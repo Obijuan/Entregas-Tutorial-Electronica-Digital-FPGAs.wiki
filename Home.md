@@ -1,3 +1,8 @@
+## Alberto Fernández Cosplay
+
+* Total Bitpoints: 1/4
+* Tutorial 1: 1/4. [Twitter](https://twitter.com/AF_Cosplay/status/1250908932324896768). Faltan ejercicios 2 y 3. Faltan entregas github
+
 ## Angel Millán (@angelmicelti)  
 
 * Total Bitpoints: 435/435 (+310)
