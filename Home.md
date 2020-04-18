@@ -1,5 +1,7 @@
 ## Alberto Fernández Cosplay
 
+* Total Bitpoints: 3/10
+* Tutorial 2: 1/6. [Twitter 1](https://twitter.com/AF_Cosplay/status/1251150203924574217). Falta ejercicio 2. Falta ejercicio 3. No entregas por github
 * Total Bitpoints: 2/4
 * Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1304), [Twitter](https://twitter.com/AF_Cosplay/status/1250908932324896768), [Twitter 2](https://twitter.com/AF_Cosplay/status/1251071469280530433). Entrega fallida por github...
 
