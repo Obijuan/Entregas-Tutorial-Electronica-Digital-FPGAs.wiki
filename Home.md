@@ -1,9 +1,9 @@
 ## Altenife
 
-Total Bitpoints: 3/6
-Tutorial 2: 3/6. [Twitter](https://twitter.com/altenife86/status/1251491190303862786). Falta entrega por github
-Total Bitpoints: 0/4
-Tutorial 1: 0/4
+* Total Bitpoints: 3/6
+* Tutorial 2: 3/6. [Twitter](https://twitter.com/altenife86/status/1251491190303862786). Falta entrega por github
+* Total Bitpoints: 0/4
+* Tutorial 1: 0/4
 
 ## José Ramón Tavío (jtav)
 
