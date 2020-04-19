@@ -1,3 +1,13 @@
+## Altenife
+
+* Total Bitpoints: 5/21
+* Tutorial 3: 2/11. [Twitter 1](https://twitter.com/altenife86/status/1251561362645532679). Falta Ej1. Falta Ej2. Falta entrega por github
+* Total Bitpoints: 3/10
+* Tutorial 2: 3/6. [Twitter](https://twitter.com/altenife86/status/1251491190303862786). Falta entrega por github
+* Total Bitpoints: 0/4
+* Tutorial 1: 0/4
+
+
 ## José Ramón Tavío (jtav)
 
 * Total Bitpoints: 320/320  (+30)
@@ -50,13 +60,6 @@
 * Tutorial 1: 4/4. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1131532157384630274), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1131532540223905792), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1242) **[Completado]**
 * Tiene Alhambra-II
 * Se incorpora 2019-05-23. Plazo matrícula cerrado, pero hacemos excepción
-
-## Altenife
-
-* Total Bitpoints: 3/10
-* Tutorial 2: 3/6. [Twitter](https://twitter.com/altenife86/status/1251491190303862786). Falta entrega por github
-* Total Bitpoints: 0/4
-* Tutorial 1: 0/4
 
 ## Alberto Fernández Cosplay
 
