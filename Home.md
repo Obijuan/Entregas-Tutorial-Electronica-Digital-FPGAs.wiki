@@ -1,5 +1,7 @@
 ## José Ramón Tavío (jtav)
 
+* Total Bitpoints: 320/320  (+30)
+* Entrega 1 icono: [Github](https://github.com/FPGAwars/icestudio-block-icons/pull/27) +5 Bitpoints
 * Total Bitpoints: 320/320  (+25)
 * +10 Bitpoints: Entrega de dos iconos: [Github](https://github.com/FPGAwars/icestudio-block-icons/pull/26)
 * Total Bitpoints: 320/320 (+20)
