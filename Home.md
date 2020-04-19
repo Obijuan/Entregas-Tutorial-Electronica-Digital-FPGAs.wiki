@@ -1,5 +1,7 @@
 ## Altenife
 
+* Total Bitpoints: 12/31
+* Tutorial 4: 7/10. [Twitter 1](https://twitter.com/altenife86/status/1251591793512194053), [Twitter 2](https://twitter.com/altenife86/status/1251613885209161728), [Twitter3](https://twitter.com/altenife86/status/1251614188356632576), [Twitter 4](https://twitter.com/altenife86/status/1251618782004613127). Falta Entrega github
 * Total Bitpoints: 5/21
 * Tutorial 3: 2/11. [Twitter 1](https://twitter.com/altenife86/status/1251561362645532679). Falta Ej1. Falta Ej2. Falta entrega por github
 * Total Bitpoints: 3/10
