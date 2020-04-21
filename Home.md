@@ -1,7 +1,7 @@
 ## Altenife
 
-* Total Bitpoints: 22/31
-* Tutorial 4: 7/10. [Twitter 1](https://twitter.com/altenife86/status/1251591793512194053), [Twitter 2](https://twitter.com/altenife86/status/1251613885209161728), [Twitter3](https://twitter.com/altenife86/status/1251614188356632576), [Twitter 4](https://twitter.com/altenife86/status/1251618782004613127). Falta Entrega github
+* Total Bitpoints: 25/31
+* Tutorial 4: 10/10. [Twitter 1](https://twitter.com/altenife86/status/1251591793512194053), [Twitter 2](https://twitter.com/altenife86/status/1251613885209161728), [Twitter3](https://twitter.com/altenife86/status/1251614188356632576), [Twitter 4](https://twitter.com/altenife86/status/1251618782004613127) **[Completado]**
 * Total Bitpoints: 8/21
 * Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1307), [Twitter 1](https://twitter.com/altenife86/status/1251561362645532679), [Twitter 2](https://twitter.com/altenife86/status/1251910748659425280). Falta ej libre
 * Total Bitpoints: 6/10
