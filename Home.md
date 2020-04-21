@@ -1,7 +1,7 @@
 ## José Ramón Tavío (jtav)
 
-* Total Bitpoints: x/340
-* Tutorial 22: x/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1309), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1252534425335848966), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1252534509314211841), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1252534584996175872), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1252534679015743489), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1252534755133923328)
+* Total Bitpoints: 340/340 (+25)
+* Tutorial 22: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1309), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1252534425335848966), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1252534509314211841), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1252534584996175872), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1252534679015743489), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1252534755133923328). Falta Ej. libre. 
 * Total Bitpoints: 320/320  (+30)
 * Entrega 1 icono: [Github](https://github.com/FPGAwars/icestudio-block-icons/pull/27) +5 Bitpoints
 * Total Bitpoints: 320/320  (+25)
