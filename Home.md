@@ -56,6 +56,8 @@
 
 ## Oscar443
 
+* Total Bitpoints: 47/51
+* Envío en twitter: [Twitter: tablilla](https://twitter.com/Oscar4438/status/1252538971260928001) +4 Bitpoints
 * Total Bitpoints: 43/51
 * Tutorial 6: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1308), [Twitter 1](https://twitter.com/Oscar4438/status/1252149022246174720), [Twitter 2](https://twitter.com/Oscar4438/status/1252149494558359552), [Twitter 3](https://twitter.com/Oscar4438/status/1252149871714467840), [Twitter 4](https://twitter.com/Oscar4438/status/1252150311072006144),[Twitter 5](https://twitter.com/Oscar4438/status/1252150647593598977), [Twitter 6](https://twitter.com/Oscar4438/status/1252151052352335874). Falta Ej. Libre
 * Total Bitpoints: 34/40
