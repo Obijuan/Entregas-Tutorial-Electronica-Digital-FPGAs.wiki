@@ -1,7 +1,8 @@
 ## Altenife
 
-* Total Bitpoints: x/x
-* Tutorial 7: x/x
+* Total Bitpoints: 47/62
+* +4 Bitpoints por ejercicio libre muy bueno!
+* Tutorial 7: 8/11. [Twitter](https://twitter.com/altenife86/status/1251970358070124546), [Twitter](https://twitter.com/altenife86/status/1251971983027458048), [Twitter](https://twitter.com/altenife86/status/1251972440185585665), [Twitter](https://twitter.com/altenife86/status/1251972587250503682), [Twitter](https://twitter.com/altenife86/status/1251972732914409473). Falta Entrega por github. Ejercicio libre muy bueno! +4 Bitpoints!
 * Total Bitponts: 35/51
 * Tutorial 6: 6/11. [Twitter](https://twitter.com/altenife86/status/1251941032964558848), [Twitter 2](https://twitter.com/altenife86/status/1251941399467118593), [Twitter 3](https://twitter.com/altenife86/status/1251941549388201984), [Twitter](https://twitter.com/altenife86/status/1251941697493372931). Falta Ej. libre. Falta entrega por github
 * Total bitpoints: 29/40
