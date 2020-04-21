@@ -1,5 +1,7 @@
 ## Altenife
 
+* Total Bitpoints: x/x
+* Tutorial 7: x/x
 * Total Bitponts: 35/51
 * Tutorial 6: 6/11. [Twitter](https://twitter.com/altenife86/status/1251941032964558848), [Twitter 2](https://twitter.com/altenife86/status/1251941399467118593), [Twitter 3](https://twitter.com/altenife86/status/1251941549388201984), [Twitter](https://twitter.com/altenife86/status/1251941697493372931). Falta Ej. libre. Falta entrega por github
 * Total bitpoints: 29/40
