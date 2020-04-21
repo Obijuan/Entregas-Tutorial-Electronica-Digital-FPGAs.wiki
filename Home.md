@@ -1,5 +1,7 @@
 ## Altenife
 
+* Total Bitponts: 35/51
+* Tutorial 6: 6/11. [Twitter](https://twitter.com/altenife86/status/1251941032964558848), [Twitter 2](https://twitter.com/altenife86/status/1251941399467118593), [Twitter 3](https://twitter.com/altenife86/status/1251941549388201984), [Twitter](https://twitter.com/altenife86/status/1251941697493372931). Falta Ej. libre. Falta entrega por github
 * Total bitpoints: 29/40
 * Tutorial 5: 4/9. [Twitter 1](https://twitter.com/altenife86/status/1251937104445177861).Falta Ej. libre. Falta entrega por github
 * Total Bitpoints: 25/31
