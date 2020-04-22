@@ -1,7 +1,9 @@
 ## Altenife
 
+* Total Bitpoints: 80/80 (+20)
+* +22 Bitpoints por ejercicions del tutorial 8 muy buenos!
 * Total Bitpoints: 78/80
-* Tutorial 8: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311), [Twittter 1](https://twitter.com/altenife86/status/1252640762644365314), [Twitter 2](https://twitter.com/altenife86/status/1252640955448078339), [Twitter 3](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 4](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 5](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 6](https://twitter.com/altenife86/status/1252641129239109637) **[Completado]**
+* Tutorial 8: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311), [Twittter 1](https://twitter.com/altenife86/status/1252640762644365314), [Twitter 2](https://twitter.com/altenife86/status/1252640955448078339), [Twitter 3](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 4](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 5](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 6](https://twitter.com/altenife86/status/1252641129239109637) **[Completado]**. Las aportaciones son impresionantes: Franky impreso y en Freecad. PCBprints en freecad (+22 Bitpoints!)
 * Total Bitpoints: 60/62
 * +4 Bitpoints por ejercicio libre muy bueno!
 * Total Bitpoints: 56/62
