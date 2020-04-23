@@ -1,5 +1,9 @@
 ## Alberto Fernández Cosplay
 
+* Total Bitopints: 22/51
+* Tutorial 6: 6/11. [Twitter 1](https://twitter.com/AF_Cosplay/status/1252890621376946177), [Twitter 2](https://twitter.com/AF_Cosplay/status/1252890955474239488), [Twitter 3](https://twitter.com/AF_Cosplay/status/1252891116715851776), [Twitter 4](https://twitter.com/AF_Cosplay/status/1252891274388082695). Falta Ej.libre. Faltan entregas por github
+* Total Bitpoints: 16/40
+* Tutorial 5: 0/9. No entregado
 * Total Bitpoints: 16/31 
 * Tutorial 4: 5/10. [Twitter 1](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 2](https://twitter.com/altenife86/status/1252641129239109637). Falta ejercicio libre. Falta entrega github
 * total Bitpoints: 11/21
