@@ -1,45 +1,7 @@
-## Altenife
-
-* Total Bitpoints: 94/94 (+20)
-* Tutorial 9: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1312), [Twitter 1](https://twitter.com/altenife86/status/1252990600271577088), [Twitter 2](https://twitter.com/altenife86/status/1252990798058184714), [Twitter 3](https://twitter.com/altenife86/status/1252990907651100672), [Twitter 4](https://twitter.com/altenife86/status/1252991130163122177), [Twitter 5](https://twitter.com/altenife86/status/1252997757637464066) **[Completado]**
-* Total Bitpoints: 80/80 (+20)
-* +22 Bitpoints por ejercicions del tutorial 8 muy buenos!
-* Total Bitpoints: 78/80
-* Tutorial 8: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311), [Twittter 1](https://twitter.com/altenife86/status/1252640762644365314), [Twitter 2](https://twitter.com/altenife86/status/1252640955448078339), [Twitter 3](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 4](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 5](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 6](https://twitter.com/altenife86/status/1252641129239109637) **[Completado]**. Las aportaciones son impresionantes: Franky impreso y en Freecad. PCBprints en freecad (+22 Bitpoints!)
-* Total Bitpoints: 60/62
-* +4 Bitpoints por ejercicio libre muy bueno!
-* Total Bitpoints: 56/62
-* Tutorial 7: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311),[Twitter](https://twitter.com/altenife86/status/1251970358070124546), [Twitter](https://twitter.com/altenife86/status/1251971983027458048), [Twitter](https://twitter.com/altenife86/status/1251972440185585665), [Twitter](https://twitter.com/altenife86/status/1251972587250503682), [Twitter](https://twitter.com/altenife86/status/1251972732914409473).  **[Completado]** Ejercicio libre muy bueno! +4 Bitpoints!
-* Total Bitponts: 45/51
-* Tutorial 6: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311),[Twitter](https://twitter.com/altenife86/status/1251941032964558848), [Twitter 2](https://twitter.com/altenife86/status/1251941399467118593), [Twitter 3](https://twitter.com/altenife86/status/1251941549388201984), [Twitter](https://twitter.com/altenife86/status/1251941697493372931). Falta Ej. libre. Falta entrega por github
-* Total bitpoints: 36/40
-* Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311),[Twitter 1](https://twitter.com/altenife86/status/1251937104445177861).Falta Ej. libre
-* Total Bitpoints: 29/31
-* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311),[Twitter 1](https://twitter.com/altenife86/status/1251591793512194053), [Twitter 2](https://twitter.com/altenife86/status/1251613885209161728), [Twitter3](https://twitter.com/altenife86/status/1251614188356632576), [Twitter 4](https://twitter.com/altenife86/status/1251618782004613127) **[Completado]**
-* Total Bitpoints: 19/21
-* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1307), [Twitter 1](https://twitter.com/altenife86/status/1251561362645532679), [Twitter 2](https://twitter.com/altenife86/status/1251910748659425280). Falta ej libre
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1307), [Twitter](https://twitter.com/altenife86/status/1251491190303862786) **[Completado]**
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311), Hecho con el Make it True **[Completado]**
-
-## Alberto Fernández Cosplay
-
-* Total Bitopints: 22/51
-* Tutorial 6: 6/11. [Twitter 1](https://twitter.com/AF_Cosplay/status/1252890621376946177), [Twitter 2](https://twitter.com/AF_Cosplay/status/1252890955474239488), [Twitter 3](https://twitter.com/AF_Cosplay/status/1252891116715851776), [Twitter 4](https://twitter.com/AF_Cosplay/status/1252891274388082695). Falta Ej.libre. Faltan entregas por github
-* Total Bitpoints: 16/40
-* Tutorial 5: 0/9. No entregado
-* Total Bitpoints: 16/31 
-* Tutorial 4: 5/10. [Twitter 1](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 2](https://twitter.com/altenife86/status/1252641129239109637). Falta ejercicio libre. Falta entrega github
-* total Bitpoints: 11/21
-* Tutorial 3: 8/11. [Twitter 1](https://twitter.com/AF_Cosplay/status/1252640163160821760), [Twiter 2](https://twitter.com/AF_Cosplay/status/1252640668457074691)
-* Total Bitpoints: 3/10
-* Tutorial 2: 1/6. [Twitter 1](https://twitter.com/AF_Cosplay/status/1251150203924574217). Falta ejercicio 2. Falta ejercicio 3. No entregas por github
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1304), [Twitter](https://twitter.com/AF_Cosplay/status/1250908932324896768), [Twitter 2](https://twitter.com/AF_Cosplay/status/1251071469280530433). Entrega fallida por github...
-
 ## José Ramón Tavío (jtav)
 
+* Total Bitpoints: x/385
+* Tutorial 24: x/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1313), [Twitter 1](), 
 * Total Bitpoints: 360/360 (+20)
 * Tutorial 23: 15/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1310), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1252573343154388994), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1252573410863038464), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1252573487216111620). Falta Ej. Libre
 * Total Bitpoints: 340/340 (+25)
@@ -95,6 +57,45 @@
 * Tiene Alhambra-II
 * Se incorpora 2019-05-23. Plazo matrícula cerrado, pero hacemos excepción
 
+## Altenife
+
+* Total Bitpoints: 94/94 (+20)
+* Tutorial 9: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1312), [Twitter 1](https://twitter.com/altenife86/status/1252990600271577088), [Twitter 2](https://twitter.com/altenife86/status/1252990798058184714), [Twitter 3](https://twitter.com/altenife86/status/1252990907651100672), [Twitter 4](https://twitter.com/altenife86/status/1252991130163122177), [Twitter 5](https://twitter.com/altenife86/status/1252997757637464066) **[Completado]**
+* Total Bitpoints: 80/80 (+20)
+* +22 Bitpoints por ejercicions del tutorial 8 muy buenos!
+* Total Bitpoints: 78/80
+* Tutorial 8: 18/18. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311), [Twittter 1](https://twitter.com/altenife86/status/1252640762644365314), [Twitter 2](https://twitter.com/altenife86/status/1252640955448078339), [Twitter 3](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 4](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 5](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 6](https://twitter.com/altenife86/status/1252641129239109637) **[Completado]**. Las aportaciones son impresionantes: Franky impreso y en Freecad. PCBprints en freecad (+22 Bitpoints!)
+* Total Bitpoints: 60/62
+* +4 Bitpoints por ejercicio libre muy bueno!
+* Total Bitpoints: 56/62
+* Tutorial 7: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311),[Twitter](https://twitter.com/altenife86/status/1251970358070124546), [Twitter](https://twitter.com/altenife86/status/1251971983027458048), [Twitter](https://twitter.com/altenife86/status/1251972440185585665), [Twitter](https://twitter.com/altenife86/status/1251972587250503682), [Twitter](https://twitter.com/altenife86/status/1251972732914409473).  **[Completado]** Ejercicio libre muy bueno! +4 Bitpoints!
+* Total Bitponts: 45/51
+* Tutorial 6: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311),[Twitter](https://twitter.com/altenife86/status/1251941032964558848), [Twitter 2](https://twitter.com/altenife86/status/1251941399467118593), [Twitter 3](https://twitter.com/altenife86/status/1251941549388201984), [Twitter](https://twitter.com/altenife86/status/1251941697493372931). Falta Ej. libre. Falta entrega por github
+* Total bitpoints: 36/40
+* Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311),[Twitter 1](https://twitter.com/altenife86/status/1251937104445177861).Falta Ej. libre
+* Total Bitpoints: 29/31
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311),[Twitter 1](https://twitter.com/altenife86/status/1251591793512194053), [Twitter 2](https://twitter.com/altenife86/status/1251613885209161728), [Twitter3](https://twitter.com/altenife86/status/1251614188356632576), [Twitter 4](https://twitter.com/altenife86/status/1251618782004613127) **[Completado]**
+* Total Bitpoints: 19/21
+* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1307), [Twitter 1](https://twitter.com/altenife86/status/1251561362645532679), [Twitter 2](https://twitter.com/altenife86/status/1251910748659425280). Falta ej libre
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1307), [Twitter](https://twitter.com/altenife86/status/1251491190303862786) **[Completado]**
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311), Hecho con el Make it True **[Completado]**
+
+## Alberto Fernández Cosplay
+
+* Total Bitopints: 22/51
+* Tutorial 6: 6/11. [Twitter 1](https://twitter.com/AF_Cosplay/status/1252890621376946177), [Twitter 2](https://twitter.com/AF_Cosplay/status/1252890955474239488), [Twitter 3](https://twitter.com/AF_Cosplay/status/1252891116715851776), [Twitter 4](https://twitter.com/AF_Cosplay/status/1252891274388082695). Falta Ej.libre. Faltan entregas por github
+* Total Bitpoints: 16/40
+* Tutorial 5: 0/9. No entregado
+* Total Bitpoints: 16/31 
+* Tutorial 4: 5/10. [Twitter 1](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 2](https://twitter.com/altenife86/status/1252641129239109637). Falta ejercicio libre. Falta entrega github
+* total Bitpoints: 11/21
+* Tutorial 3: 8/11. [Twitter 1](https://twitter.com/AF_Cosplay/status/1252640163160821760), [Twiter 2](https://twitter.com/AF_Cosplay/status/1252640668457074691)
+* Total Bitpoints: 3/10
+* Tutorial 2: 1/6. [Twitter 1](https://twitter.com/AF_Cosplay/status/1251150203924574217). Falta ejercicio 2. Falta ejercicio 3. No entregas por github
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1304), [Twitter](https://twitter.com/AF_Cosplay/status/1250908932324896768), [Twitter 2](https://twitter.com/AF_Cosplay/status/1251071469280530433). Entrega fallida por github...
 
 ## Oscar443
 
