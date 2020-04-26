@@ -1,5 +1,7 @@
 ## Alberto Fernández Cosplay
 
+* Total Bitpoints: x/80
+* Tutorial 8: x/18. [Twitter 1](https://twitter.com/AF_Cosplay/status/1253391246552436736), [Twitter 2](https://twitter.com/AF_Cosplay/status/1253391442518646784), [Twitter 3](https://twitter.com/AF_Cosplay/status/1253391668922941443), [Twitter 4](https://twitter.com/AF_Cosplay/status/1253391540396994560). Falta ej libre. Falta entregas por Github
 * Total Bitpoints: 28/62 
 * Tutorial 7: 6/11. [Twitter](https://twitter.com/AF_Cosplay/status/1253228769822887937), [Twitter 1](https://twitter.com/AF_Cosplay/status/1253229178465464320), [Twitter 2](https://twitter.com/AF_Cosplay/status/1253229271046402049), [Twitter 3](https://twitter.com/AF_Cosplay/status/1253229444245970944). Falta Ej. Libre. Falta entregas por github
 * Total Bitopints: 22/51
