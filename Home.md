@@ -1,7 +1,7 @@
 ## José Ramón Tavío (jtav)
 
-* Total Bitpoints: x/410
-* Tutorial 25: x/25. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1253800465889988610), [Twitter 2](), [Twitter 3](), [Twitter 4](), [Twitter 5](), [Twitter 6](), [Twitter 7]()
+* Total Bitpoints: 410/410 (+30)
+* Tutorial 25: 25/25. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1253800465889988610), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1253800838243454976), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1253800959802839041), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1253801779319406596), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1253801901751250944), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1253802631358750720)  **[Completado]** +5 Bitponits. Ejercicios muy bien!
 * Total Bitpoints: 385/385 (+25)
 * Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1313), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1253029700785582081), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1253029927387103232),[Twitter 3](https://twitter.com/JoseRamonTavio/status/1253029997578772482), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1253030937333567489),[Twitter 5](https://twitter.com/JoseRamonTavio/status/1253031149485674497), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1253031291177578497),[Twitter 7](https://twitter.com/JoseRamonTavio/status/1253031362304651264) **[Completado]** +5 Bipots! Los ejercicios están muy bien!
 * Total Bitpoints: 360/360 (+20)
