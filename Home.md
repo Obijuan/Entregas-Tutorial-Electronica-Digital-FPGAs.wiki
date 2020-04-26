@@ -1,6 +1,8 @@
 ## Alberto Fernández Cosplay
 
-* Total Bitpoints: 59/100
+* Total Bitpoints: 64/110
+* +5 Bitpoints![Twitter](https://twitter.com/AF_Cosplay/status/1254075071787925509)
+* Total Bitpoints: 59/110
 * +5 Bitpoints! Ejercicios muy bien!
 * Total Bitpoints: 54/110
 * Tutorial 10: 10/16. [Twitter 1](https://twitter.com/AF_Cosplay/status/1254072200832987136), [Twitter 2](https://twitter.com/AF_Cosplay/status/1254072353253974018), [Twitter 3](https://twitter.com/AF_Cosplay/status/1254072498162929667), [Twitter 4](https://twitter.com/AF_Cosplay/status/1254072669319946241), [Twitter 5](https://twitter.com/AF_Cosplay/status/1254072803659321345), [Twitter 6](https://twitter.com/AF_Cosplay/status/1254073228663951361). Fala Ej. Libre. Falta entrega github. Enjercicios muy bien: +5 Bitponts!
