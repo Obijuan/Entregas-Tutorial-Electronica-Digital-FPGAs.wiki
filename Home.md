@@ -1,8 +1,8 @@
 ## Altenife
 
 * Total Bitpoints: 124/124 (+40)
-* Tutorial 11: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1319)
-* Total Bitpoints: 110/110 (+30) **[Completado]** Los ejercicios está muy bien! +10 Bitpoints!
+* Tutorial 11: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1319), [Twitter 1](https://twitter.com/altenife86/status/1254860982163083264), [Twitter 2](https://twitter.com/altenife86/status/1254861359851778049), [Twitter 3](https://twitter.com/notifications/mentions) **[Completado]** Los ejercicios está muy bien! +10 Bitpoints!
+* Total Bitpoints: 110/110 (+30) 
 * Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1316), [Twitter 1](https://twitter.com/altenife86/status/1254422019137048576), [Twitter 2](https://twitter.com/altenife86/status/1254422671376474119), [Twitter 3](https://twitter.com/altenife86/status/1254423212630388737), [Twitter 4](https://twitter.com/altenife86/status/1254423798188834819), [Twitter 5](https://twitter.com/altenife86/status/1254424564664328193) **[Completado]** Los ejercicios está muy bien! +10 Bitpoints!
 * Total Bitpoints: 94/94 (+20)
 * Tutorial 9: 14/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1312), [Twitter 1](https://twitter.com/altenife86/status/1252990600271577088), [Twitter 2](https://twitter.com/altenife86/status/1252990798058184714), [Twitter 3](https://twitter.com/altenife86/status/1252990907651100672), [Twitter 4](https://twitter.com/altenife86/status/1252991130163122177), [Twitter 5](https://twitter.com/altenife86/status/1252997757637464066) **[Completado]**
