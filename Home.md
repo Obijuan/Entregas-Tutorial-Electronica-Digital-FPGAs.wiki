@@ -1,3 +1,32 @@
+## Alberto Fernández Cosplay
+
+* Total Bitpoints: 68/124
+* Tutorial 11: 4/14. [Twitter 1](https://twitter.com/AF_Cosplay/status/1254713336509411328), [Twitter 2](https://twitter.com/AF_Cosplay/status/1254713569473712128), [Twitter 3](https://twitter.com/AF_Cosplay/status/1254713748616593408), [Twitter 4](https://twitter.com/AF_Cosplay/status/1254726347622158336). Falta Ej. 3. Falta Ej. LIbre. Falta entrega por github 
+* Total Bitpoints: 64/110
+* +5 Bitpoints![Twitter](https://twitter.com/AF_Cosplay/status/1254075071787925509)
+* Total Bitpoints: 59/110
+* +5 Bitpoints! Ejercicios muy bien!
+* Total Bitpoints: 54/110
+* Tutorial 10: 10/16. [Twitter 1](https://twitter.com/AF_Cosplay/status/1254072200832987136), [Twitter 2](https://twitter.com/AF_Cosplay/status/1254072353253974018), [Twitter 3](https://twitter.com/AF_Cosplay/status/1254072498162929667), [Twitter 4](https://twitter.com/AF_Cosplay/status/1254072669319946241), [Twitter 5](https://twitter.com/AF_Cosplay/status/1254072803659321345), [Twitter 6](https://twitter.com/AF_Cosplay/status/1254073228663951361). Fala Ej. Libre. Falta entrega github. Enjercicios muy bien: +5 Bitponts!
+* Total Bitpoints: 44/94
+* Tutorial 9: 6/14. [Twitter 1](https://twitter.com/AF_Cosplay/status/1253687779848081410), [Twitter 2](https://twitter.com/AF_Cosplay/status/1253688012430618624), [Twitter 3](https://twitter.com/AF_Cosplay/status/1253688321458556928). Falta ej libre. Falta entrega github
+* Total Bitpoints: 38/80
+* Tutorial 8: 10/18. [Twitter 1](https://twitter.com/AF_Cosplay/status/1253391246552436736), [Twitter 2](https://twitter.com/AF_Cosplay/status/1253391442518646784), [Twitter 3](https://twitter.com/AF_Cosplay/status/1253391668922941443), [Twitter 4](https://twitter.com/AF_Cosplay/status/1253391540396994560). Falta ej libre. Falta entregas por Github (2 pcbprints)
+* Total Bitpoints: 28/62 
+* Tutorial 7: 6/11. [Twitter](https://twitter.com/AF_Cosplay/status/1253228769822887937), [Twitter 1](https://twitter.com/AF_Cosplay/status/1253229178465464320), [Twitter 2](https://twitter.com/AF_Cosplay/status/1253229271046402049), [Twitter 3](https://twitter.com/AF_Cosplay/status/1253229444245970944). Falta Ej. Libre. Falta entregas por github
+* Total Bitopints: 22/51
+* Tutorial 6: 6/11. [Twitter 1](https://twitter.com/AF_Cosplay/status/1252890621376946177), [Twitter 2](https://twitter.com/AF_Cosplay/status/1252890955474239488), [Twitter 3](https://twitter.com/AF_Cosplay/status/1252891116715851776), [Twitter 4](https://twitter.com/AF_Cosplay/status/1252891274388082695). Falta Ej.libre. Faltan entregas por github
+* Total Bitpoints: 16/40
+* Tutorial 5: 0/9. No entregado
+* Total Bitpoints: 16/31 
+* Tutorial 4: 5/10. [Twitter 1](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 2](https://twitter.com/altenife86/status/1252641129239109637). Falta ejercicio libre. Falta entrega github
+* total Bitpoints: 11/21
+* Tutorial 3: 8/11. [Twitter 1](https://twitter.com/AF_Cosplay/status/1252640163160821760), [Twiter 2](https://twitter.com/AF_Cosplay/status/1252640668457074691)
+* Total Bitpoints: 3/10
+* Tutorial 2: 1/6. [Twitter 1](https://twitter.com/AF_Cosplay/status/1251150203924574217). Falta ejercicio 2. Falta ejercicio 3. No entregas por github
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1304), [Twitter](https://twitter.com/AF_Cosplay/status/1250908932324896768), [Twitter 2](https://twitter.com/AF_Cosplay/status/1251071469280530433). Entrega fallida por github...
+
 ## Altenife
 
 * Total Bitpoints: 110/110 (+30)
@@ -25,32 +54,6 @@
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311), Hecho con el Make it True **[Completado]**
 
-## Alberto Fernández Cosplay
-
-* Total Bitpoints: 64/110
-* +5 Bitpoints![Twitter](https://twitter.com/AF_Cosplay/status/1254075071787925509)
-* Total Bitpoints: 59/110
-* +5 Bitpoints! Ejercicios muy bien!
-* Total Bitpoints: 54/110
-* Tutorial 10: 10/16. [Twitter 1](https://twitter.com/AF_Cosplay/status/1254072200832987136), [Twitter 2](https://twitter.com/AF_Cosplay/status/1254072353253974018), [Twitter 3](https://twitter.com/AF_Cosplay/status/1254072498162929667), [Twitter 4](https://twitter.com/AF_Cosplay/status/1254072669319946241), [Twitter 5](https://twitter.com/AF_Cosplay/status/1254072803659321345), [Twitter 6](https://twitter.com/AF_Cosplay/status/1254073228663951361). Fala Ej. Libre. Falta entrega github. Enjercicios muy bien: +5 Bitponts!
-* Total Bitpoints: 44/94
-* Tutorial 9: 6/14. [Twitter 1](https://twitter.com/AF_Cosplay/status/1253687779848081410), [Twitter 2](https://twitter.com/AF_Cosplay/status/1253688012430618624), [Twitter 3](https://twitter.com/AF_Cosplay/status/1253688321458556928). Falta ej libre. Falta entrega github
-* Total Bitpoints: 38/80
-* Tutorial 8: 10/18. [Twitter 1](https://twitter.com/AF_Cosplay/status/1253391246552436736), [Twitter 2](https://twitter.com/AF_Cosplay/status/1253391442518646784), [Twitter 3](https://twitter.com/AF_Cosplay/status/1253391668922941443), [Twitter 4](https://twitter.com/AF_Cosplay/status/1253391540396994560). Falta ej libre. Falta entregas por Github (2 pcbprints)
-* Total Bitpoints: 28/62 
-* Tutorial 7: 6/11. [Twitter](https://twitter.com/AF_Cosplay/status/1253228769822887937), [Twitter 1](https://twitter.com/AF_Cosplay/status/1253229178465464320), [Twitter 2](https://twitter.com/AF_Cosplay/status/1253229271046402049), [Twitter 3](https://twitter.com/AF_Cosplay/status/1253229444245970944). Falta Ej. Libre. Falta entregas por github
-* Total Bitopints: 22/51
-* Tutorial 6: 6/11. [Twitter 1](https://twitter.com/AF_Cosplay/status/1252890621376946177), [Twitter 2](https://twitter.com/AF_Cosplay/status/1252890955474239488), [Twitter 3](https://twitter.com/AF_Cosplay/status/1252891116715851776), [Twitter 4](https://twitter.com/AF_Cosplay/status/1252891274388082695). Falta Ej.libre. Faltan entregas por github
-* Total Bitpoints: 16/40
-* Tutorial 5: 0/9. No entregado
-* Total Bitpoints: 16/31 
-* Tutorial 4: 5/10. [Twitter 1](https://twitter.com/altenife86/status/1252641129239109637), [Twitter 2](https://twitter.com/altenife86/status/1252641129239109637). Falta ejercicio libre. Falta entrega github
-* total Bitpoints: 11/21
-* Tutorial 3: 8/11. [Twitter 1](https://twitter.com/AF_Cosplay/status/1252640163160821760), [Twiter 2](https://twitter.com/AF_Cosplay/status/1252640668457074691)
-* Total Bitpoints: 3/10
-* Tutorial 2: 1/6. [Twitter 1](https://twitter.com/AF_Cosplay/status/1251150203924574217). Falta ejercicio 2. Falta ejercicio 3. No entregas por github
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Github fallido](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1304), [Twitter](https://twitter.com/AF_Cosplay/status/1250908932324896768), [Twitter 2](https://twitter.com/AF_Cosplay/status/1251071469280530433). Entrega fallida por github...
 
 ## Estudio roble
 
