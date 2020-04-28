@@ -1,6 +1,6 @@
 ## José Ramón Tavío (jtav)
 
-* Total Bitpoints: 435/435 (+30)
+* Total Bitpoints: 435/435 (+35)
 * Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1318), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1254830795291799553), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1254830958282448900),[Twitter 3](https://twitter.com/JoseRamonTavio/status/1254831029929607172),[Twitter 4](https://twitter.com/JoseRamonTavio/status/1254831158770249736),[Twitter 5](https://twitter.com/JoseRamonTavio/status/1254836682668544007) **[Completado]** +5 Bitpoints. Ejercicios muy bien!
 * Total Bitpoints: 410/410 (+30)
 * Tutorial 25: 25/25. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1253800465889988610), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1253800838243454976), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1253800959802839041), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1253801779319406596), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1253801901751250944), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1253802631358750720)  **[Completado]** +5 Bitponits. Ejercicios muy bien!
