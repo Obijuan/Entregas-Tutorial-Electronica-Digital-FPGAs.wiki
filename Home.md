@@ -1,5 +1,6 @@
 ## Altenife
 
+* Total Bitpoints: 195/195 (+180)
 * ([Aportación icebot](https://github.com/Obijuan/icebot/pull/3)): +50 Bitpoints!
 * Total Bitpoints: 195/195 (+130)
 * ([Aportación icebot](https://github.com/Obijuan/icebot/pull/2)): +30 Bitpoints
