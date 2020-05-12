@@ -84,6 +84,8 @@
 
 ## José Ramón Tavío (jtav)
 
+* Total Bitpoints: 435/435 (+45)
+* ([Icono subido](https://github.com/FPGAwars/icestudio-block-icons/pull/28)) +10 Bitpoints!
 * Total Bitpoints: 435/435 (+35)
 * Tutorial 26: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1318), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1254830795291799553), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1254830958282448900),[Twitter 3](https://twitter.com/JoseRamonTavio/status/1254831029929607172),[Twitter 4](https://twitter.com/JoseRamonTavio/status/1254831158770249736),[Twitter 5](https://twitter.com/JoseRamonTavio/status/1254836682668544007) **[Completado]** +5 Bitpoints. Ejercicios muy bien!
 * Total Bitpoints: 410/410 (+30)
