@@ -1,3 +1,7 @@
+## David Skywalker
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twiter 1](https://twitter.com/dskywalk/status/1263017184160292866). Falta entrega Github
+
 ## Altenife
 
 * Total Bitpoints: 320/320 (+280 + 465 + 470 = 1215)
