@@ -1,9 +1,7 @@
-## David Skywalker
-* Total Bitpoints: 2/4
-* Tutorial 1: 2/4. [Twiter 1](https://twitter.com/dskywalk/status/1263017184160292866). Falta entrega Github
-
 ## Altenife
 
+* Total Bitpoints: 340/340 (+1215)
+* Tutorial 22: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1328), [Twitter 1](https://twitter.com/altenife86/status/1263150369624018944), [Twitter 2](https://twitter.com/altenife86/status/1263150499584450560), [Twitter 3](https://twitter.com/altenife86/status/1263150814081810432), [Twitter 4](https://twitter.com/altenife86/status/1263151305771700224), [Twiter 5](https://twitter.com/altenife86/status/1263151944060809217) **[Completado]**
 * Total Bitpoints: 320/320 (+280 + 465 + 470 = 1215)
 * [Entrega de bloques Github](https://github.com/FPGAwars/icestudio-blocks/pull/19): 93 Bloques: +465
 * [Entrega de iconos Github](https://github.com/FPGAwars/icestudio-block-icons/pull/29): 94 iconos: +470 Bitpoints
@@ -57,6 +55,10 @@
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1307), [Twitter](https://twitter.com/altenife86/status/1251491190303862786) **[Completado]**
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311), Hecho con el Make it True **[Completado]**
+
+## David Skywalker
+* Total Bitpoints: 2/4
+* Tutorial 1: 2/4. [Twiter 1](https://twitter.com/dskywalk/status/1263017184160292866). Falta entrega Github
 
 ## Héctor López (@Afuallapis)
 
