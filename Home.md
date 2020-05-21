@@ -1,5 +1,7 @@
 ## Altenife
 
+* Total Bitpoints: 360/360 (+1235)
+* Tutorial 23: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1328), [Twitter 1](https://twitter.com/altenife86/status/1263226009182179329) **[Completado]**
 * Total Bitpoints: 340/340 (+1235)
 * Tutorial 22: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1328), [Twitter 1](https://twitter.com/altenife86/status/1263150369624018944), [Twitter 2](https://twitter.com/altenife86/status/1263150499584450560), [Twitter 3](https://twitter.com/altenife86/status/1263150814081810432), [Twitter 4](https://twitter.com/altenife86/status/1263151305771700224), [Twiter 5](https://twitter.com/altenife86/status/1263151944060809217) **[Completado]** Los ejercicios está muy bien! +20 Bitpoints!
 * Total Bitpoints: 320/320 (+280 + 465 + 470 = 1215)
