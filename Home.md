@@ -1,7 +1,7 @@
 ## Altenife
 
 * Total Bitpoints: x/385
-* Tutorial 24: x/25. [Twitter 1]()
+* Tutorial 24: x/25. [Twitter 1](https://twitter.com/altenife86/status/1264010119068692481), [Twitter 2](https://twitter.com/altenife86/status/1264010380088610817), [Twitter 3](https://twitter.com/altenife86/status/1264011053035331584), [Twitter 4](https://twitter.com/altenife86/status/1264013023934648321). Falta Entrega por github
 * Total Bitpoints: 360/360 (+1235)
 * Tutorial 23: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1328), [Twitter 1](https://twitter.com/altenife86/status/1263226009182179329) **[Completado]**
 * Total Bitpoints: 340/340 (+1235)
