@@ -1,5 +1,7 @@
 ## Altenife
 
+* Total Bitpoints: 385/385 (+1360)
+* Contribución de la PCBPrint y diseños en Freecad: +105 Bitpoints!
 * Total Bitpoints: 385/385 (+1255)
 * Tutorial 24: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1329), [Twitter 1](https://twitter.com/altenife86/status/1264010119068692481), [Twitter 2](https://twitter.com/altenife86/status/1264010380088610817), [Twitter 3](https://twitter.com/altenife86/status/1264011053035331584), [Twitter 4](https://twitter.com/altenife86/status/1264013023934648321). Los ejercicios están muy bien! +20 Bitpoints! **[Completado]**
 * Total Bitpoints: 360/360 (+1235)
