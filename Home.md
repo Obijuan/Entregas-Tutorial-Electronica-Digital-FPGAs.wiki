@@ -1,5 +1,7 @@
 ## Altenife
 
+* Total Bitpoints: 475/475 (+1480)
+* Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1332), [Twitter 1](https://twitter.com/altenife86/status/1267439201890504704), [Twitter 2](https://twitter.com/altenife86/status/1267439560302231552), [Twitter 3](https://twitter.com/altenife86/status/1267440026377433088), [Twitter 4](https://twitter.com/altenife86/status/1267440431425617921), [Twitter 5](https://twitter.com/altenife86/status/1267445252715098119) Los ejercicios están muy bien! +20 Bitpoints! **[Completado]**
 * Total Bitpoints: 455/455 (+1460)
 * +20 Bitpoints por la pieza de freecad: Soporte spiner [Github](https://github.com/FreeCAD/FreeCAD-library/pull/278)
 * +10 Bitpoints por bloque alarma: [Github](https://github.com/FPGAwars/icestudio-block-icons/pull/30), [Github](https://github.com/FPGAwars/icestudio-blocks/pull/21)
