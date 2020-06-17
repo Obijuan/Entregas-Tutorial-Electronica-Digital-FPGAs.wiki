@@ -1,5 +1,6 @@
 ## Altenife
 
+* Tutorial 31: [Twitter 1](https://twitter.com/altenife86/status/1273005445746233347),[Twitter 2](https://twitter.com/altenife86/status/1273006265032204288). Pendiente de asignar bitpoint y convertle en Caballero Jedi
 * Total Bitpoints: 520/520 (+1520)
 * Tutorial 30: 25/25. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1339), [Twitter 1](https://twitter.com/altenife86/status/1272512278286536705), [Twitter 2](https://twitter.com/altenife86/status/1272512778125877251), [Twitter 3](https://twitter.com/altenife86/status/1272513044615135232), [Twitter 4](https://twitter.com/altenife86/status/1272513385012383744)  Los ejercicios están muy bien! +20 Bitpoints! **[Completado]**
 * Total Bitpoints: 495/495 (+1500)
