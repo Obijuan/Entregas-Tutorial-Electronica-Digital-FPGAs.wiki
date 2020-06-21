@@ -1,7 +1,9 @@
 ## JL Jabato (Gospodin Volk)
 
+* Total Bitpoknts: 38/40
+* Tutorial 5: 9/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1340)
 * Total Bitpoints: 29/31
-* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1340)**[Completado]** 
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1340) **[Completado]** 
 * Total Bitponts: 19/21
 * Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1233). Falta Ej. libre
 * Total Bitpoints: 10/10
