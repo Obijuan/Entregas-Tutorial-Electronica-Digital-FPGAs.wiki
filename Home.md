@@ -1,3 +1,23 @@
+## malfalf
+
+* Total Bitpoints: 63/80
+* Tutorial 8: 10/18: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1341). Falta Ej3
+* Total Bitpoints: 53/62
+* Tutorial 7: 9/11:  [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1338). No twitter. Falta Ej. Libre
+* Total Bitpoints: 44/51
+* Tutorial 6: 11/11: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1338). No twitter **[Completado]**
+* Total Bitpoints: 33/40
+* Tutorial 5: 7/9: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1337). No twitter. Falta Ej. libre 
+* Total Bitpoints: 26/31
+* Tutorial 4: 10/10: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1337). No twitter **[Completado]**
+* Total Bitpoints: 16/21
+* Tutorial 3: 6/11: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1336). No twitter. Falta Ej3. Falta Ej libre
+* Total Bitpoints: 10/10 
+* Tutorial 2: 6/6: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1335). No twitter
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1334). No envíos por twitter
+
+
 ## JL Jabato (Gospodin Volk)
 
 * Total Bitpoknts: 38/40
@@ -95,23 +115,6 @@
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1307), [Twitter](https://twitter.com/altenife86/status/1251491190303862786) **[Completado]**
 * Total Bitpoints: 4/4
 * Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1311), Hecho con el Make it True **[Completado]**
-
-## malfalf
-
-* Total Bitpoints: 53/62
-* Tutorial 7: 9/11:  [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1338). No twitter. Falta Ej. Libre
-* Total Bitpoints: 44/51
-* Tutorial 6: 11/11: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1338). No twitter **[Completado]**
-* Total Bitpoints: 33/40
-* Tutorial 5: 7/9: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1337). No twitter. Falta Ej. libre 
-* Total Bitpoints: 26/31
-* Tutorial 4: 10/10: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1337). No twitter **[Completado]**
-* Total Bitpoints: 16/21
-* Tutorial 3: 6/11: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1336). No twitter. Falta Ej3. Falta Ej libre
-* Total Bitpoints: 10/10 
-* Tutorial 2: 6/6: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1335). No twitter
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1334). No envíos por twitter
 
 
 ## David Skywalker
