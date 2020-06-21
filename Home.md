@@ -1,3 +1,16 @@
+## JL Jabato (Gospodin Volk)
+
+* Total Bitpoints: 29/31
+* Tutorial 4: 10/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1340)**[Completado]** 
+* Total Bitponts: 19/21
+* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1233). Falta Ej. libre
+* Total Bitpoints: 10/10
+* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1231) **[Completado]**
+* Total Bitpoints: 4/4
+* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1219). No veo la entrega por redes sociales, aunque puede que esté **[Completado]**
+* Entrega por github, aunque periodo de matriculación está cerrado. Hacemos una excepción
+* Tiene Alhambra II
+
 ## Altenife
 
 * Curso FINALIZADO!
@@ -757,17 +770,6 @@ https://twitter.com/ErickJo88716675/status/1207730832846344192
 * Tutorial 2: 3/6. [Twitter 1](https://twitter.com/gonzaloFPGA/status/1089582479965671424), [Twitter 2](https://twitter.com/gonzaloFPGA/status/1089582948465160193). Falta entrega Github
 * Tutorial 1: 0/4. No entregado
 * Envía por twitter dos pantallazos, pero no tengo claro si lo hace por los ejercicios...
-* Tiene Alhambra II
-
-## JL Jabato (Gospodin Volk)
-
-* Total Bitponts: 19/21
-* Tutorial 3: 9/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1233). Falta Ej. libre
-* Total Bitpoints: 10/10
-* Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1231) **[Completado]**
-* Total Bitpoints: 4/4
-* Tutorial 1: 4/4. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1219). No veo la entrega por redes sociales, aunque puede que esté **[Completado]**
-* Entrega por github, aunque periodo de matriculación está cerrado. Hacemos una excepción
 * Tiene Alhambra II
 
 ## Santiago Ventura (@pinto_santisan, Makerventura)
