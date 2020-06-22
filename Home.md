@@ -1,7 +1,7 @@
 ## malfalf
 
-* Total Bitpoints: x/94
-* Tutorial 9: x/x: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1341)
+* Total Bitpoints: 77/94
+* Tutorial 9: 14/14: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1341) **[Completado]**
 * Total Bitpoints: 63/80
 * Tutorial 8: 10/18: [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1341). Falta Ej3
 * Total Bitpoints: 53/62
