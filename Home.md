@@ -1,5 +1,14 @@
 ## malfalf
 
+* Total Bitpoints: x/172
+* Tutorial 14: x/x. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1342)
+* Total Bitpoints: x/158
+* Tutorial 13: x/x. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1342)
+* Total Bitpoints: x/140
+* Tutorial 12: x/x. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1342)
+---
+* Total Bitpoints: 106/124
+* Tutorial 11: 11/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1342) **[Completado]**
 * Total Bitpoints: 95/110
 * Tutorial 10: 16/16. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1341). Ejercicio libre muy divertido! +2 Bitponts! 
 * Total Bitpoints: 77/94
