@@ -1,5 +1,7 @@
 ## malfalf
 
+* Total Bitpoints: 168/195
+* Tutorial 15: 23/23. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1343). Ejercicio libre convalidado por la versión del icebot que ha hecho con motores CC normales **[Completado]**
 * Total Bitpoints: 145/172
 * Tutorial 14: 11/14. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1342). Falta Ej libre
 * Total Bitpoints: 134/158
