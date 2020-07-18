@@ -1,3 +1,8 @@
+## zumax
+
+Total Bitpoints: 2/4
+Tutorial 1: 2/4. [Twitter](https://twitter.com/zumax19/status/1283524924007743489). Falta entrega por github
+
 ## malfalf
 
 * Total Bitpoints: 168/195
