@@ -1,6 +1,6 @@
 ## José Ramón Tavío (jtav)
 
-* Total Bitpoints: 455/455 (+35)
+* Total Bitpoints: 455/455 (+30)
 * Tutorial 27: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1345). [Twitter 1](https://twitter.com/JoseRamonTavio/status/1316407202203283456), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1316407361876242432). Falta Ej2, Ej3 y Ej Libre (Tomados 15 bitpoints de la reserva para completar)
 * Total Bitpoints: 435/435 (+45)
 * ([Icono subido](https://github.com/FPGAwars/icestudio-block-icons/pull/28)) +10 Bitpoints!
