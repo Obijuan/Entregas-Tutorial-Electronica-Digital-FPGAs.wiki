@@ -1,3 +1,10 @@
+
+## Manuel (@manespa39)
+
+* Total Bitponts: 2/4
+* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/manespa39/status/1318250784140726272), [Twitter 2](https://twitter.com/manespa39/status/1318251006900273153). Falta entrega por github
+* 2020-10-21: Envía ejercicios por twitter
+
 ## José Ramón Tavío (jtav)
 
 * Total Bitponts: 475/475 (+65)
