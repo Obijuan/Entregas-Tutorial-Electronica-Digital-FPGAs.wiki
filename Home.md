@@ -1,12 +1,9 @@
 
-## Manuel (@manespa39)
-
-* Total Bitponts: 2/4
-* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/manespa39/status/1318250784140726272), [Twitter 2](https://twitter.com/manespa39/status/1318251006900273153). Falta entrega por github
-* 2020-10-21: Envía ejercicios por twitter
 
 ## José Ramón Tavío (jtav)
 
+* Total Bitpoints: x/495
+* Tutorial 29: x/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1348), [Twitter 1](https://twitter.com/JoseRamonTavio/status/1323349488015151106), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1323349875636002816), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1323350113545261058), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1323350272383635459), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1323350518090137600), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1323350629117546503), [Twitter 7](https://twitter.com/JoseRamonTavio/status/1323352553086734337), [Twitter 8](https://twitter.com/JoseRamonTavio/status/1323356240953581568), [Twitter 9](https://twitter.com/JoseRamonTavio/status/1323356872624218114)
 * Total Bitponts: 475/475 (+65)
 * Tutorial 28: 20/20. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1347). [Twitter 1](https://twitter.com/JoseRamonTavio/status/1318596249436770304), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1318596369070915593), [Twitter 3](https://twitter.com/JoseRamonTavio/status/1318596466391322624), [Twitter 4](https://twitter.com/JoseRamonTavio/status/1318596569713811456), [Twitter 5](https://twitter.com/JoseRamonTavio/status/1318596687393411072), [Twitter 6](https://twitter.com/JoseRamonTavio/status/1318596784680296449), [Twitter 7](https://twitter.com/JoseRamonTavio/status/1318596879568064513), [Twitter 8](https://twitter.com/JoseRamonTavio/status/1318596962179010561) +10 Bitpoints! Los ejercicios están muy bien! **Completado**
 * Total Bitpoints: 455/455 (+55)
@@ -73,6 +70,14 @@
 * Tutorial 1: 4/4. [Twitter 1](https://twitter.com/JoseRamonTavio/status/1131532157384630274), [Twitter 2](https://twitter.com/JoseRamonTavio/status/1131532540223905792), [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1242) **[Completado]**
 * Tiene Alhambra-II
 * Se incorpora 2019-05-23. Plazo matrícula cerrado, pero hacemos excepción
+
+## Manuel (@manespa39)
+
+* Total Bitponts: 2/4
+* Tutorial 1: 2/4. [Twitter 1](https://twitter.com/manespa39/status/1318250784140726272), [Twitter 2](https://twitter.com/manespa39/status/1318251006900273153). Falta entrega por github
+* 2020-10-21: Envía ejercicios por twitter
+
+
 
 ## zumax
 
