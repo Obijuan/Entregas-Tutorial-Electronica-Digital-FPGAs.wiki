@@ -1,9 +1,9 @@
 
 ## sasasuio
 
-* Total Bitponts: 6/10
+* Total Bitponts: 10/10
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1349) [**Completado**]
-* Tutorial 1: 0/4. No entregado porque juego no disponible... Se le indica que pruebe con el make it true
+* Tutorial 1: 4/4. Hecho con el Make it True
 
 ## José Ramón Tavío (jtav)
 
