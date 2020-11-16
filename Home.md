@@ -2,7 +2,7 @@
 ## Sergio Saavedra (sasasuio)
 
 * Total Bitpoints: 31/40
-* Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1350)
+* Tutorial 5: 7/9. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1350). Falta Ej. Libre
 * Total Bitponts: 24/31
 * Tutorial 4: 8/10. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1350). Falta Ej libre
 * Total Bitpoints: 16/21
