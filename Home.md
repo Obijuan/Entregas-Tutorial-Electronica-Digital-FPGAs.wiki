@@ -1,6 +1,8 @@
 
-## sasasuio
+## Sergio Saavedra (sasasuio)
 
+* Total Bitpoints: 16/21
+* Tutorial 3: 6/11. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1350). Falta Ejercicio 3. Falta ejercicio libre
 * Total Bitponts: 10/10
 * Tutorial 2: 6/6. [Github](https://github.com/Obijuan/Entregas-Tutorial-Electronica-Digital-FPGAs/pull/1349) [**Completado**]
 * Tutorial 1: 4/4. Hecho con el Make it True
